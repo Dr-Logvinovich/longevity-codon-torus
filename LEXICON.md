@@ -1,4 +1,4 @@
-# LEXICON.md — Unified Formal Glossary, Klein $`V_4`$ Spectral Algebra & Bioinformatics Translation Guide
+# LEXICON.md - Unified Formal Glossary, Klein $`V_4`$ Spectral Algebra & Bioinformatics Translation Guide
 
 > **Scope:** Complete, code-verified 1-to-1 mathematical and bioinformatics specification for the entire four-repository **Double-Stranded Codon Torus** research ecosystem (**Parts I–VI**): `codon-torus-syntax`, `human-t2t-torus-atlas`, `virome-oncogenomics-torus`, and `longevity-codon-torus` (`v1.5.0`, **64/64** Zero-RNG self-tests passing in CI).
 >
