@@ -22,7 +22,7 @@ No custom term anywhere in this four-repository ecosystem is valid unless it map
 
 | Part | Repository | Scope & Public Datasets Audited | Core Mathematical Layer |
 | :--- | :--- | :--- | :--- |
-| **Parts I–III** | [`codon-torus-syntax`](https://github.com/Dr-Logvinovich/codon-torus-syntax) | 54–100 NCBI RefSeq genomes (~521k genes, 5 observed genetic codes across 8 verified NCBI tables); `TP53`/RAS intron–exon splicing; `BNT162b2` / `mRNA-1273` & Max-CAI recoding | Codon Torus $`T_4^3`$, 10-Model / 8-Level Null Stack ($`H_0`$–$`H_7`$, incl. $`H_{2b}, H_{3b}`$), Zero-RNG Analytical Tower, $`16 \times 16`$ Dinucleotide Screen, Klein $`V_4`$ |
+| **Parts I–III** | [`codon-torus-syntax`](https://github.com/Dr-Logvinovich/codon-torus-syntax) | 54–100 NCBI RefSeq genomes (approx. 521k genes, 5 observed genetic codes across 8 verified NCBI tables); `TP53`/RAS intron–exon splicing; `BNT162b2` / `mRNA-1273` & Max-CAI recoding | Codon Torus $`T_4^3`$, 10-Model / 8-Level Null Stack ($`H_0`$–$`H_7`$, incl. $`H_{2b}, H_{3b}`$), Zero-RNG Analytical Tower, $`16 \times 16`$ Dinucleotide Screen, Klein $`V_4`$ |
 | **Part IV** | [`human-t2t-torus-atlas`](https://github.com/Dr-Logvinovich/human-t2t-torus-atlas) | Complete Human T2T-CHM13v2.0 genome (all 24 chromosomes, 3.12 Gb / 3,117,275,501 bp; 2.813 Gb non-satellite euchromatin) | Whole-chromosome Klein $`V_4`$ (`1056+1024+1024+992`), Kittler–Illingworth BIC partitioning, $`\Pi_{\mathrm{env}}`$ (`496+3600`), WLS Jackknife Hurst, WW–SS antiphase, LRV-PELT |
 | **Part V** | [`virome-oncogenomics-torus`](https://github.com/Dr-Logvinovich/virome-oncogenomics-torus) | 33 NCBI RefSeq viruses; 28 human cancer loci on T2T-CHM13v2.0 (COSMIC SBS); synthetic mRNA constructs | Viral mimicry, APOBEC3 vs. ZAP/CpG immune evasion axes, exact COSMIC Jacobians, degree-6 kataegis polynomial & `705/256` barrier |
 | **Part VI** | [`longevity-codon-torus`](https://github.com/Dr-Logvinovich/longevity-codon-torus) | **30 animal genomes** (`EXTREMES30_PANEL`: 17 mortal vertebrates + 13 invertebrates, spanning $`0.06`$ yr *C. elegans* to $`507`$ yr *Arctica islandica*, $`190`$ yr Aldabra giant tortoise & biologically immortal *Hydra* / *Turritopsis*) + 30 Jonathan longevity orthologs; Zero-RNG `v1.5.0` (**64/64** self-tests) | Sauropsid Silence Law (`THM-L8d`), 17-pair Toric Evolutionary Slowdown Clock, Amniote Hurst bifurcation (`THM-L5d`), `447/512` & `1/32` isotropy quanta (`THM-L8b/c`), Mammalian $`M_2`$ overshoot (`THM-L8e`), FWL & BH-FDR controls |
@@ -46,17 +46,17 @@ Every custom term across Parts I–VI maps directly to its standard bioinformati
 | **Markov Flow Asymmetry** | Normalized Frobenius distance between $`B`$ and $`B^T`$ measuring total $`5' \to 3'`$ transition irreversibility | `flow_asymmetry_frob`, `A_time_L1` (All 4 repos) | `EMPIRICAL_TEST` |
 | **Super-Codon Conditional Syntax** ($`\Delta_0 \dots \Delta_{3b}`$) | Held-out log-likelihood gain (nats/codon) of 1st-order codon-pair Markov matrix $`P_{\mathrm{emp}}(c_{t+1} \mid c_t)`$ over nested analytical nulls $`H_0`$–$`H_{3b}`$ | `deltas()` (`d0`..`d3b`) (`codon-torus-syntax`) | `EMPIRICAL_TEST` |
 | **Two-Sided** $`16 \times 16`$ **Dinucleotide Screen &** $`I_{\mathrm{nonbr}}^{\mathrm{MM}}`$ | Exact 4-term MI split $`I_{CC} = I_{\mathrm{bridge}} + D_{5'\mathrm{lead}} + D_{3'\mathrm{wobble}} + D_{1\leftrightarrow 3}`$ conditioning on the 4-base interface $`(n_2(i), n_3(i), n_1(j), n_2(j))`$, with Miller–Madow bias correction | `two_sided_screen_full()` (`I_nonbridge_MM`) (Parts III–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
-| **$V_4$-Closed `496 + 3600` Screen Envelope** ($`\Pi_{\mathrm{env}}`$) **& `3600-D %`** | Minimal $`V_4`$-commuting orthogonal screen projector (rank 496) and strictly closed complement (rank 3,600); inside $`W_{-+}`$ (1,024 D), unbiased complement share `3600-D %` has exact isotropic ceiling $`894/1024 = 447/512 \approx 87.30\%`$ (`THM-L8b`) | `pi_env_project()`, `pure_nonenv_arrow_share_unb` (`euch_nonenv_3600_unb`) (Parts IV–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
-| **64-Palindrome Chiral Blindness &** $`1/32`$ **Quantum** | The 64 RC-palindromic 6-mers $`(u, \rho(u))`$ vanish identically in $`W_{+-}`$ and $`W_{--}`$ and span 32 D in $`W_{-+}`$, giving exact isotropic share $`32/1024 = 1/32 = 3.125\%`$ (`THM-V20`, `THM-L8c`) | `pal_Wmp_share`, `p_pal_6bp`, `compute_metazoan_invariants_L5d_L8bc()` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
-| **Exact Markov-1 / Markov-2 Nulls & Beyond-**$`M_2`$ **Geometry** | Closed-form stationary $`64 \times 64`$ tables $`P_{M_1}, P_{M_2}`$ with $`I_{\mathrm{nonbr}} \equiv 0`$; residual $`W_{-+}^{\perp M_2} = W_{-+}(P_{\mathrm{obs}}) - W_{-+}(P_{M_2})`$ compared across species via Frobenius cosine `cos_Beyond-M2` | `exact_markov1_from_dinuc_counts()`, `exact_markov2_from_trinuc_counts()`, `cos_beyond_M2_euch_matrix` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
-| **Mammalian** $`M_2`$ **Overshoot Inversion (`THM-L8e`)** | Exact radial-angular identity explaining why $`E_{M_2} > E_{M_1}`$ (and even $`> 100\%`$) occurs when $`\lVert W_{-+}^{(M_2)} \rVert_F`$ overshoots $`\lVert W_{-+}^{\mathrm{obs}} \rVert_F \cos\theta_2`$; separates mammals from all 11 non-mammal vertebrates ($`r_{\mathrm{rb}} = +1.000`$) | `thmL8e_mammalian_m2_overshoot` (`longevity-codon-torus`) | `EXACT_MATH` / `EMPIRICAL_TEST` |
+| **Klein $`V_4`$-Closed `496 + 3600` Screen Envelope** ($`\Pi_{\mathrm{env}}`$) **& `3600-D %`** | Minimal $`V_4`$-commuting orthogonal screen projector (rank 496) and strictly closed complement (rank 3,600); inside $`W_{-+}`$ (1,024 D), unbiased complement share `3600-D %` has exact isotropic ceiling $`894/1024 = 447/512 \approx 87.30`$% (`THM-L8b`) | `pi_env_project()`, `pure_nonenv_arrow_share_unb` (`euch_nonenv_3600_unb`) (Parts IV–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
+| **64-Palindrome Chiral Blindness &** $`1/32`$ **Quantum** | The 64 RC-palindromic 6-mers $`(u, \rho(u))`$ vanish identically in $`W_{+-}`$ and $`W_{--}`$ and span 32 D in $`W_{-+}`$, giving exact isotropic share $`32/1024 = 1/32 = 3.125`$% (`THM-V20`, `THM-L8c`) | `pal_Wmp_share`, `p_pal_6bp`, `compute_metazoan_invariants_L5d_L8bc()` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
+| **Exact Markov-1 / Markov-2 Nulls & Beyond-$`M_2`$ Geometry** | Closed-form stationary $`64 \times 64`$ tables $`P_{M_1}, P_{M_2}`$ with $`I_{\mathrm{nonbr}} \equiv 0`$; residual $`W_{-+}^{\perp M_2} = W_{-+}(P_{\mathrm{obs}}) - W_{-+}(P_{M_2})`$ compared across species via Frobenius cosine `cos_Beyond-M2` | `exact_markov1_from_dinuc_counts()`, `exact_markov2_from_trinuc_counts()`, `cos_beyond_M2_euch_matrix` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
+| **Mammalian** $`M_2`$ **Overshoot Inversion (`THM-L8e`)** | Exact radial-angular identity explaining why $`E_{M_2} > E_{M_1}`$ (and even $`> 100`$%) occurs when $`\lVert W_{-+}^{(M_2)} \rVert_F`$ overshoots $`\lVert W_{-+}^{\mathrm{obs}} \rVert_F \cos\theta_2`$; separates mammals from all 11 non-mammal vertebrates ($`r_{\mathrm{rb}} = +1.000`$) | `thmL8e_mammalian_m2_overshoot` (`longevity-codon-torus`) | `EXACT_MATH` / `EMPIRICAL_TEST` |
 | **Multi-Lag Memory Spectrum &** $`R_{\mathrm{mem}}(30/3)`$ | Lag-resolved non-bridge memory $`I_{\mathrm{nonbr}}^{\mathrm{MM}}(d)`$ across $`d \in \lbrace 3, 6, 9, 10, 15, 30, 90 \rbrace`$ bp (plus $`d = 171`$ bp internal Alu spacing in T2T) and persistence ratio $`I_{\mathrm{nonbr}}(30) / I_{\mathrm{nonbr}}(3)`$ | `DEEP_MEM_LAGS`, `mem_persist_30_over_3` (Parts III, IV, VI) | `EMPIRICAL_TEST` |
 | **Split-Half Reliability (`SplitHalf cos(M2)`)** | Alignment-free Beyond-$`M_2`$ cosine between the left and right physical halves of Chromosome 1, verifying intra-chromosomal stationarity | `split_half` (`cos_beyond_M2_L_vs_R`) (`longevity-codon-torus`) | `EMPIRICAL_TEST` |
 | **Kittler–Illingworth BIC Partitioning (`THM-D7`)** | Parameter-free heteroscedastic 2-component Gaussian BIC threshold on $`\log_{10}(I_{\mathrm{nonbr}}^{\mathrm{raw}})`$ with half-entropy guard ($`H_3 < 3.0`$ bits) and entropy inversion ($`\Delta\mathrm{BIC} > 10`$), separating euchromatin from tandem satellites | `partition_euch_sat_parameter_free()` (Parts IV, VI) | `EMPIRICAL_TEST` |
 | **WLS Jackknife Hurst (`H(W_-+)`) & Amniote Bifurcation (`THM-L5d`)** | Megabase-scale weighted least-squares Hurst exponent with Delete-1 Block Jackknife 95% Student-$`t`$ CI; cleanly separates full-chr amniotes (med `0.850`) from non-amniotes (med `0.602`) | `thm_D8_multiscale_hurst_audit()`, `thmL5d_amniote_hurst_bifurcation` (Parts IV, VI) | `EMPIRICAL_TEST` |
-| **WW–SS Nucleosome Antiphase & LRV-PELT** | Hann-tapered, quadratic+3-bp OLS pre-whitened FFT of WW vs. SS dinucleotides ($`\sim 180^\circ`$ antiphase near 10.0–10.5 bp); LRV-inflated exact delayed-pruning $`L_2`$ segmentation (`MBIC`) | `exact_ww_autocorr_fft()`, `exact_pelt_l2()` (Parts IV, VI) | `EMPIRICAL_TEST` |
+| **WW–SS Nucleosome Antiphase & LRV-PELT** | Hann-tapered, quadratic+3-bp OLS pre-whitened FFT of WW vs. SS dinucleotides ($`\approx 180^\circ`$ antiphase near 10.0–10.5 bp); LRV-inflated exact delayed-pruning $`L_2`$ segmentation (`MBIC`) | `exact_ww_autocorr_fft()`, `exact_pelt_l2()` (Parts IV, VI) | `EMPIRICAL_TEST` |
 | **COSMIC Jacobians, De Novo Split & Degree-6 Kataegis Polynomial** | Exact $`O(L)`$ linear response $`J_S = J_{\mathrm{dn}} + J_{\mathrm{sub}}`$ across 7 COSMIC rate tables (`SBS1`, `SBS2`, `SBS13`, `SBS7a`, `SBS4`), plus all-orders finite-dose expectation $`\mathbb{E}_\varepsilon[B] = \sum_{m=0}^6 \varepsilon^m C_m`$ and double-hit Hessian $`H_{--}`$ | `exact_signature_jacobian()`, `analyze_mutagenesis_signatures()`, `exact_finite_dose_polynomial_v12()` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
-| **Universal `705/256` Synonymous Duplex Barrier (`THM-V15`)** | Exact single-base wobble disruption quantum $`\lVert \Delta B_{-+}^{(3600)} \rVert_F^2 = 705/256 \approx 2.7539`$ count$`^2`$ plus antisense (`-0`) stop-codon flip coupling | `audit_synonymous_duplex_barrier_v8()` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
+| **Universal `705/256` Synonymous Duplex Barrier (`THM-V15`)** | Exact single-base wobble disruption quantum $`\lVert \Delta B_{-+}^{(3600)} \rVert_F^2 = 705/256 \approx 2.7539 \ \mathrm{count}^2`$ plus antisense (`-0`) stop-codon flip coupling | `audit_synonymous_duplex_barrier_v8()` (Parts V–VI) | `EXACT_MATH` / `EMPIRICAL_TEST` |
 | **Sauropsid Silence Law & Archelosaurian Stasis (`THM-L8d`)** | Strict monotonic ordering across 8 Sauropsids (`euch_nonenv_3600_unb`: $`\rho_S = -1.000`$; `cos_obs_vs_M2`: $`\rho_S = +1.000`$) and ultra-slow Beyond-$`M_2`$ drift across Testudines & Alligator | `thmL8d_sauropsid_cosM2_law`, `EVOL_CLOCK_PAIRS` (`longevity-codon-torus`) | `EMPIRICAL_TEST` |
 | **Toric Evolutionary Slowdown Clock (`Drift / 100 Myr`)** | Beyond-$`M_2`$ toric drift rate $`(1 - \cos_{\mathrm{Beyond}\text{-}M_2}) / (T_{\mathrm{div}} / 100\text{ Myr})`$ across 17 TimeTree-dated species pairs | `EVOL_CLOCK_PAIRS`, `evolutionary_clock_L8` (`longevity-codon-torus`) | `EMPIRICAL_TEST` |
 | **FWL Partial Spearman (`FWL(GC)`, `FWL(GC+Len)`)** | Exact Zero-RNG Frisch–Waugh–Lovell orthogonal residualization removing GC% and sequence-length covariates before rank correlation | `exact_ols_gc_resid_spearman()`, `exact_fwl_partial_spearman_multi()` (`longevity-codon-torus`) | `EXACT_MATH` / `EMPIRICAL_TEST` |
@@ -171,7 +171,7 @@ A_{\mathrm{mirror}} = \frac{1}{2} \sum_{c=0}^{63} \left\lvert f(c) - f(\rho(c)) 
   ```
 
 - **Stop Density (`stop_density_per_100`):** Stop triplets per 100 codons ($`\approx 0`$ in true internal coding exons; $`3/64 \times 100 \approx 4.69`$ per 100 in uniform random DNA under the standard genetic code).
-- **$`\mathrm{GC}`$ and $`\mathrm{GC}_3`$:** Total G+C nucleotide fraction and 3rd-codon-position G+C fraction.
+- **GC and GC3 ($`\mathrm{GC}`$, $`\mathrm{GC}_3`$):** Total G+C nucleotide fraction and 3rd-codon-position G+C fraction.
 
 ---
 
@@ -179,7 +179,7 @@ A_{\mathrm{mirror}} = \frac{1}{2} \sum_{c=0}^{63} \left\lvert f(c) - f(\rho(c)) 
 
 Every analytical syntax residual $`\Delta_k = \ell_{\mathrm{emp}} - \ell_{H_k}`$ (in nats per codon transition) measures the out-of-sample predictive gain of the empirical $`64 \times 64`$ codon-pair Markov model over null baseline $`H_k`$.
 
-> **Zero-RNG vs. Seeded-Cross-Validation Boundary:** All pipelines in **Parts II–VI** (`codon_torus_real_audit_v3_bnt162b2.py`, `codon_memory_spectrum_v3.py`, `human_t2t_atlas_v2_9_1.py`, `tortoise_longevity_torus_v1_0.py`) and the entire **Analytical Null Tower ($`H_0`$–$`H_{3b}`$, $`M_1`$, $`M_2`$, $`16 \times 16`$ Screen, $`\Pi_{\mathrm{env}}`$, Beyond-$`M_2`$, Klein $`V_4`$)** are **100% Zero-RNG** (verified via static AST audit in CI). In **Part I** (`super_codon_proof_v14_8.py`), optional permutation controls ($`H_4`$–$`H_7`$) and gene-level 95% bootstrap CIs use fixed-seed deterministic PRNG solely as secondary cross-validation (and Part III replaces $`H_4`$–$`H_7`$ with exact closed-form Zero-RNG analytical expectations).
+> **Zero-RNG vs. Seeded-Cross-Validation Boundary:** All primary proof and statistical pipelines in **Parts II–VI** (`codon_torus_real_audit_v3_bnt162b2.py`, `codon_memory_spectrum_v3.py`, `human_t2t_atlas_v2_9_1.py`, `tortoise_longevity_torus_v1_0.py`) and the entire **Analytical Null Tower ($`H_0`$–$`H_{3b}`$, $`M_1`$, $`M_2`$, $`16 \times 16`$ Screen, $`\Pi_{\mathrm{env}}`$, Beyond-$`M_2`$, Klein $`V_4`$)** are **100% Zero-RNG** (verified via static AST audit in CI for `longevity-codon-torus`, with only an optional `--mc-check` Monte Carlo cross-validation utility in `codon_memory_spectrum_v3.py`). In **Part I** (`super_codon_proof_v14_8.py`), optional permutation controls ($`H_4`$–$`H_7`$) and gene-level 95% bootstrap CIs use fixed-seed deterministic PRNG solely as secondary cross-validation (and Part III replaces $`H_4`$–$`H_7`$ with exact closed-form Zero-RNG analytical expectations).
 
 ### 4.1. Exact Analytical Null Tower ($`H_0`$–$`H_{3b}`$, Strictly Zero-RNG)
 
@@ -202,7 +202,7 @@ By the chain rule, $`P_{\mathrm{emp}}(j \mid i) = P_{\mathrm{emp}}(\tau(j) \mid 
 - Subtracting $`H_{2b}`$ ($`P_{\mathrm{emp}}(\tau(j) \mid i) \cdot P(j \mid \tau(j))`$) from $`P_{\mathrm{emp}}`$ — equivalently, comparing the $`H_5`$ generative model $`M_{2b}(j \mid i) = P_{\mathrm{AA}}(\tau(j) \mid \tau(i)) \cdot P_{\mathrm{emp}}(j \mid i, \tau(j))`$ against $`H_2`$ — isolates pure synonymous codon-pair coupling.
 - **Stop-codon & phase note on $`H_3, H_{3b}`$:** Because trimmed internal CDSs contain 0% stop codons whereas unnormalized nucleotide Markov models assign $`\approx 3\text{--}5`$% mass to stop triplets (up to $`+0.046`$ nats/codon baseline offset), audits of $`\Delta_3, \Delta_{3b}`$ record whether $`P_{\mathrm{nt}}, P_{\mathrm{tri}}`$ are frame-pooled or frame-specific ($`3 \to 1, 1 \to 2, 2 \to 3`$) and whether probabilities are renormalized over the $`N_{\mathrm{sense}}`$ sense codons.
 
-### 4.2. Two-Sided $`16 \times 16`$ Screen, $`V_4`$-Closed `496 + 3600` Envelope & Beyond-$`M_2`$ Geometry
+### 4.2. Two-Sided $`16 \times 16`$ Screen, Klein $`V_4`$-Closed `496 + 3600` Envelope & Beyond-$`M_2`$ Geometry
 
 Let $`S(u) = (n_2(u), n_3(u)) \in \lbrace 0, \dots, 15 \rbrace`$ (`SUF16`) be the 2-base suffix of the left triplet $`u`$ and $`O(v) = (n_1(v), n_2(v)) \in \lbrace 0, \dots, 15 \rbrace`$ (`OUT16`) be the 2-base prefix of the right triplet $`v`$ (forming 256 four-base boundary states).
 
@@ -220,15 +220,15 @@ Let $`S(u) = (n_2(u), n_3(u)) \in \lbrace 0, \dots, 15 \rbrace`$ (`SUF16`) be th
 
   with exact degrees of freedom $`\mathrm{df} = 225 + 720 + 720 + 2304 = 3969 = 63^2`$ on the full 64-triplet torus ($`\mathrm{df}_{\mathrm{nonbr}} = 3744`$), and $`225 + 675 + 675 + 2025 = 3600 = 60^2`$ on the 61-sense-codon coding sub-torus. Under antiparallel duplex reversal $`R`$, $`I_{\mathrm{bridge}}`$ and $`D_{1\leftrightarrow 3}`$ are invariant while $`D_{5'\mathrm{lead}} \leftrightarrow D_{3'\mathrm{wobble}}`$ swap identically.
 
-- **$V_4$-Closed `496 + 3600` Screen Envelope (`pi_env_project()`, `THM-D13`, `THM-V16`):** Let $`D_S, D_O`$ be the orthogonal block-averaging projectors onto `SUF16` and `OUT16`, and $`D_{C_2} = D_S D_O`$. The minimal orthogonal projector commuting with **all** of $`V_4 = \lbrace I, T, R, S \rbrace`$ is:
+- **Klein $`V_4`$-Closed `496 + 3600` Screen Envelope (`pi_env_project()`, `THM-D13`, `THM-V16`):** Let $`D_S, D_O`$ be the orthogonal block-averaging projectors onto `SUF16` and `OUT16`, and $`D_{C_2} = D_S D_O`$. The minimal orthogonal projector commuting with **all** of $`V_4 = \lbrace I, T, R, S \rbrace`$ is:
 
   ```math
   \Pi_{\mathrm{env}}(M) = D_S M D_O + D_O M D_S - D_{C_2} M D_{C_2}
   ```
 
-  Its image has rank **496** ($`132\,W_{++} + 118\,W_{+-} + 130\,W_{-+} + 116\,W_{--}`$) and its strictly closed orthogonal complement $`\mathrm{Ker}(\Pi_{\mathrm{env}})`$ has rank **3,600** ($`924\,W_{++} + 906\,W_{+-} + 894\,W_{-+} + 876\,W_{--}`$). Inside $`W_{-+}`$ (1,024 D):
-  - **`3600-D %`** (`pure_nonenv_arrow_share_unb`) is the U-statistic unbiased share of $`W_{-+}`$ energy in the 3,600-D complement, with exact isotropic relaxation ceiling $`894 / 1024 = 447 / 512 = 87.3046875\%`$ (**THM-L8b**).
-  - The 64 RC-palindromic 6-mers $`(u, \rho(u))`$ vanish in $`W_{+-}`$ and $`W_{--}`$ and span 32 dimensions inside $`W_{-+}`$, defining the exact palindromic isotropy quantum $`32 / 1024 = 1/32 = 3.125\%`$ (**THM-V20**, **THM-L8c**).
+  Its image has rank **496** ($`132 W_{++} + 118 W_{+-} + 130 W_{-+} + 116 W_{--}`$) and its strictly closed orthogonal complement $`\mathrm{Ker}(\Pi_{\mathrm{env}})`$ has rank **3,600** ($`924 W_{++} + 906 W_{+-} + 894 W_{-+} + 876 W_{--}`$). Inside $`W_{-+}`$ (1,024 D):
+  - **`3600-D %`** (`pure_nonenv_arrow_share_unb`) is the U-statistic unbiased share of $`W_{-+}`$ energy in the 3,600-D complement, with exact isotropic relaxation ceiling $`894 / 1024 = 447 / 512 = 87.3046875`$% (**THM-L8b**).
+  - The 64 RC-palindromic 6-mers $`(u, \rho(u))`$ vanish in $`W_{+-}`$ and $`W_{--}`$ and span 32 dimensions inside $`W_{-+}`$, defining the exact palindromic isotropy quantum $`32 / 1024 = 1/32 = 3.125`$% (**THM-V20**, **THM-L8c**).
 
 - **Closed-Form Markov-1 & Markov-2 Nulls (`THM-V11`, `THM-V11.2`):** Parts V–VI construct exact stationary $`64 \times 64`$ joint probability tables from 4×4 dinucleotides (`exact_markov1_from_dinuc_counts()`) and 64-trinucleotide counts (`exact_markov2_from_trinuc_counts()`):
 
@@ -260,10 +260,10 @@ Let $`S(u) = (n_2(u), n_3(u)) \in \lbrace 0, \dots, 15 \rbrace`$ (`SUF16`) be th
 
 For every surrogate control $`k \in \lbrace 4, 5, 6, 7 \rbrace`$, the residual uses uniform sign convention $`\Delta H_k = \ell_{\mathrm{real}} - \overline{\ell}_{\mathrm{surr}, k}`$ (seeded-deterministic in Part I; exact closed-form Zero-RNG in Part III):
 
-- **$`H_4`$ — Block-Shuffle Control ($`\Delta H_4(L)`$):** Permutes contiguous blocks of $`L \in \lbrace 3, 10, 29, 30, 100 \rbrace`$ codons within each test gene to test medium-range sequential order.
-- **$`H_5`$ — AA-Preserving Generative Surrogate ($`\Delta H_5`$ & $`\Delta H_{5,\mathrm{transfer}}`$):** Fixes the 1st codon and 100% of the encoded amino-acid sequence, generating synthetic synonymous sequences sequentially from $`P_{\mathrm{emp}}(c_{t+1} \mid c_t, \tau(c_{t+1}))`$.
-- **$`H_6`$ — Within-Gene Synonymous Shuffle ($`\Delta H_6`$):** Permutes synonymous codons **inside each individual gene**, preserving 100% of the protein sequence **and** 100% of every gene's exact codon counts, $`\mathrm{GC}_3`$, and CAI.
-- **$`H_7`$ — Mirror-Pair-Preserving Shuffle ($`\Delta H_7`$):** Inside each gene, shuffles codons only among positions sharing the same unordered mirror pair $`k \in \lbrace 1, \dots, 32 \rbrace`$, preserving static mirror-pair counts while destroying directed order.
+- $`H_4`$ — **Block-Shuffle Control** ($`\Delta H_4(L)`$): Permutes contiguous blocks of $`L \in \lbrace 3, 10, 29, 30, 100 \rbrace`$ codons within each test gene to test medium-range sequential order.
+- $`H_5`$ — **AA-Preserving Generative Surrogate** ($`\Delta H_5`$ & $`\Delta H_{5,\mathrm{transfer}}`$): Fixes the 1st codon and 100% of the encoded amino-acid sequence, generating synthetic synonymous sequences sequentially from $`P_{\mathrm{emp}}(c_{t+1} \mid c_t, \tau(c_{t+1}))`$.
+- $`H_6`$ — **Within-Gene Synonymous Shuffle** ($`\Delta H_6`$): Permutes synonymous codons **inside each individual gene**, preserving 100% of the protein sequence **and** 100% of every gene's exact codon counts, $`\mathrm{GC}_3`$, and CAI.
+- $`H_7`$ — **Mirror-Pair-Preserving Shuffle** ($`\Delta H_7`$): Inside each gene, shuffles codons only among positions sharing the same unordered mirror pair $`k \in \lbrace 1, \dots, 32 \rbrace`$, preserving static mirror-pair counts while destroying directed order.
 
 ---
 
@@ -271,9 +271,9 @@ For every surrogate control $`k \in \lbrace 4, 5, 6, 7 \rbrace`$, the residual u
 
 ### 5.1. Whole-Chromosome Physics (`human-t2t-torus-atlas` & `longevity-codon-torus`)
 - **Kittler–Illingworth BIC Partitioning (`partition_euch_sat_parameter_free()`, `THM-D7`):** Parameter-free euchromatin vs. tandem-satellite partition combining the exact Shannon half-entropy guard ($`H_3 < 3.0`$ bits) with heteroscedastic Kittler–Illingworth (1986) 2-component Gaussian BIC argmax on $`\log_{10}(I_{\mathrm{nonbr}}^{\mathrm{raw}})`$ constrained to the entropy-inversion half-space ($`\Delta\mathrm{BIC} > 10.0`$). On Human T2T-CHM13v2.0 (3.117 Gb), this cleanly isolates the **2.813 Gb non-satellite euchromatic compartment** from tandem centromeric arrays (including 171 bp $`\alpha`$-satellites).
-- **Multi-Lag Triplet Arrow ($`d = 3 \dots 171`$ bp):** On Human T2T euchromatin, reveals spaced palindromes (`CCA-TGG`, 6.47% at $`d = 6`$ bp) and the **internal Alu architecture** — the canonical 171 bp spacing between the Alu central linker motif (`CTCTACT`, consensus nt ~111) and its $`3'`$ poly(A) tail (nt ~282), generating 25.36% of the non-satellite arrow at $`d = 171`$ bp *(distinct from the 171 bp $`\alpha`$-satellite monomer already removed by `THM-D7`)*. Across the 30 animal genomes (`DEEP_MEM_LAGS`), tracks memory decay $`I_{\mathrm{nonbr}}^{\mathrm{MM}}(d)`$ and persistence $`R_{\mathrm{mem}}(30/3) = I_{\mathrm{nonbr}}^{\mathrm{MM}}(30) / I_{\mathrm{nonbr}}^{\mathrm{MM}}(3)`$.
+- **Multi-Lag Triplet Arrow ($`d = 3 \dots 171`$ bp):** On Human T2T euchromatin, reveals spaced palindromes (`CCA-TGG`, 6.47% at $`d = 6`$ bp) and the **internal Alu architecture** — the canonical 171 bp spacing between the Alu central linker motif (`CTCTACT`, consensus nt $`\approx 111`$) and its $`3'`$ poly(A) tail (nt $`\approx 282`$), generating 25.36% of the non-satellite arrow at $`d = 171`$ bp *(distinct from the 171 bp $`\alpha`$-satellite monomer already removed by `THM-D7`)*. Across the 30 animal genomes (`DEEP_MEM_LAGS`), tracks memory decay $`I_{\mathrm{nonbr}}^{\mathrm{MM}}(d)`$ and persistence $`R_{\mathrm{mem}}(30/3) = I_{\mathrm{nonbr}}^{\mathrm{MM}}(30) / I_{\mathrm{nonbr}}^{\mathrm{MM}}(3)`$.
 - **WLS Jackknife Hurst (`thm_D8_multiscale_hurst_audit()`, `THM-D8`):** Weighted least-squares Hurst exponent $`H_{\mathrm{WLS}}`$ across sector aggregation scales $`m \in \lbrace 1, 2, 4, 8, 16, 32, 64 \rbrace`$ (200-kb base sectors) with Delete-1 Macro-Block Jackknife 95% Student-$`t`$ CIs.
-- **WW–SS Nucleosome Antiphase & LRV-PELT (`THM-D12`, `THM-D18`):** Hann-tapered, quadratic + 3-bp OLS pre-whitened FFT autocorrelation of $`\mathrm{WW} = \lbrace \mathrm{AA, AT, TA, TT} \rbrace`$ vs. $`\mathrm{SS} = \lbrace \mathrm{CC, CG, GC, GG} \rbrace`$ (~$`180^\circ`$ antiphase near 10.0–10.5 bp); LRV-calibrated exact delayed-pruning PELT $`L_2`$ segmentation (`exact_pelt_l2()`, MBIC penalty $`\beta = 3 \ln n`$).
+- **WW–SS Nucleosome Antiphase & LRV-PELT (`THM-D12`, `THM-D18`):** Hann-tapered, quadratic + 3-bp OLS pre-whitened FFT autocorrelation of $`\mathrm{WW} = \lbrace \mathrm{AA, AT, TA, TT} \rbrace`$ vs. $`\mathrm{SS} = \lbrace \mathrm{CC, CG, GC, GG} \rbrace`$ ($`\approx 180^\circ`$ antiphase near 10.0–10.5 bp); LRV-calibrated exact delayed-pruning PELT $`L_2`$ segmentation (`exact_pelt_l2()`, MBIC penalty $`\beta = 3 \ln n`$).
 
 ### 5.2. Splicing, Mutability & Biotech Recoding (`codon-torus-syntax`)
 - **Four-State Intron/Exon Comparison:** Every multi-exon human RefSeqGene (`TP53` `NG_017013.2`, `BRCA1`, `KRAS`, `GAPDH`, etc.) is scored in four states: `final_exons_only`, `full_gene_with_introns_f0`, `full_gene_with_introns_3f` (all 3 reading frames), and `introns_only`.
@@ -303,14 +303,14 @@ For every surrogate control $`k \in \lbrace 4, 5, 6, 7 \rbrace`$, the residual u
   J_{\mathrm{dn}}(s) = \frac{1}{2}\left(J(s) + J(\mathrm{rc}(s))\right), \qquad J_{\mathrm{sub}}(s) = \frac{1}{2}\left(J(s) - J(\mathrm{rc}(s))\right)
   ```
 
-  For any strand-symmetric process (`SBS1_CpG_sym`), $`\Pi_{--}(J_{\mathrm{dn}}) \equiv 0`$ **identically at all orders** (verified $`\le 2.6 \times 10^{-34}`$ across all 30 species), proving any chiral drift under `SBS1` is 100% substrate-coupled.
+  For any strand-symmetric process (`SBS1_CpG_sym`), $`\Pi_{--}(J_{\mathrm{dn}}) \equiv 0`$ **identically at first order** (verified $`< 3 \times 10^{-34}`$ float64 machine zero across all 30 species; max $`2.60 \times 10^{-34}`$ in `Honeybee`), and the symmetrized all-orders response $`\frac{1}{2}(\mathbb{E}_\varepsilon[B(s)] + \mathbb{E}_\varepsilon[B(\mathrm{rc}(s))])`$ has zero $`W_{--}`$ component at every dose $`\varepsilon \in [0, 1]`$, proving any chiral drift under `SBS1` is 100% substrate-coupled.
 - **All-Orders Degree-6 Kataegis Polynomial & Universal `705/256` Barrier (`THM-V12`, `THM-V15`):** Exact independent-site mutagenesis expectation valid for every dose $`\varepsilon \in [0, 1]`$:
 
   ```math
   \mathbb{E}_\varepsilon[B] = \sum_{m=0}^{6} \varepsilon^m C_m, \qquad C_0 = B_0, \quad C_1 = J_S, \quad 2C_2 = H_S
   ```
 
-  where $`H_{--}`$ is the double-hit kataegis Hessian curvature. Every generic interior single-base synonymous wobble substitution obeys the exact 3,600-D disruption quantum $`\lVert \Delta B_{-+}^{(3600)} \rVert_F^2 = 705/256 \approx 2.7539`$ count$`^2`$ (self-test 18, error `0.0`).
+  where $`H_{--}`$ is the double-hit kataegis Hessian curvature. Every generic interior single-base synonymous wobble substitution obeys the exact 3,600-D disruption quantum $`\lVert \Delta B_{-+}^{(3600)} \rVert_F^2 = 705/256 \approx 2.7539 \ \mathrm{count}^2`$ (self-test 18, error `0.0`).
 
 ---
 
@@ -332,7 +332,7 @@ This section directly addresses **how toric genomic patterns could relate to lon
 
 All statistics below are reproduced verbatim from `results_tortoise_v1_5/extremes_immortals_audit.json` and `deep_toric_physics_L8.json` (Zero-RNG, exact DP / exact permutation / BH-FDR):
 
-| Finding / Control Test | Observed Effect & Exact p / q_BH | Epistemic Status |
+| Finding / Control Test | Observed Effect & Exact $`p`$ / $`q_{\mathrm{BH}}`$ | Epistemic Status |
 | :--- | :--- | :---: |
 | **Sauropsid Silence Law (`THM-L8d`, `n = 8` Sauropsids)** | `euch_nonenv_3600_unb`: $`\rho_S = -1.000`$ ($`p = 4.96 \times 10^{-5}, q_{\mathrm{BH}} = 0.0016`$); `cos_obs_vs_M2`: $`\rho_S = +1.000`$ ($`p = 4.96 \times 10^{-5}`$); `tcw_oe_euch`: $`\rho_S = +0.905`$ ($`q_{\mathrm{BH}} = 0.0321`$); `euch_I_nonbr_MM`: $`\rho_S = -0.881`$ ($`q_{\mathrm{BH}} = 0.0411`$) | `EMPIRICAL_TEST` |
 | **17-Pair Toric Evolutionary Slowdown Clock (`THM-L8`)** | Testudines drift = `0.0075` (`Aldabra × Galápagos`), `0.0135` (`Aldabra × Desert`), `0.0238` (`Aldabra × Painted`), `0.0431` (`Aldabra × Alligator`, 255 Myr) vs. Placentalia `0.326–0.450` and Culicidae `0.488` per 100 Myr | `EMPIRICAL_TEST` |
@@ -399,7 +399,7 @@ python3 codon_torus_real_audit_v3_bnt162b2.py --bnt162b2-only
 python3 codon_memory_spectrum_v3.py --self-test
 
 # 3. Parts IV–V — 24-Chr Human T2T Atlas (D1–D19) & 33-Virus / 28-Locus Oncogenomics (V1–V20)
-python3 human_t2t_atlas_v2_9_1.py --self-test                    # 100/100 Zero-RNG tests
+python3 human_t2t_atlas_v2_9_1.py --self-test                    # 101/101 Zero-RNG tests
 ```
 
 ---
