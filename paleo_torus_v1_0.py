@@ -40,7 +40,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
-import tortoise_longevity_torus_v1_0_6 as core
+import tortoise_longevity_torus_v1_0_7 as core
 
 try:
     import matplotlib
