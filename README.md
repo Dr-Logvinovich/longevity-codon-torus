@@ -11,7 +11,7 @@
 [![Metazoan Atlas](https://img.shields.io/badge/Atlas--100-100%20Living%20%2B%208%20Ancient%20Humans%20%2B%204%20Extinct-6a3d9a.svg)](#atlas-100-superclade-summary--flagship-ledger)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Exact Zero-RNG Klein V<sub>4</sub> Spectral Algebra, Convergent Endothermy, Archosaurian Stasis, and Paleogenomic Verification Across 100 Living Metazoans, 8 Ancient Hominins (122,000–7,000 BP), and Ice-Age Megafauna**
+> **Exact Zero-RNG Klein V<sub>4</sub> Spectral Algebra, Convergent Endothermy, Archosaurian Stasis, and Paleogenomic Verification Across 100 Living Metazoans, 8 Ancient Hominins (122,000 – 7,000 BP), and Ice-Age Megafauna**
 >
 > **Living Extremes & Immortals:** *Arctica islandica* (507 yr) · *Somniosus microcephalus* (400 yr) · *Sebastes aleutianus* (205 yr) · *Aldabrachelys gigantea* (190 yr) · *Chelonoidis abingdonii* (175 yr) · *Homo sapiens* T2T-CHM13v2.0 (122.5 yr) · *Balaenoptera musculus* (110 yr) · *Strigops habroptila* Kakapo (90 yr) · *Sphenodon punctatus* Tuatara (100 yr) · *Latimeria chalumnae* Coelacanth (100 yr) · *Tachyglossus aculeatus* Echidna (50 yr) · *Hypsibius exemplaris* Tardigrade (1 yr) · *Turritopsis dohrnii* (immortal) · *Hydra vulgaris* T2T (immortal) · *Schmidtea mediterranea* Planaria (immortal) · *Caenorhabditis elegans* (0.06 yr)  
 > **Ancient Hominins & Extinct Megafauna:** Altai, Chagyrskaya, Vindija & Mezmaiskaya Neanderthals (122–50 kyr) · Denisova 3 (72 kyr) · Ust'-Ishim *H. sapiens* (45 kyr) · Loschbour & LBK Stuttgart (8–7 kyr) · 52-kyr Woolly Mammoth (*Mammuthus primigenius* †) · Thylacine (*Thylacinus cynocephalus* †) · Little Bush Moa (*Anomalopteryx didiformis* †) · Steller's Sea Cow (*Hydrodamalis gigas* †)
