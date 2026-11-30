@@ -1,14 +1,14 @@
 {
   "provenance": {
     "engine": "tortoise_longevity_torus",
-    "version": "1.4.2",
-    "timestamp_utc": "2026-11-26T12:08:57Z",
+    "version": "2.0.0-alpha1",
+    "timestamp_utc": "2026-11-29T06:23:50Z",
     "python_version": "3.12.1",
     "numpy_version": "2.3.2",
     "scipy_version": "1.16.2",
     "matplotlib_version": "3.10.6",
     "platform": "macOS-15.7.7-x86_64-i386-64bit",
-    "script_sha256": "c461ae276ea36d02ed05ebd45af2ac6be2853ec1550c959f1d7b0eca19f59e39",
+    "script_sha256": "d5b8a0ebedfc42a5163a02d8187fdb1229fd3aa3d3f2d18d80703caef9116d20",
     "zero_rng": true
   },
   "species": {
@@ -460,6 +460,8 @@
         "scientific_name": "Terrapene triunguis",
         "clade_group": "testudines_med",
         "max_lifespan_yr": 60.0,
+        "adult_mass_g": 500.0,
+        "is_immortal": false,
         "notes": "Three-toed box turtle (Testudines control)"
       },
       "assembly": {
@@ -470,9 +472,48 @@
         "scaffold_n50": 24249581,
         "contig_n50": 76614,
         "taxid": "2587831",
-        "is_refseq": true
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
       },
-      "top_sequences": [],
+      "top_sequences": [
+        {
+          "acc": "NW_020664409.1",
+          "slen": 113249593,
+          "title": "Scaffold58 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_020664417.1",
+          "slen": 97862717,
+          "title": "Scaffold66 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_020664419.1",
+          "slen": 82718114,
+          "title": "Scaffold68 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_020664447.1",
+          "slen": 80351367,
+          "title": "Scaffold96 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_020664393.1",
+          "slen": 75615494,
+          "title": "Scaffold42 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_020664420.1",
+          "slen": 67922085,
+          "title": "Scaffold69 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/925/995/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.fna.gz"
+        }
+      ],
       "genes": {
         "XRCC3": {
           "acc": "XM_026654234.2",
@@ -3251,6 +3292,4206 @@
           "slen": 14624068,
           "title": "III (assembled-molecule, III)",
           "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/052/911/875/GCA_052911875.1_C.elegans_CGC1_1.0/GCA_052911875.1_C.elegans_CGC1_1.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Kakapo": {
+      "meta": {
+        "key": "Kakapo",
+        "scientific_name": "Strigops habroptila",
+        "clade_group": "aves_extreme",
+        "max_lifespan_yr": 90.0,
+        "adult_mass_g": 2000.0,
+        "is_immortal": false,
+        "notes": "Flightless parrot; record avian lifespan (~90 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "6098431",
+        "assembly_acc": "GCF_004027225.2",
+        "assembly_name": "bStrHab1.2.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 83240647,
+        "contig_n50": 9454087,
+        "taxid": "2489341",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_044277.2",
+          "slen": 155644563,
+          "title": "S1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044278.2",
+          "slen": 123023803,
+          "title": "S2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044302.2",
+          "slen": 101869369,
+          "title": "S3 (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044279.2",
+          "slen": 89082643,
+          "title": "S4 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046358.1",
+          "slen": 86460390,
+          "title": "S5 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044281.2",
+          "slen": 83240647,
+          "title": "S6 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/027/225/GCF_004027225.2_bStrHab1.2.pri/GCF_004027225.2_bStrHab1.2.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "California_Condor": {
+      "meta": {
+        "key": "California_Condor",
+        "scientific_name": "Gymnogyps californianus",
+        "clade_group": "aves_long",
+        "max_lifespan_yr": 60.0,
+        "adult_mass_g": 9000.0,
+        "is_immortal": false,
+        "notes": "Giant New World vulture (~60 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "13571381",
+        "assembly_acc": "GCF_018139145.2",
+        "assembly_name": "ASM1813914v2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 85355094,
+        "contig_n50": 17075888,
+        "taxid": "33616",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_059471.1",
+          "slen": 219013480,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_059472.1",
+          "slen": 168219358,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_059473.1",
+          "slen": 128162544,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_059474.1",
+          "slen": 85536888,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_059500.1",
+          "slen": 85355094,
+          "title": "chrZ (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_059475.1",
+          "slen": 72277345,
+          "title": "chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/139/145/GCF_018139145.2_ASM1813914v2/GCF_018139145.2_ASM1813914v2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Golden_Eagle": {
+      "meta": {
+        "key": "Golden_Eagle",
+        "scientific_name": "Aquila chrysaetos",
+        "clade_group": "aves_long",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 4500.0,
+        "is_immortal": false,
+        "notes": "Apex raptor (~50 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "9982011",
+        "assembly_acc": "GCF_900496995.4",
+        "assembly_name": "bAquChr1.4",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 46934974,
+        "contig_n50": 21924221,
+        "taxid": "223781",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "LR606180.1",
+          "slen": 88216475,
+          "title": "Super_Scaffold_7 (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044030.1",
+          "slen": 88216475,
+          "title": "Super_Scaffold_7 (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044004.1",
+          "slen": 85456622,
+          "title": "scaffold_2_ctg1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044005.1",
+          "slen": 83001952,
+          "title": "Super_Scaffold_1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044006.1",
+          "slen": 79382107,
+          "title": "Super_Scaffold_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044007.1",
+          "slen": 77266225,
+          "title": "scaffold_4_ctg1 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/496/995/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Ostrich": {
+      "meta": {
+        "key": "Ostrich",
+        "scientific_name": "Struthio camelus",
+        "clade_group": "aves_basal",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 110000.0,
+        "is_immortal": false,
+        "notes": "Basal Palaeognathae giant flightless bird (~50 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "23180501",
+        "assembly_acc": "GCF_040807025.1",
+        "assembly_name": "bStrCam1.hap1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 84633522,
+        "contig_n50": 28829471,
+        "taxid": "8801",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_090942.1",
+          "slen": 225574516,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090943.1",
+          "slen": 173669338,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090944.1",
+          "slen": 148276681,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090982.1",
+          "slen": 89934196,
+          "title": "SUPER_Z (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090945.1",
+          "slen": 87969855,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090946.1",
+          "slen": 84633522,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/807/025/GCF_040807025.1_bStrCam1.hap1/GCF_040807025.1_bStrCam1.hap1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Emperor_Penguin": {
+      "meta": {
+        "key": "Emperor_Penguin",
+        "scientific_name": "Aptenodytes forsteri",
+        "clade_group": "aves_long",
+        "max_lifespan_yr": 40.0,
+        "adult_mass_g": 30000.0,
+        "is_immortal": false,
+        "notes": "Extreme cold/diving seabird (~40 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "182791",
+        "assembly_acc": "GCF_000699145.1",
+        "assembly_name": "ASM69914v1",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 5071598,
+        "contig_n50": 31730,
+        "taxid": "9233",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_008795129.1",
+          "slen": 28260285,
+          "title": "Scaffold15 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_008795695.1",
+          "slen": 20862333,
+          "title": "Scaffold2 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_008796044.1",
+          "slen": 20131626,
+          "title": "Scaffold54 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_008795405.1",
+          "slen": 19109958,
+          "title": "Scaffold193 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_008795909.1",
+          "slen": 14738694,
+          "title": "Scaffold53 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_008796218.1",
+          "slen": 14536300,
+          "title": "Scaffold8 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/145/GCF_000699145.1_ASM69914v1/GCF_000699145.1_ASM69914v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Rock_Pigeon": {
+      "meta": {
+        "key": "Rock_Pigeon",
+        "scientific_name": "Columba livia",
+        "clade_group": "aves_med",
+        "max_lifespan_yr": 35.0,
+        "adult_mass_g": 350.0,
+        "is_immortal": false,
+        "notes": "High Longevity Quotient (~35 yr at 350 g)"
+      },
+      "assembly": {
+        "assembly_uid": "22303221",
+        "assembly_acc": "GCF_036013475.1",
+        "assembly_name": "bColLiv1.pat.W.v2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 68980706,
+        "contig_n50": 14042120,
+        "taxid": "8932",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_088602.1",
+          "slen": 212386202,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088603.1",
+          "slen": 163726572,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088604.1",
+          "slen": 122092291,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088642.1",
+          "slen": 84824678,
+          "title": "SUPER_Z (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088605.1",
+          "slen": 78855516,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088606.1",
+          "slen": 68980706,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/013/475/GCF_036013475.1_bColLiv1.pat.W.v2/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Chicken": {
+      "meta": {
+        "key": "Chicken",
+        "scientific_name": "Gallus gallus",
+        "clade_group": "aves_med",
+        "max_lifespan_yr": 30.0,
+        "adult_mass_g": 2000.0,
+        "is_immortal": false,
+        "notes": "Canonical avian RefSeq reference (bGalGal1)"
+      },
+      "assembly": {
+        "assembly_uid": "23008551",
+        "assembly_acc": "GCA_040436645.1",
+        "assembly_name": "ASM4043664v1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 91836423,
+        "contig_n50": 91836423,
+        "taxid": "9031",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM080693.1",
+          "slen": 200008622,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM080694.1",
+          "slen": 152008718,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM080695.1",
+          "slen": 111448555,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM080696.1",
+          "slen": 91836423,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM080729.1",
+          "slen": 85954580,
+          "title": "chrZ (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM080697.1",
+          "slen": 59637269,
+          "title": "chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/436/645/GCA_040436645.1_ASM4043664v1/GCA_040436645.1_ASM4043664v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Mallard_Duck": {
+      "meta": {
+        "key": "Mallard_Duck",
+        "scientific_name": "Anas platyrhynchos",
+        "clade_group": "aves_med",
+        "max_lifespan_yr": 29.0,
+        "adult_mass_g": 1100.0,
+        "is_immortal": false,
+        "notes": "Galloanserae waterfowl RefSeq chr (~29 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "27154151",
+        "assembly_acc": "GCF_047663525.1",
+        "assembly_name": "IASCAAS_PekinDuck_T2T",
+        "assembly_status": "Complete Genome",
+        "scaffold_n50": 80154792,
+        "contig_n50": 80154792,
+        "taxid": "8839",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_092587.1",
+          "slen": 207482046,
+          "title": "Chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_092588.1",
+          "slen": 160154010,
+          "title": "Chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_092589.1",
+          "slen": 121451290,
+          "title": "Chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_092621.1",
+          "slen": 86241827,
+          "title": "ChrZ (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_092590.1",
+          "slen": 80154792,
+          "title": "Chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_092591.1",
+          "slen": 69322033,
+          "title": "Chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/663/525/GCF_047663525.1_IASCAAS_PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Budgerigar": {
+      "meta": {
+        "key": "Budgerigar",
+        "scientific_name": "Melopsittacus undulatus",
+        "clade_group": "aves_high_lq",
+        "max_lifespan_yr": 21.0,
+        "adult_mass_g": 35.0,
+        "is_immortal": false,
+        "notes": "Small parrot extreme LQ (~21 yr at ~35 g)"
+      },
+      "assembly": {
+        "assembly_uid": "6720861",
+        "assembly_acc": "GCF_012275295.1",
+        "assembly_name": "bMelUnd1.mat.Z",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 104092594,
+        "contig_n50": 16636420,
+        "taxid": "13146",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_047527.1",
+          "slen": 155071706,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047528.1",
+          "slen": 121023092,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047529.1",
+          "slen": 118160750,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047530.1",
+          "slen": 112750338,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047557.1",
+          "slen": 104092594,
+          "title": "SUPER_Z (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047531.1",
+          "slen": 87083378,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/275/295/GCF_012275295.1_bMelUnd1.mat.Z/GCF_012275295.1_bMelUnd1.mat.Z_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Hooded_Crow": {
+      "meta": {
+        "key": "Hooded_Crow",
+        "scientific_name": "Corvus cornix",
+        "clade_group": "aves_med",
+        "max_lifespan_yr": 20.0,
+        "adult_mass_g": 510.0,
+        "is_immortal": false,
+        "notes": "Large-brained corvid (~20 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "12577031",
+        "assembly_acc": "GCF_000738735.6",
+        "assembly_name": "ASM73873v6",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 73732264,
+        "contig_n50": 8553235,
+        "taxid": "932674",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_046333.1",
+          "slen": 154331614,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046332.1",
+          "slen": 117954051,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047056.1",
+          "slen": 114561924,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046357.1",
+          "slen": 75921448,
+          "title": "chrZ (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047057.1",
+          "slen": 73732264,
+          "title": "chr1A (assembled-molecule, 1A)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046334.1",
+          "slen": 72976050,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/738/735/GCF_000738735.6_ASM73873v6/GCF_000738735.6_ASM73873v6_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Zebra_Finch": {
+      "meta": {
+        "key": "Zebra_Finch",
+        "scientific_name": "Taeniopygia guttata",
+        "clade_group": "aves_short",
+        "max_lifespan_yr": 12.0,
+        "adult_mass_g": 12.5,
+        "is_immortal": false,
+        "notes": "Short-lived passerine model (~12 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "27840311",
+        "assembly_acc": "GCF_048771995.1",
+        "assembly_name": "bTaeGut7.mat",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 72089520,
+        "contig_n50": 65033001,
+        "taxid": "59729",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_133026.1",
+          "slen": 152518735,
+          "title": "chr2_mat (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133024.1",
+          "slen": 115909749,
+          "title": "chr1_mat (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133027.1",
+          "slen": 115612305,
+          "title": "chr3_mat (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133063.1",
+          "slen": 82218670,
+          "title": "chrZ_pat (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133028.1",
+          "slen": 73776267,
+          "title": "chr4_mat (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133025.1",
+          "slen": 72089520,
+          "title": "chr1A_mat (assembled-molecule, 1A)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/771/995/GCF_048771995.1_bTaeGut7.mat/GCF_048771995.1_bTaeGut7.mat_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Japanese_Quail": {
+      "meta": {
+        "key": "Japanese_Quail",
+        "scientific_name": "Coturnix japonica",
+        "clade_group": "aves_short",
+        "max_lifespan_yr": 6.0,
+        "adult_mass_g": 120.0,
+        "is_immortal": false,
+        "notes": "Short-lived galliform control (~6 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "30855321",
+        "assembly_acc": "GCF_054131305.1",
+        "assembly_name": "WE-NBRP24",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 56593093,
+        "contig_n50": 20383166,
+        "taxid": "93934",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_140663.1",
+          "slen": 179446270,
+          "title": "chr001 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_140664.1",
+          "slen": 139543344,
+          "title": "chr002 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_140665.1",
+          "slen": 104308931,
+          "title": "chr003 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_140666.1",
+          "slen": 91160527,
+          "title": "chr004 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_140702.1",
+          "slen": 74750235,
+          "title": "chrZ (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_140667.1",
+          "slen": 56593093,
+          "title": "chr005 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/131/305/GCF_054131305.1_WE-NBRP24/GCF_054131305.1_WE-NBRP24_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Tuatara": {
+      "meta": {
+        "key": "Tuatara",
+        "scientific_name": "Sphenodon punctatus",
+        "clade_group": "rhynchocephalia",
+        "max_lifespan_yr": 100.0,
+        "adult_mass_g": 600.0,
+        "is_immortal": false,
+        "notes": "Living fossil sister to Squamata (~100 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "1704631",
+        "assembly_acc": "GCA_003113815.1",
+        "assembly_name": "ASM311381v1",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 3052611,
+        "contig_n50": 27065,
+        "taxid": "8508",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "QEPC01011901.1",
+          "slen": 29987930,
+          "title": "ScrUdWx_712 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        },
+        {
+          "acc": "QEPC01013865.1",
+          "slen": 24512511,
+          "title": "ScrUdWx_695 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        },
+        {
+          "acc": "QEPC01000412.1",
+          "slen": 24297464,
+          "title": "ScrUdWx_67 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        },
+        {
+          "acc": "QEPC01011341.1",
+          "slen": 22139345,
+          "title": "ScrUdWx_577 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        },
+        {
+          "acc": "QEPC01009472.1",
+          "slen": 20829608,
+          "title": "ScrUdWx_270.1 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        },
+        {
+          "acc": "QEPC01010859.1",
+          "slen": 20087188,
+          "title": "ScrUdWx_2941 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/113/815/GCA_003113815.1_ASM311381v1/GCA_003113815.1_ASM311381v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Green_Sea_Turtle": {
+      "meta": {
+        "key": "Green_Sea_Turtle",
+        "scientific_name": "Chelonia mydas",
+        "clade_group": "testudines_long",
+        "max_lifespan_yr": 75.0,
+        "adult_mass_g": 160000.0,
+        "is_immortal": false,
+        "notes": "Marine chelonioid sea turtle (~75 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "10499771",
+        "assembly_acc": "GCF_015237465.2",
+        "assembly_name": "rCheMyd1.pri.v2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 134428053,
+        "contig_n50": 39415510,
+        "taxid": "8469",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_057849.1",
+          "slen": 348265484,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_057850.1",
+          "slen": 262513884,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_057851.1",
+          "slen": 204120564,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_057852.1",
+          "slen": 142324156,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_051246.2",
+          "slen": 134428053,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_051245.2",
+          "slen": 133272604,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/237/465/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Saltwater_Crocodile": {
+      "meta": {
+        "key": "Saltwater_Crocodile",
+        "scientific_name": "Crocodylus porosus",
+        "clade_group": "archosaur_long",
+        "max_lifespan_yr": 70.0,
+        "adult_mass_g": 450000.0,
+        "is_immortal": false,
+        "notes": "Largest living crocodylian (~70 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "793041",
+        "assembly_acc": "GCF_001723895.1",
+        "assembly_name": "CroPor_comp1",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 84437661,
+        "contig_n50": 34073,
+        "taxid": "8502",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_017728886.1",
+          "slen": 270692262,
+          "title": "scaffold_1 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_017728906.1",
+          "slen": 203625132,
+          "title": "scaffold_28 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_017728931.1",
+          "slen": 143779068,
+          "title": "scaffold_50 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_017728943.1",
+          "slen": 131974632,
+          "title": "scaffold_61 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_017728947.1",
+          "slen": 117929553,
+          "title": "scaffold_65 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_017728918.1",
+          "slen": 109106476,
+          "title": "scaffold_39 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/895/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Leatherback_Turtle": {
+      "meta": {
+        "key": "Leatherback_Turtle",
+        "scientific_name": "Dermochelys coriacea",
+        "clade_group": "testudines_med",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 380000.0,
+        "is_immortal": false,
+        "notes": "Pelagic soft-carapace Cryptodira (~50 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "10778201",
+        "assembly_acc": "GCF_009764565.3",
+        "assembly_name": "rDerCor1.pri.v4",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 137568771,
+        "contig_n50": 7029801,
+        "taxid": "27794",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_050068.2",
+          "slen": 354452888,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_050069.1",
+          "slen": 272704568,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_050070.1",
+          "slen": 212168110,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_050071.1",
+          "slen": 146520673,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_050072.1",
+          "slen": 137568771,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_050073.1",
+          "slen": 131128815,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/764/565/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Red_Bellied_Shortneck": {
+      "meta": {
+        "key": "Red_Bellied_Shortneck",
+        "scientific_name": "Emydura subglobosa",
+        "clade_group": "testudines_pleuro",
+        "max_lifespan_yr": 35.0,
+        "adult_mass_g": 1200.0,
+        "is_immortal": false,
+        "notes": "First Pleurodira (side-necked) turtle control (~210 Myr vs Cryptodira)"
+      },
+      "assembly": {
+        "assembly_uid": "30959101",
+        "assembly_acc": "GCA_054346155.1",
+        "assembly_name": "ASM5434615v1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 122085354,
+        "contig_n50": 99727220,
+        "taxid": "251359",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM135907.1",
+          "slen": 310450602,
+          "title": "scaffold_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM135908.1",
+          "slen": 243005422,
+          "title": "scaffold_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM135909.1",
+          "slen": 198386230,
+          "title": "scaffold_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM135910.1",
+          "slen": 143465836,
+          "title": "scaffold_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM135911.1",
+          "slen": 122085354,
+          "title": "scaffold_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM135912.1",
+          "slen": 119629071,
+          "title": "scaffold_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/346/155/GCA_054346155.1_ASM5434615v1/GCA_054346155.1_ASM5434615v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Komodo_Dragon": {
+      "meta": {
+        "key": "Komodo_Dragon",
+        "scientific_name": "Varanus komodoensis",
+        "clade_group": "reptile_long",
+        "max_lifespan_yr": 30.0,
+        "adult_mass_g": 70000.0,
+        "is_immortal": false,
+        "notes": "Largest living lizard (~30 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "2580521",
+        "assembly_acc": "GCF_004798865.1",
+        "assembly_name": "ASM479886v1",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 23831982,
+        "contig_n50": 189463,
+        "taxid": "61221",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_025335268.1",
+          "slen": 138280312,
+          "title": "scaffold1 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_025335568.1",
+          "slen": 69819662,
+          "title": "scaffold2 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_025335761.1",
+          "slen": 67745813,
+          "title": "scaffold3 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_025335941.1",
+          "slen": 62500231,
+          "title": "scaffold4 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_025336087.1",
+          "slen": 55759079,
+          "title": "scaffold5 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_025336481.1",
+          "slen": 41621138,
+          "title": "scaffold8 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/798/865/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Garter_Snake": {
+      "meta": {
+        "key": "Garter_Snake",
+        "scientific_name": "Thamnophis elegans",
+        "clade_group": "reptile_snake",
+        "max_lifespan_yr": 18.0,
+        "adult_mass_g": 120.0,
+        "is_immortal": false,
+        "notes": "Serpentes RefSeq chr control (~18 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "5410031",
+        "assembly_acc": "GCF_009769535.1",
+        "assembly_name": "rThaEle1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 100851885,
+        "contig_n50": 4620601,
+        "taxid": "35005",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_045541.1",
+          "slen": 186725308,
+          "title": "Super_Scaffold_2 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045542.1",
+          "slen": 174860051,
+          "title": "Super_Scaffold_1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045543.1",
+          "slen": 152012178,
+          "title": "Super_Scaffold_4 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045558.1",
+          "slen": 145130870,
+          "title": "Super_Scaffold_5 (assembled-molecule, Z)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045544.1",
+          "slen": 142845885,
+          "title": "Super_Scaffold_3 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045545.1",
+          "slen": 100851885,
+          "title": "Super_Scaffold_6 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/769/535/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Coelacanth": {
+      "meta": {
+        "key": "Coelacanth",
+        "scientific_name": "Latimeria chalumnae",
+        "clade_group": "sarcop_basal",
+        "max_lifespan_yr": 100.0,
+        "adult_mass_g": 65000.0,
+        "is_immortal": false,
+        "notes": "Living fossil lobe-finned fish (~100 yr otolith age)"
+      },
+      "assembly": {
+        "assembly_uid": "21889551",
+        "assembly_acc": "GCF_037176945.1",
+        "assembly_name": "fLatCha1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 188107785,
+        "contig_n50": 42076942,
+        "taxid": "7897",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_088139.1",
+          "slen": 432068277,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088140.1",
+          "slen": 383788744,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088141.1",
+          "slen": 287409256,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088142.1",
+          "slen": 264120050,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088143.1",
+          "slen": 188107785,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_088144.1",
+          "slen": 172207807,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/176/945/GCF_037176945.1_fLatCha1.pri/GCF_037176945.1_fLatCha1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Australian_Lungfish": {
+      "meta": {
+        "key": "Australian_Lungfish",
+        "scientific_name": "Neoceratodus forsteri",
+        "clade_group": "sarcop_basal",
+        "max_lifespan_yr": 90.0,
+        "adult_mass_g": 10000.0,
+        "is_immortal": false,
+        "notes": "Closest living fish relative of tetrapods (~90 yr; 400Mb cap)"
+      },
+      "assembly": {
+        "assembly_uid": "16614281",
+        "assembly_acc": "GCA_016271365.2",
+        "assembly_name": "neoFor_v3.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 1485207024,
+        "contig_n50": 1402697193,
+        "taxid": "7892",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM057456.1",
+          "slen": 1889054178,
+          "title": "scaf03.2 (assembled-molecule, 3_2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM057449.1",
+          "slen": 1884713947,
+          "title": "scaf01.1 (assembled-molecule, 1_1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM057452.1",
+          "slen": 1883429098,
+          "title": "scaf02.1 (assembled-molecule, 2_1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM057450.1",
+          "slen": 1818666345,
+          "title": "scaf01.2 (assembled-molecule, 1_2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM057455.1",
+          "slen": 1805684170,
+          "title": "scaf03.1 (assembled-molecule, 3_1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM028129.1",
+          "slen": 1751869518,
+          "title": "scaf05 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/271/365/GCA_016271365.2_neoFor_v3.1/GCA_016271365.2_neoFor_v3.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Common_Toad": {
+      "meta": {
+        "key": "Common_Toad",
+        "scientific_name": "Bufo bufo",
+        "clade_group": "amphibia_long",
+        "max_lifespan_yr": 36.0,
+        "adult_mass_g": 45.0,
+        "is_immortal": false,
+        "notes": "Long-lived anuran (~36 yr, DToL chr)"
+      },
+      "assembly": {
+        "assembly_uid": "9298081",
+        "assembly_acc": "GCF_905171765.1",
+        "assembly_name": "aBufBuf1.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 635713434,
+        "contig_n50": 3959750,
+        "taxid": "8384",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_053389.1",
+          "slen": 843366180,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_053390.1",
+          "slen": 842558404,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_053391.1",
+          "slen": 707956555,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_053392.1",
+          "slen": 635713434,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_053393.1",
+          "slen": 567300182,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_053394.1",
+          "slen": 439630435,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/765/GCF_905171765.1_aBufBuf1.1/GCF_905171765.1_aBufBuf1.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "African_Clawed_Frog": {
+      "meta": {
+        "key": "African_Clawed_Frog",
+        "scientific_name": "Xenopus laevis",
+        "clade_group": "amphibia_med",
+        "max_lifespan_yr": 30.0,
+        "adult_mass_g": 120.0,
+        "is_immortal": false,
+        "notes": "Allotetraploid amphibian RefSeq reference (~30 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "9809711",
+        "assembly_acc": "GCF_017654675.1",
+        "assembly_name": "Xenopus_laevis_v10.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 155250555,
+        "contig_n50": 22451507,
+        "taxid": "8355",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_054371.1",
+          "slen": 233740091,
+          "title": "Chr1L (assembled-molecule, 1L)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054372.1",
+          "slen": 202412971,
+          "title": "Chr1S (assembled-molecule, 1S)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054373.1",
+          "slen": 191000147,
+          "title": "Chr2L (assembled-molecule, 2L)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054379.1",
+          "slen": 171415385,
+          "title": "Chr5L (assembled-molecule, 5L)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054374.1",
+          "slen": 169306101,
+          "title": "Chr2S (assembled-molecule, 2S)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054381.1",
+          "slen": 164223596,
+          "title": "Chr6L (assembled-molecule, 6L)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/654/675/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Axolotl": {
+      "meta": {
+        "key": "Axolotl",
+        "scientific_name": "Ambystoma mexicanum",
+        "clade_group": "amphibia_regen",
+        "max_lifespan_yr": 25.0,
+        "adult_mass_g": 110.0,
+        "is_immortal": false,
+        "notes": "Extreme limb/brain regeneration (~25 yr; 400Mb cap)"
+      },
+      "assembly": {
+        "assembly_uid": "23259221",
+        "assembly_acc": "GCF_040938575.1",
+        "assembly_name": "UKY_AmexF1_1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 1489131749,
+        "contig_n50": 23068610,
+        "taxid": "8296",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_090929.1",
+          "slen": 1740248193,
+          "title": "Mex_chr8 (assembled-molecule, 8)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090932.1",
+          "slen": 1712875843,
+          "title": "Mex_chr10 (assembled-molecule, 10)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090937.1",
+          "slen": 1688878803,
+          "title": "Mex_chr6q (assembled-molecule, 6q)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090931.1",
+          "slen": 1562490720,
+          "title": "Mex_chr9 (assembled-molecule, 9)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090922.1",
+          "slen": 1556349587,
+          "title": "Mex_chr1q (assembled-molecule, 1q)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090935.1",
+          "slen": 1555688883,
+          "title": "Mex_chr6p (assembled-molecule, 6p)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/938/575/GCF_040938575.1_UKY_AmexF1_1/GCF_040938575.1_UKY_AmexF1_1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Two_Lined_Caecilian": {
+      "meta": {
+        "key": "Two_Lined_Caecilian",
+        "scientific_name": "Rhinatrema bivittatum",
+        "clade_group": "amphibia_basal",
+        "max_lifespan_yr": 15.0,
+        "adult_mass_g": 30.0,
+        "is_immortal": false,
+        "notes": "Limbless Gymnophiona amphibian (~15 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "9972531",
+        "assembly_acc": "GCF_901001135.2",
+        "assembly_name": "aRhiBiv1.2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 486875112,
+        "contig_n50": 3216284,
+        "taxid": "194408",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_042615.1",
+          "slen": 839681426,
+          "title": "Super_scaffold_2 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042616.1",
+          "slen": 825560060,
+          "title": "Super_scaffold_4 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042617.1",
+          "slen": 595904407,
+          "title": "Super_scaffold_1 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042618.1",
+          "slen": 486875112,
+          "title": "Super_scaffold_3 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042619.1",
+          "slen": 387033265,
+          "title": "Super_scaffold_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042620.1",
+          "slen": 371528181,
+          "title": "Super_scaffold_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/001/135/GCF_901001135.2_aRhiBiv1.2/GCF_901001135.2_aRhiBiv1.2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Western_Clawed_Frog": {
+      "meta": {
+        "key": "Western_Clawed_Frog",
+        "scientific_name": "Xenopus tropicalis",
+        "clade_group": "amphibia_short",
+        "max_lifespan_yr": 12.0,
+        "adult_mass_g": 15.0,
+        "is_immortal": false,
+        "notes": "Compact diploid amphibian RefSeq control (~12 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "5323661",
+        "assembly_acc": "GCF_000004195.4",
+        "assembly_name": "UCB_Xtro_10.0",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 153961319,
+        "contig_n50": 14634335,
+        "taxid": "8364",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_030677.2",
+          "slen": 217471166,
+          "title": "Chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_030678.2",
+          "slen": 181034961,
+          "title": "Chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_030681.2",
+          "slen": 164033575,
+          "title": "Chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_030682.2",
+          "slen": 154486312,
+          "title": "Chr6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_030680.2",
+          "slen": 153961319,
+          "title": "Chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_030679.2",
+          "slen": 153873357,
+          "title": "Chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/195/GCF_000004195.4_UCB_Xtro_10.0/GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Whale_Shark": {
+      "meta": {
+        "key": "Whale_Shark",
+        "scientific_name": "Rhincodon typus",
+        "clade_group": "shark_long",
+        "max_lifespan_yr": 100.0,
+        "adult_mass_g": 15000000.0,
+        "is_immortal": false,
+        "notes": "Largest living fish (~100 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "11966261",
+        "assembly_acc": "GCF_021869965.1",
+        "assembly_name": "sRhiTyp1.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 70796938,
+        "contig_n50": 48454,
+        "taxid": "259920",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_063332.1",
+          "slen": 178270547,
+          "title": "hic_rhity00000001 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_063333.1",
+          "slen": 150996143,
+          "title": "hic_rhity00000002 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_063334.1",
+          "slen": 128789535,
+          "title": "hic_rhity00000003 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_063335.1",
+          "slen": 121396903,
+          "title": "hic_rhity00000004 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_063336.1",
+          "slen": 120224078,
+          "title": "hic_rhity00000005 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_063337.1",
+          "slen": 108604316,
+          "title": "hic_rhity00000006 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/869/965/GCF_021869965.1_sRhiTyp1.1/GCF_021869965.1_sRhiTyp1.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "European_Eel": {
+      "meta": {
+        "key": "European_Eel",
+        "scientific_name": "Anguilla anguilla",
+        "clade_group": "fish_long",
+        "max_lifespan_yr": 85.0,
+        "adult_mass_g": 1500.0,
+        "is_immortal": false,
+        "notes": "Long-lived basal teleost (~85 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "7287991",
+        "assembly_acc": "GCF_013347855.1",
+        "assembly_name": "fAngAng1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 57205429,
+        "contig_n50": 5114673,
+        "taxid": "7936",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_049201.1",
+          "slen": 88055840,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_049202.1",
+          "slen": 76644419,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_049203.1",
+          "slen": 71675879,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_049204.1",
+          "slen": 68139601,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_049205.1",
+          "slen": 66103252,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_049206.1",
+          "slen": 62028450,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/347/855/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Great_White_Shark": {
+      "meta": {
+        "key": "Great_White_Shark",
+        "scientific_name": "Carcharodon carcharias",
+        "clade_group": "shark_long",
+        "max_lifespan_yr": 70.0,
+        "adult_mass_g": 1100000.0,
+        "is_immortal": false,
+        "notes": "Apex lamnid shark (~70 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "9678721",
+        "assembly_acc": "GCF_017639515.1",
+        "assembly_name": "sCarCar2.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 169918123,
+        "contig_n50": 6544962,
+        "taxid": "13397",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_054467.1",
+          "slen": 274107945,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054468.1",
+          "slen": 239769335,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054469.1",
+          "slen": 233268383,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054470.1",
+          "slen": 205643877,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054471.1",
+          "slen": 201867306,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_054472.1",
+          "slen": 199472098,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/639/515/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Common_Carp": {
+      "meta": {
+        "key": "Common_Carp",
+        "scientific_name": "Cyprinus carpio",
+        "clade_group": "fish_long",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 5000.0,
+        "is_immortal": false,
+        "notes": "Long-lived cyprinid teleost (~50 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "28892961",
+        "assembly_acc": "GCF_050881965.1",
+        "assembly_name": "ASM5088196v1",
+        "assembly_status": "Complete Genome",
+        "scaffold_n50": 30447840,
+        "contig_n50": 30447840,
+        "taxid": "7962",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_143768.1",
+          "slen": 49015229,
+          "title": "B3 (assembled-molecule, B3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_143747.1",
+          "slen": 47587856,
+          "title": "A7 (assembled-molecule, A7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_143772.1",
+          "slen": 44348951,
+          "title": "B7 (assembled-molecule, B7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_143745.1",
+          "slen": 43375910,
+          "title": "A5 (assembled-molecule, A5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_143787.1",
+          "slen": 39823555,
+          "title": "B22 (assembled-molecule, B22)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_143744.1",
+          "slen": 39657765,
+          "title": "A4 (assembled-molecule, A4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/881/965/GCF_050881965.1_ASM5088196v1/GCF_050881965.1_ASM5088196v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Atlantic_Halibut": {
+      "meta": {
+        "key": "Atlantic_Halibut",
+        "scientific_name": "Hippoglossus hippoglossus",
+        "clade_group": "fish_long",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 35000.0,
+        "is_immortal": false,
+        "notes": "Long-lived flatfish (~50 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "5428201",
+        "assembly_acc": "GCF_009819705.1",
+        "assembly_name": "fHipHip1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 26312018,
+        "contig_n50": 7020318,
+        "taxid": "8267",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_047153.1",
+          "slen": 32675587,
+          "title": "S1 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047155.1",
+          "slen": 30753830,
+          "title": "S2 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047151.1",
+          "slen": 30597443,
+          "title": "S9 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047159.1",
+          "slen": 29170869,
+          "title": "S3 (assembled-molecule, 9)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047163.1",
+          "slen": 29083852,
+          "title": "S22 (assembled-molecule, 13)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_047156.1",
+          "slen": 28531750,
+          "title": "S4 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/819/705/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Thorny_Skate": {
+      "meta": {
+        "key": "Thorny_Skate",
+        "scientific_name": "Amblyraja radiata",
+        "clade_group": "shark_skate",
+        "max_lifespan_yr": 28.0,
+        "adult_mass_g": 6000.0,
+        "is_immortal": false,
+        "notes": "Batoidea skate outgroup (~28 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "9663611",
+        "assembly_acc": "GCF_010909765.1",
+        "assembly_name": "sAmbRad1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 62052929,
+        "contig_n50": 1462921,
+        "taxid": "386614",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_045956.1",
+          "slen": 193168304,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045957.1",
+          "slen": 151573699,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045958.1",
+          "slen": 131315132,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045959.1",
+          "slen": 121814736,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045960.1",
+          "slen": 115635243,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045961.1",
+          "slen": 104925409,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/909/765/GCF_010909765.1_sAmbRad1.pri/GCF_010909765.1_sAmbRad1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Sterlet_Sturgeon": {
+      "meta": {
+        "key": "Sterlet_Sturgeon",
+        "scientific_name": "Acipenser ruthenus",
+        "clade_group": "fish_basal",
+        "max_lifespan_yr": 27.0,
+        "adult_mass_g": 2000.0,
+        "is_immortal": false,
+        "notes": "Basal Chondrostei sturgeon (~27 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "12718201",
+        "assembly_acc": "GCF_902713425.1",
+        "assembly_name": "fAciRut3.2 maternal haplotype",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 42723358,
+        "contig_n50": 8776027,
+        "taxid": "7906",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_081189.1",
+          "slen": 120284971,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_081190.1",
+          "slen": 117442607,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_081191.1",
+          "slen": 107861399,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_081192.1",
+          "slen": 107546964,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_081193.1",
+          "slen": 89158644,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_081194.1",
+          "slen": 82796169,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/425/GCF_902713425.1_fAciRut3.2_maternal_haplotype/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Atlantic_Cod": {
+      "meta": {
+        "key": "Atlantic_Cod",
+        "scientific_name": "Gadus morhua",
+        "clade_group": "fish_med",
+        "max_lifespan_yr": 25.0,
+        "adult_mass_g": 10000.0,
+        "is_immortal": false,
+        "notes": "Gadiform marine teleost (~25 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "4119451",
+        "assembly_acc": "GCF_902167405.1",
+        "assembly_name": "gadMor3.0",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 28732775,
+        "contig_n50": 1015663,
+        "taxid": "8049",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_044051.1",
+          "slen": 43798135,
+          "title": "Super_Scaffold_16 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044063.1",
+          "slen": 34794352,
+          "title": "Super_Scaffold_17 (assembled-molecule, 16)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044054.1",
+          "slen": 34137969,
+          "title": "Super_Scaffold_12 (assembled-molecule, 7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044050.1",
+          "slen": 30954429,
+          "title": "Super_Scaffold_18 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044059.1",
+          "slen": 30948897,
+          "title": "Super_Scaffold_14 (assembled-molecule, 12)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_044048.1",
+          "slen": 30875876,
+          "title": "Super_Scaffold_20 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/405/GCF_902167405.1_gadMor3.0/GCF_902167405.1_gadMor3.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Elephant_Shark": {
+      "meta": {
+        "key": "Elephant_Shark",
+        "scientific_name": "Callorhinchus milii",
+        "clade_group": "shark_chimera",
+        "max_lifespan_yr": 20.0,
+        "adult_mass_g": 4000.0,
+        "is_immortal": false,
+        "notes": "Holocephali chimera; slowest-evolving vertebrate genome (~20 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "10355881",
+        "assembly_acc": "GCF_018977255.1",
+        "assembly_name": "IMCB_Cmil_1.0",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 69331348,
+        "contig_n50": 1626615,
+        "taxid": "7868",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_024704742.1",
+          "slen": 139202109,
+          "title": "Scaffold1 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_024704743.1",
+          "slen": 125603275,
+          "title": "Scaffold2 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_024704744.1",
+          "slen": 99087298,
+          "title": "Scaffold3 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_024704745.1",
+          "slen": 81177816,
+          "title": "Scaffold4 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_024704746.1",
+          "slen": 69331348,
+          "title": "Scaffold5 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_024704747.1",
+          "slen": 31032473,
+          "title": "Scaffold6 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/977/255/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Spotted_Gar": {
+      "meta": {
+        "key": "Spotted_Gar",
+        "scientific_name": "Lepisosteus oculatus",
+        "clade_group": "fish_basal",
+        "max_lifespan_yr": 18.0,
+        "adult_mass_g": 2500.0,
+        "is_immortal": false,
+        "notes": "Slow-evolving Holostei bridge to tetrapods (~18 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "23281941",
+        "assembly_acc": "GCF_040954835.1",
+        "assembly_name": "fLepOcu1.hap2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 47769348,
+        "contig_n50": 20019514,
+        "taxid": "7918",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_090696.1",
+          "slen": 78916909,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090697.1",
+          "slen": 78346572,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090698.1",
+          "slen": 75406407,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090699.1",
+          "slen": 66802294,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090700.1",
+          "slen": 61574481,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_090701.1",
+          "slen": 60236753,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/954/835/GCF_040954835.1_fLepOcu1.hap2/GCF_040954835.1_fLepOcu1.hap2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Small_Spotted_Catshark": {
+      "meta": {
+        "key": "Small_Spotted_Catshark",
+        "scientific_name": "Scyliorhinus canicula",
+        "clade_group": "shark_short",
+        "max_lifespan_yr": 15.0,
+        "adult_mass_g": 1200.0,
+        "is_immortal": false,
+        "notes": "Shorter-lived shark control (~15 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "9650871",
+        "assembly_acc": "GCF_902713615.2",
+        "assembly_name": "sScyCan1.2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 198790641,
+        "contig_n50": 1862211,
+        "taxid": "7830",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_052146.1",
+          "slen": 313568160,
+          "title": "S3 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052147.1",
+          "slen": 289498315,
+          "title": "S27 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052148.1",
+          "slen": 277254249,
+          "title": "S1 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052149.1",
+          "slen": 244324502,
+          "title": "S29 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052150.1",
+          "slen": 233859027,
+          "title": "S28 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052151.1",
+          "slen": 225974235,
+          "title": "S4 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/713/615/GCF_902713615.2_sScyCan1.2/GCF_902713615.2_sScyCan1.2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Pufferfish_Fugu": {
+      "meta": {
+        "key": "Pufferfish_Fugu",
+        "scientific_name": "Takifugu rubripes",
+        "clade_group": "fish_compact",
+        "max_lifespan_yr": 10.0,
+        "adult_mass_g": 1500.0,
+        "is_immortal": false,
+        "notes": "Ultra-compact ~390 Mb vertebrate genome control (~10 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "9977461",
+        "assembly_acc": "GCF_901000725.3",
+        "assembly_name": "fTakRub1.3",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 16705553,
+        "contig_n50": 3136617,
+        "taxid": "31033",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_042285.1",
+          "slen": 29232231,
+          "title": "scaffold_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042297.1",
+          "slen": 21507415,
+          "title": "scaffold_13 (assembled-molecule, 13)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042305.1",
+          "slen": 20050447,
+          "title": "scaffold_21 (assembled-molecule, 21)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042292.1",
+          "slen": 19721368,
+          "title": "scaffold_8 (assembled-molecule, 8)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042303.1",
+          "slen": 19418397,
+          "title": "scaffold_19 (assembled-molecule, 19)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_042304.1",
+          "slen": 18239318,
+          "title": "scaffold_20 (assembled-molecule, 20)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/901/000/725/GCF_901000725.3_fTakRub1.3/GCF_901000725.3_fTakRub1.3_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Sea_Lamprey": {
+      "meta": {
+        "key": "Sea_Lamprey",
+        "scientific_name": "Petromyzon marinus",
+        "clade_group": "agnatha_basal",
+        "max_lifespan_yr": 10.0,
+        "adult_mass_g": 900.0,
+        "is_immortal": false,
+        "notes": "Jawless vertebrate root (Agnatha, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "27916661",
+        "assembly_acc": "GCF_048934315.1",
+        "assembly_name": "UKy_Petmar_22M1.pri1.0",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 13495987,
+        "contig_n50": 4594409,
+        "taxid": "7757",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_133667.1",
+          "slen": 37671560,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133689.1",
+          "slen": 32802777,
+          "title": "chr23 (assembled-molecule, 23)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133668.1",
+          "slen": 29380143,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133669.1",
+          "slen": 27325258,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133670.1",
+          "slen": 26672819,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133677.1",
+          "slen": 24974701,
+          "title": "chr11 (assembled-molecule, 11)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/934/315/GCF_048934315.1_UKy_Petmar_22M1.pri1.0/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Zebrafish": {
+      "meta": {
+        "key": "Zebrafish",
+        "scientific_name": "Danio rerio",
+        "clade_group": "fish_short",
+        "max_lifespan_yr": 5.5,
+        "adult_mass_g": 0.5,
+        "is_immortal": false,
+        "notes": "Canonical short-lived teleost model (~5.5 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "35360201",
+        "assembly_acc": "GCF_052040795.2",
+        "assembly_name": "GRCz13ab",
+        "assembly_status": "Complete Genome",
+        "scaffold_n50": 59431669,
+        "contig_n50": 59431669,
+        "taxid": "7955",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_141024.2",
+          "slen": 81415375,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141027.1",
+          "slen": 81255207,
+          "title": "chr7 (assembled-molecule, 7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141025.1",
+          "slen": 80337423,
+          "title": "chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141023.1",
+          "slen": 68254675,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141022.1",
+          "slen": 63929756,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141026.1",
+          "slen": 62577045,
+          "title": "chr6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/040/795/GCF_052040795.2_GRCz13ab/GCF_052040795.2_GRCz13ab_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Orca": {
+      "meta": {
+        "key": "Orca",
+        "scientific_name": "Orcinus orca",
+        "clade_group": "mammal_peto",
+        "max_lifespan_yr": 90.0,
+        "adult_mass_g": 4000000.0,
+        "is_immortal": false,
+        "notes": "Long-lived toothed whale (~90 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "12881371",
+        "assembly_acc": "GCF_937001465.1",
+        "assembly_name": "mOrcOrc1.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 114219206,
+        "contig_n50": 45583382,
+        "taxid": "9733",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_064559.1",
+          "slen": 212697510,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064560.1",
+          "slen": 201926916,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064561.1",
+          "slen": 185155944,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064562.1",
+          "slen": 154893898,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064563.1",
+          "slen": 149304827,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064580.1",
+          "slen": 132499998,
+          "title": "SUPER_X (assembled-molecule, X)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/937/001/465/GCF_937001465.1_mOrcOrc1.1/GCF_937001465.1_mOrcOrc1.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Sperm_Whale": {
+      "meta": {
+        "key": "Sperm_Whale",
+        "scientific_name": "Physeter catodon",
+        "clade_group": "mammal_peto",
+        "max_lifespan_yr": 70.0,
+        "adult_mass_g": 35000000.0,
+        "is_immortal": false,
+        "notes": "Deep-diving giant cetacean (~70 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "16316381",
+        "assembly_acc": "GCF_002837175.3",
+        "assembly_name": "ASM283717v5",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 122182240,
+        "contig_n50": 42877,
+        "taxid": "9755",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_041224.1",
+          "slen": 182843547,
+          "title": "pseudo-chr11 (assembled-molecule, 11)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041221.1",
+          "slen": 161983147,
+          "title": "pseudo-chr8 (assembled-molecule, 8)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041220.1",
+          "slen": 158831508,
+          "title": "pseudo-chr7 (assembled-molecule, 7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041217.1",
+          "slen": 147307960,
+          "title": "pseudo-chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041214.2",
+          "slen": 145741392,
+          "title": "pseudo-chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041215.1",
+          "slen": 138938390,
+          "title": "pseudo-chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/837/175/GCF_002837175.3_ASM283717v5/GCF_002837175.3_ASM283717v5_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Chimpanzee": {
+      "meta": {
+        "key": "Chimpanzee",
+        "scientific_name": "Pan troglodytes",
+        "clade_group": "mammal_primate",
+        "max_lifespan_yr": 60.0,
+        "adult_mass_g": 45000.0,
+        "is_immortal": false,
+        "notes": "Closest human relative (~60 yr, T2T RefSeq)"
+      },
+      "assembly": {
+        "assembly_uid": "25785171",
+        "assembly_acc": "GCF_028858775.2",
+        "assembly_name": "NHGRI_mPanTro3-v2.1_pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 146288486,
+        "contig_n50": 146288486,
+        "taxid": "9598",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_072398.2",
+          "slen": 231299448,
+          "title": "chr1_hap1_hsa1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_086015.1",
+          "slen": 201579334,
+          "title": "chr2_hap1_hsa3 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_072401.2",
+          "slen": 191670129,
+          "title": "chr3_hap1_hsa4 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_072403.2",
+          "slen": 183320697,
+          "title": "chr5_hap1_hsa6 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_072402.2",
+          "slen": 178964043,
+          "title": "chr4_hap1_hsa5 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_072404.2",
+          "slen": 174648847,
+          "title": "chr6_hap1_hsa7 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/775/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Horse": {
+      "meta": {
+        "key": "Horse",
+        "scientific_name": "Equus caballus",
+        "clade_group": "mammal_ungulate",
+        "max_lifespan_yr": 57.0,
+        "adult_mass_g": 450000.0,
+        "is_immortal": false,
+        "notes": "Long-lived perissodactyl (~57 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "23434311",
+        "assembly_acc": "GCF_041296265.1",
+        "assembly_name": "TB-T2T",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 99223387,
+        "contig_n50": 99223387,
+        "taxid": "9796",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_091684.1",
+          "slen": 199560798,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_091715.1",
+          "slen": 146127322,
+          "title": "chrX (assembled-molecule, X)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_091685.1",
+          "slen": 126756713,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_091686.1",
+          "slen": 125508388,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_091687.1",
+          "slen": 113754244,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_091697.1",
+          "slen": 109711571,
+          "title": "chr14 (assembled-molecule, 14)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/296/265/GCF_041296265.1_TB-T2T/GCF_041296265.1_TB-T2T_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Short_Beaked_Echidna": {
+      "meta": {
+        "key": "Short_Beaked_Echidna",
+        "scientific_name": "Tachyglossus aculeatus",
+        "clade_group": "mammal_monotreme",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 4500.0,
+        "is_immortal": false,
+        "notes": "Long-lived egg-laying monotreme (~50 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "8746651",
+        "assembly_acc": "GCF_015852505.1",
+        "assembly_name": "mTacAcu1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 63379719,
+        "contig_n50": 19859057,
+        "taxid": "9261",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_052067.1",
+          "slen": 176423766,
+          "title": "SUPER_1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052066.1",
+          "slen": 171479429,
+          "title": "SUPER_2 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052069.1",
+          "slen": 138035576,
+          "title": "SUPER_3 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052101.1",
+          "slen": 136327385,
+          "title": "SUPER_X1 (assembled-molecule, X1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052068.1",
+          "slen": 109674295,
+          "title": "SUPER_4 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_052070.1",
+          "slen": 106626689,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/852/505/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Greater_Horseshoe_Bat": {
+      "meta": {
+        "key": "Greater_Horseshoe_Bat",
+        "scientific_name": "Rhinolophus ferrumequinum",
+        "clade_group": "mammal_bat",
+        "max_lifespan_yr": 30.5,
+        "adult_mass_g": 22.0,
+        "is_immortal": false,
+        "notes": "Extreme-LQ echolocating bat (~30.5 yr at 22 g, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "13744431",
+        "assembly_acc": "GCF_004115265.1",
+        "assembly_name": "mRhiFer1_v1.p",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 88025743,
+        "contig_n50": 31900497,
+        "taxid": "59479",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_046284.1",
+          "slen": 124933378,
+          "title": "scaffold_80_arrow_ctg1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046285.1",
+          "slen": 109261889,
+          "title": "scaffold_5_arrow_ctg1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046287.1",
+          "slen": 106206046,
+          "title": "scaffold_36_arrow_ctg1 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046286.1",
+          "slen": 104300736,
+          "title": "scaffold_36_arrow_ctg1_5 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046289.1",
+          "slen": 101153585,
+          "title": "scaffold_58_arrow_ctg1 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_046290.1",
+          "slen": 100276429,
+          "title": "scaffold_17_arrow_ctg1_1 (assembled-molecule, 7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/265/GCF_004115265.1_mRhiFer1_v1.p/GCF_004115265.1_mRhiFer1_v1.p_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Dog": {
+      "meta": {
+        "key": "Dog",
+        "scientific_name": "Canis lupus familiaris",
+        "clade_group": "mammal_carnivore",
+        "max_lifespan_yr": 24.0,
+        "adult_mass_g": 25000.0,
+        "is_immortal": false,
+        "notes": "Carnivora reference (~24 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "30347501",
+        "assembly_acc": "GCA_053569395.1",
+        "assembly_name": "NGSD.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 65748684,
+        "contig_n50": 44910415,
+        "taxid": "9615",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM131490.1",
+          "slen": 125583961,
+          "title": "chrX (assembled-molecule, X)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM131452.1",
+          "slen": 123252855,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM131454.1",
+          "slen": 93506921,
+          "title": "chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM131456.1",
+          "slen": 89928991,
+          "title": "chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM131455.1",
+          "slen": 89917645,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM131453.1",
+          "slen": 88882878,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/053/569/395/GCA_053569395.1_NGSD.1/GCA_053569395.1_NGSD.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Gray_Squirrel": {
+      "meta": {
+        "key": "Gray_Squirrel",
+        "scientific_name": "Sciurus carolinensis",
+        "clade_group": "mammal_rodent_long",
+        "max_lifespan_yr": 23.6,
+        "adult_mass_g": 530.0,
+        "is_immortal": false,
+        "notes": "Long-lived arboreal rodent (~23.6 yr, DToL chr)"
+      },
+      "assembly": {
+        "assembly_uid": "7920811",
+        "assembly_acc": "GCF_902686445.1",
+        "assembly_name": "mSciCar1.2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 148229995,
+        "contig_n50": 13975867,
+        "taxid": "30640",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_062213.1",
+          "slen": 208993527,
+          "title": "SUPER_8 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_062214.1",
+          "slen": 199827622,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_062215.1",
+          "slen": 183546597,
+          "title": "SUPER_5 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_062216.1",
+          "slen": 177112356,
+          "title": "SUPER_1 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_062217.1",
+          "slen": 175905472,
+          "title": "SUPER_10 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_062218.1",
+          "slen": 162265839,
+          "title": "SUPER_11 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/445/GCF_902686445.1_mSciCar1.2/GCF_902686445.1_mSciCar1.2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Egyptian_Fruit_Bat": {
+      "meta": {
+        "key": "Egyptian_Fruit_Bat",
+        "scientific_name": "Rousettus aegyptiacus",
+        "clade_group": "mammal_bat",
+        "max_lifespan_yr": 23.0,
+        "adult_mass_g": 135.0,
+        "is_immortal": false,
+        "notes": "Pteropodid viral-reservoir bat (~23 yr, RefSeq)"
+      },
+      "assembly": {
+        "assembly_uid": "30824691",
+        "assembly_acc": "GCA_014176215.2",
+        "assembly_name": "mRouAeg1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 113811895,
+        "contig_n50": 21999313,
+        "taxid": "9407",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM133687.1",
+          "slen": 185846147,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133688.1",
+          "slen": 177604325,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133689.1",
+          "slen": 174115039,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133690.1",
+          "slen": 162414283,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133691.1",
+          "slen": 121834110,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133692.1",
+          "slen": 115500777,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/176/215/GCA_014176215.2_mRouAeg1.pri/GCA_014176215.2_mRouAeg1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Platypus": {
+      "meta": {
+        "key": "Platypus",
+        "scientific_name": "Ornithorhynchus anatinus",
+        "clade_group": "mammal_monotreme",
+        "max_lifespan_yr": 22.0,
+        "adult_mass_g": 1500.0,
+        "is_immortal": false,
+        "notes": "Basal monotreme mammal (~22 yr, VGP RefSeq)"
+      },
+      "assembly": {
+        "assembly_uid": "8430101",
+        "assembly_acc": "GCF_004115215.2",
+        "assembly_name": "mOrnAna1.pri.v4",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 83338043,
+        "contig_n50": 15146802,
+        "taxid": "9258",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_041728.1",
+          "slen": 186506016,
+          "title": "Super_Scaffold_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041729.1",
+          "slen": 171719663,
+          "title": "Super_Scaffold_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041730.1",
+          "slen": 141987082,
+          "title": "Super_Scaffold_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041731.1",
+          "slen": 136094389,
+          "title": "Super_Scaffold_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041749.1",
+          "slen": 125040914,
+          "title": "Super_Scaffold_X1 (assembled-molecule, X1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_041732.1",
+          "slen": 110293030,
+          "title": "Super_Scaffold_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/115/215/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Blind_Mole_Rat": {
+      "meta": {
+        "key": "Blind_Mole_Rat",
+        "scientific_name": "Nannospalax galili",
+        "clade_group": "mammal_cancer_res",
+        "max_lifespan_yr": 21.0,
+        "adult_mass_g": 160.0,
+        "is_immortal": false,
+        "notes": "Independent cancer-resistant subterranean rodent (~21 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "182301",
+        "assembly_acc": "GCF_000622305.1",
+        "assembly_name": "S.galili_v1.0",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 3618479,
+        "contig_n50": 30353,
+        "taxid": "1026970",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/622/305/GCF_000622305.1_S.galili_v1.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/622/305/GCF_000622305.1_S.galili_v1.0/GCF_000622305.1_S.galili_v1.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "GCF_000622305.1",
+          "slen": 40000000,
+          "max_scaffold_bp": 15899586,
+          "n_scaffolds_total": 21388,
+          "n_scaffolds_ge5kb": 5098,
+          "title": "S.galili_v1.0 WGS genomic pool (top 40.0 Mb from 21,388 scaffolds, max 15899.6 kb)",
+          "source_mode": "ftp_genomic_pool",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/622/305/GCF_000622305.1_S.galili_v1.0/GCF_000622305.1_S.galili_v1.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Damaraland_Mole_Rat": {
+      "meta": {
+        "key": "Damaraland_Mole_Rat",
+        "scientific_name": "Fukomys damarensis",
+        "clade_group": "mammal_cancer_res",
+        "max_lifespan_yr": 20.0,
+        "adult_mass_g": 130.0,
+        "is_immortal": false,
+        "notes": "Second eusocial African mole-rat (~20 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "6721021",
+        "assembly_acc": "GCF_012274545.1",
+        "assembly_name": "DMR_v1.0_HiC",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 62586000,
+        "contig_n50": 44756,
+        "taxid": "885580",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_022900928.1",
+          "slen": 136348620,
+          "title": "HiC_scaffold_16 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022900951.1",
+          "slen": 128913541,
+          "title": "HiC_scaffold_39 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022900917.1",
+          "slen": 85467346,
+          "title": "HiC_scaffold_5 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022900926.1",
+          "slen": 84645337,
+          "title": "HiC_scaffold_14 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022900929.1",
+          "slen": 82223098,
+          "title": "HiC_scaffold_17 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022900950.1",
+          "slen": 82136039,
+          "title": "HiC_scaffold_38 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/274/545/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Vampire_Bat": {
+      "meta": {
+        "key": "Vampire_Bat",
+        "scientific_name": "Desmodus rotundus",
+        "clade_group": "mammal_bat",
+        "max_lifespan_yr": 19.5,
+        "adult_mass_g": 33.0,
+        "is_immortal": false,
+        "notes": "Hematophagous phyllostomid bat (~19.5 yr, VGP chr)"
+      },
+      "assembly": {
+        "assembly_uid": "12382331",
+        "assembly_acc": "GCF_022682495.1",
+        "assembly_name": "HLdesRot8A",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 160127860,
+        "contig_n50": 6762714,
+        "taxid": "9430",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_071387.1",
+          "slen": 212258161,
+          "title": "manual_scaffold_8 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_071388.1",
+          "slen": 209359414,
+          "title": "manual_scaffold_1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_071389.1",
+          "slen": 202130148,
+          "title": "manual_scaffold_2 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_071390.1",
+          "slen": 181626575,
+          "title": "manual_scaffold_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_071391.1",
+          "slen": 167477801,
+          "title": "manual_scaffold_6 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_071392.1",
+          "slen": 160127860,
+          "title": "manual_scaffold_10 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/682/495/GCF_022682495.1_HLdesRot8A/GCF_022682495.1_HLdesRot8A_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Koala": {
+      "meta": {
+        "key": "Koala",
+        "scientific_name": "Phascolarctos cinereus",
+        "clade_group": "mammal_marsupial",
+        "max_lifespan_yr": 18.0,
+        "adult_mass_g": 8000.0,
+        "is_immortal": false,
+        "notes": "Diprotodont marsupial (~18 yr, RefSeq)"
+      },
+      "assembly": {
+        "assembly_uid": "30809531",
+        "assembly_acc": "GCA_003287225.3",
+        "assembly_name": "mPhaCin1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 480247137,
+        "contig_n50": 11399805,
+        "taxid": "38626",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM133175.1",
+          "slen": 730133505,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133176.1",
+          "slen": 628241040,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133177.1",
+          "slen": 480247137,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133178.1",
+          "slen": 414975059,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133179.1",
+          "slen": 295084839,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "CM133180.1",
+          "slen": 265512279,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/287/225/GCA_003287225.3_mPhaCin1.pri/GCA_003287225.3_mPhaCin1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Common_Marmoset": {
+      "meta": {
+        "key": "Common_Marmoset",
+        "scientific_name": "Callithrix jacchus",
+        "clade_group": "mammal_primate",
+        "max_lifespan_yr": 16.5,
+        "adult_mass_g": 320.0,
+        "is_immortal": false,
+        "notes": "Small New World primate (~16.5 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "28127011",
+        "assembly_acc": "GCF_049354715.1",
+        "assembly_name": "calJac240_pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 141933726,
+        "contig_n50": 137132494,
+        "taxid": "9483",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_133502.1",
+          "slen": 220781134,
+          "title": "pri_chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133503.1",
+          "slen": 206717255,
+          "title": "pri_chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133504.1",
+          "slen": 193242953,
+          "title": "pri_chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133505.1",
+          "slen": 178191855,
+          "title": "pri_chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133506.1",
+          "slen": 167432195,
+          "title": "pri_chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_133507.1",
+          "slen": 163750270,
+          "title": "pri_chr6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/354/715/GCF_049354715.1_calJac240_pri/GCF_049354715.1_calJac240_pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Tasmanian_Devil": {
+      "meta": {
+        "key": "Tasmanian_Devil",
+        "scientific_name": "Sarcophilus harrisii",
+        "clade_group": "mammal_marsupial",
+        "max_lifespan_yr": 8.0,
+        "adult_mass_g": 8000.0,
+        "is_immortal": false,
+        "notes": "Marsupial with transmissible facial tumor (~8 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "5334631",
+        "assembly_acc": "GCF_902635505.1",
+        "assembly_name": "mSarHar1.11",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 611347268,
+        "contig_n50": 62339597,
+        "taxid": "9305",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_045426.1",
+          "slen": 716413629,
+          "title": "Super_scaffold_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045427.1",
+          "slen": 662751787,
+          "title": "Super_scaffold_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045428.1",
+          "slen": 611347268,
+          "title": "Super_scaffold_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045429.1",
+          "slen": 464895054,
+          "title": "Super_scaffold_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045430.1",
+          "slen": 288121652,
+          "title": "Super_scaffold_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_045431.1",
+          "slen": 254895979,
+          "title": "Super_scaffold_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/635/505/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Gray_Opossum": {
+      "meta": {
+        "key": "Gray_Opossum",
+        "scientific_name": "Monodelphis domestica",
+        "clade_group": "mammal_marsupial",
+        "max_lifespan_yr": 5.1,
+        "adult_mass_g": 100.0,
+        "is_immortal": false,
+        "notes": "Short-lived marsupial outgroup (~5.1 yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "31722801",
+        "assembly_acc": "GCF_027887165.2",
+        "assembly_name": "mMonDom1.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 538302405,
+        "contig_n50": 3910714,
+        "taxid": "13616",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_077227.1",
+          "slen": 760810273,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_077228.1",
+          "slen": 544688058,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_077229.2",
+          "slen": 538302405,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_077230.1",
+          "slen": 454668073,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_077234.2",
+          "slen": 328091318,
+          "title": "SUPER_8 (assembled-molecule, 8)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_077231.2",
+          "slen": 311077132,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/887/165/GCF_027887165.2_mMonDom1.pri/GCF_027887165.2_mMonDom1.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Common_Shrew": {
+      "meta": {
+        "key": "Common_Shrew",
+        "scientific_name": "Sorex araneus",
+        "clade_group": "mammal_ultrashort",
+        "max_lifespan_yr": 3.2,
+        "adult_mass_g": 10.0,
+        "is_immortal": false,
+        "notes": "Ultra-short-lived high-metabolism mammal (~3.2 yr at 10 g)"
+      },
+      "assembly": {
+        "assembly_uid": "15255891",
+        "assembly_acc": "GCF_027595985.1",
+        "assembly_name": "mSorAra2.pri",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 374364821,
+        "contig_n50": 4024507,
+        "taxid": "42254",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_073302.1",
+          "slen": 452700413,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_073303.1",
+          "slen": 381072001,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_073313.1",
+          "slen": 374364821,
+          "title": "SUPER_X (assembled-molecule, X)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_073304.1",
+          "slen": 239582062,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_073305.1",
+          "slen": 222963043,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_073306.1",
+          "slen": 216565905,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/595/985/GCF_027595985.1_mSorAra2.pri/GCF_027595985.1_mSorAra2.pri_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Planarian_Immortal": {
+      "meta": {
+        "key": "Planarian_Immortal",
+        "scientific_name": "Schmidtea mediterranea",
+        "clade_group": "platyhelm_immortal",
+        "max_lifespan_yr": null,
+        "adult_mass_g": 0.01,
+        "is_immortal": true,
+        "notes": "Non-cnidarian biologically immortal regenerator (Platyhelminthes)"
+      },
+      "assembly": {
+        "assembly_uid": "33831561",
+        "assembly_acc": "GCA_057920485.1",
+        "assembly_name": "schMedA2h1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 272298851,
+        "contig_n50": 8105788,
+        "taxid": "79327",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM174978.1",
+          "slen": 327432606,
+          "title": "Chr1_h1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM174979.1",
+          "slen": 272298851,
+          "title": "Chr2_h1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM174980.1",
+          "slen": 119429788,
+          "title": "Chr3_h1 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM174981.1",
+          "slen": 46130935,
+          "title": "Chr4_h1 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        },
+        {
+          "acc": "JBMAJT010000005.1",
+          "slen": 2618534,
+          "title": "h1_scaffold_16 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        },
+        {
+          "acc": "JBMAJT010000006.1",
+          "slen": 2022872,
+          "title": "h1_scaffold_18 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/057/920/485/GCA_057920485.1_schMedA2h1/GCA_057920485.1_schMedA2h1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Stony_Coral": {
+      "meta": {
+        "key": "Stony_Coral",
+        "scientific_name": "Acropora millepora",
+        "clade_group": "cnidaria_coral",
+        "max_lifespan_yr": 100.0,
+        "adult_mass_g": 100.0,
+        "is_immortal": false,
+        "notes": "Colonial reef-building Anthozoa (~100+ yr, RefSeq chr)"
+      },
+      "assembly": {
+        "assembly_uid": "7669641",
+        "assembly_acc": "GCF_013753865.1",
+        "assembly_name": "Amil_v2.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 19840543,
+        "contig_n50": 1091365,
+        "taxid": "45264",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_058066.1",
+          "slen": 39361238,
+          "title": "chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_058067.1",
+          "slen": 37394699,
+          "title": "chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_058070.1",
+          "slen": 31085176,
+          "title": "chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_058069.1",
+          "slen": 29333776,
+          "title": "chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_058072.1",
+          "slen": 24214911,
+          "title": "chr7 (assembled-molecule, 7)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_058077.1",
+          "slen": 23333569,
+          "title": "chr12 (assembled-molecule, 12)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Purple_Sea_Urchin": {
+      "meta": {
+        "key": "Purple_Sea_Urchin",
+        "scientific_name": "Strongylocentrotus purpuratus",
+        "clade_group": "echinoderm_long",
+        "max_lifespan_yr": 100.0,
+        "adult_mass_g": 120.0,
+        "is_immortal": false,
+        "notes": "Negligible senescence deuterostome (~100 yr, RefSeq)"
+      },
+      "assembly": {
+        "assembly_uid": "4536931",
+        "assembly_acc": "GCF_000002235.5",
+        "assembly_name": "Spur_5.0",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 37282239,
+        "contig_n50": 2052140,
+        "taxid": "7668",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NW_022145612.1",
+          "slen": 62154208,
+          "title": "spur5_scaffold_6 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022145594.1",
+          "slen": 53101916,
+          "title": "spur5_scaffold_1 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022145606.1",
+          "slen": 52437917,
+          "title": "spur5_scaffold_20 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022145607.1",
+          "slen": 45798072,
+          "title": "spur5_scaffold_21 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022145611.1",
+          "slen": 45225044,
+          "title": "spur5_scaffold_5 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        },
+        {
+          "acc": "NW_022145605.1",
+          "slen": 42589791,
+          "title": "spur5_scaffold_2 (unplaced-scaffold, na)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/235/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Starlet_Sea_Anemone": {
+      "meta": {
+        "key": "Starlet_Sea_Anemone",
+        "scientific_name": "Nematostella vectensis",
+        "clade_group": "cnidaria_long",
+        "max_lifespan_yr": 60.0,
+        "adult_mass_g": 0.1,
+        "is_immortal": false,
+        "notes": "Chromosome-level Anthozoa negligible-senescence model (~60+ yr)"
+      },
+      "assembly": {
+        "assembly_uid": "12376281",
+        "assembly_acc": "GCF_932526225.1",
+        "assembly_name": "jaNemVect1.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 17865913,
+        "contig_n50": 2927189,
+        "taxid": "45351",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_064034.1",
+          "slen": 22168631,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064035.1",
+          "slen": 22031953,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064036.1",
+          "slen": 20793841,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064037.1",
+          "slen": 19319694,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064038.1",
+          "slen": 19000648,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_064039.1",
+          "slen": 18096078,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Freshwater_Sponge": {
+      "meta": {
+        "key": "Freshwater_Sponge",
+        "scientific_name": "Ephydatia muelleri",
+        "clade_group": "porifera_basal",
+        "max_lifespan_yr": 50.0,
+        "adult_mass_g": 10.0,
+        "is_immortal": false,
+        "notes": "Basal Metazoa root (Porifera, chr-level)"
+      },
+      "assembly": {
+        "assembly_uid": "23746681",
+        "assembly_acc": "GCA_964261645.1",
+        "assembly_name": "odEphMuel1.1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 9642572,
+        "contig_n50": 270398,
+        "taxid": "6052",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "OZ179900.1",
+          "slen": 25755247,
+          "title": "SUPER_1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "OZ179901.1",
+          "slen": 15778795,
+          "title": "SUPER_2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "OZ179902.1",
+          "slen": 15506205,
+          "title": "SUPER_3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "OZ179903.1",
+          "slen": 14019534,
+          "title": "SUPER_4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "OZ179904.1",
+          "slen": 12530368,
+          "title": "SUPER_5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        },
+        {
+          "acc": "OZ179905.1",
+          "slen": 12302000,
+          "title": "SUPER_6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/645/GCA_964261645.1_odEphMuel1.1/GCA_964261645.1_odEphMuel1.1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Horseshoe_Crab": {
+      "meta": {
+        "key": "Horseshoe_Crab",
+        "scientific_name": "Limulus polyphemus",
+        "clade_group": "chelicerata_basal",
+        "max_lifespan_yr": 25.0,
+        "adult_mass_g": 2000.0,
+        "is_immortal": false,
+        "notes": "Living fossil marine chelicerate (~25 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "27155751",
+        "assembly_acc": "GCA_047678235.1",
+        "assembly_name": "qaLimPoly3.4",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 74131733,
+        "contig_n50": 2136669,
+        "taxid": "6850",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM106001.1",
+          "slen": 185424157,
+          "title": "Chr1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        },
+        {
+          "acc": "CM106002.1",
+          "slen": 148981578,
+          "title": "Chr2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        },
+        {
+          "acc": "CM106003.1",
+          "slen": 146488067,
+          "title": "Chr3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        },
+        {
+          "acc": "CM106004.1",
+          "slen": 113272338,
+          "title": "Chr4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        },
+        {
+          "acc": "CM106005.1",
+          "slen": 106504440,
+          "title": "Chr5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        },
+        {
+          "acc": "CM106006.1",
+          "slen": 91441389,
+          "title": "Chr6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/678/235/GCA_047678235.1_qaLimPoly3.4/GCA_047678235.1_qaLimPoly3.4_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Chambered_Nautilus": {
+      "meta": {
+        "key": "Chambered_Nautilus",
+        "scientific_name": "Nautilus pompilius",
+        "clade_group": "cephalopod_long",
+        "max_lifespan_yr": 20.0,
+        "adult_mass_g": 800.0,
+        "is_immortal": false,
+        "notes": "Slow-living living-fossil cephalopod (~20 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "27124901",
+        "assembly_acc": "GCA_047652355.1",
+        "assembly_name": "ASM4765235v1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 32052196,
+        "contig_n50": 2482390,
+        "taxid": "34573",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "CM105468.1",
+          "slen": 49919078,
+          "title": "Hic_asm_0 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM105471.1",
+          "slen": 47598108,
+          "title": "Hic_asm_3 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM105469.1",
+          "slen": 46549621,
+          "title": "Hic_asm_1 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM105470.1",
+          "slen": 43115831,
+          "title": "Hic_asm_2 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM105473.1",
+          "slen": 40036737,
+          "title": "Hic_asm_5 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        },
+        {
+          "acc": "CM105472.1",
+          "slen": 37870922,
+          "title": "Hic_asm_4 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/652/355/GCA_047652355.1_ASM4765235v1/GCA_047652355.1_ASM4765235v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Crown_of_Thorns_Starfish": {
+      "meta": {
+        "key": "Crown_of_Thorns_Starfish",
+        "scientific_name": "Acanthaster planci",
+        "clade_group": "echinoderm_short",
+        "max_lifespan_yr": 15.0,
+        "adult_mass_g": 1500.0,
+        "is_immortal": false,
+        "notes": "Shorter-lived echinoderm contrast vs Sea Urchin (~15 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "31112921",
+        "assembly_acc": "GCF_054643075.1",
+        "assembly_name": "COTS_SCS",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 21642976,
+        "contig_n50": 1391291,
+        "taxid": "133434",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_141777.1",
+          "slen": 40176291,
+          "title": "LG01 (assembled-molecule, LG01)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141778.1",
+          "slen": 36099412,
+          "title": "LG02 (assembled-molecule, LG02)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141779.1",
+          "slen": 26176559,
+          "title": "LG03 (assembled-molecule, LG03)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141780.1",
+          "slen": 23535732,
+          "title": "LG04 (assembled-molecule, LG04)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141781.1",
+          "slen": 23253746,
+          "title": "LG05 (assembled-molecule, LG05)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_141782.1",
+          "slen": 22972371,
+          "title": "LG06 (assembled-molecule, LG06)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/643/075/GCF_054643075.1_COTS_SCS/GCF_054643075.1_COTS_SCS_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "California_Octopus": {
+      "meta": {
+        "key": "California_Octopus",
+        "scientific_name": "Octopus bimaculoides",
+        "clade_group": "cephalopod_short",
+        "max_lifespan_yr": 2.0,
+        "adult_mass_g": 400.0,
+        "is_immortal": false,
+        "notes": "Ultra-short-lived smart mollusc (250x contrast vs 507y Quahog)"
+      },
+      "assembly": {
+        "assembly_uid": "26948331",
+        "assembly_acc": "GCF_046866305.1",
+        "assembly_name": "ASM4686630v1",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 101048500,
+        "contig_n50": 854969,
+        "taxid": "37653",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "NC_142928.1",
+          "slen": 202954000,
+          "title": "1 (assembled-molecule, 1)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_142929.1",
+          "slen": 194829788,
+          "title": "2 (assembled-molecule, 2)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_142930.1",
+          "slen": 170015537,
+          "title": "3 (assembled-molecule, 3)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_142931.1",
+          "slen": 149529442,
+          "title": "4 (assembled-molecule, 4)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_142932.1",
+          "slen": 130157168,
+          "title": "5 (assembled-molecule, 5)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        },
+        {
+          "acc": "NC_142933.1",
+          "slen": 120367513,
+          "title": "6 (assembled-molecule, 6)",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/866/305/GCF_046866305.1_ASM4686630v1/GCF_046866305.1_ASM4686630v1_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Sea_Squirt": {
+      "meta": {
+        "key": "Sea_Squirt",
+        "scientific_name": "Ciona intestinalis",
+        "clade_group": "tunicate_basal",
+        "max_lifespan_yr": 1.0,
+        "adult_mass_g": 10.0,
+        "is_immortal": false,
+        "notes": "Closest invertebrate chordate outgroup (Tunicata, ~1 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "30349641",
+        "assembly_acc": "GCF_018327825.1",
+        "assembly_name": "ASM1832782v2",
+        "assembly_status": "Chromosome",
+        "scaffold_n50": 9879317,
+        "contig_n50": 2616636,
+        "taxid": "7719",
+        "is_refseq": true,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/327/825/GCF_018327825.1_ASM1832782v2",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/327/825/GCF_018327825.1_ASM1832782v2/GCF_018327825.1_ASM1832782v2_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "GCF_018327825.1",
+          "slen": 40000000,
+          "max_scaffold_bp": 18347025,
+          "n_scaffolds_total": 35,
+          "n_scaffolds_ge5kb": 35,
+          "title": "ASM1832782v2 WGS genomic pool (top 40.0 Mb from 35 scaffolds, max 18347.0 kb)",
+          "source_mode": "ftp_genomic_pool",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/327/825/GCF_018327825.1_ASM1832782v2/GCF_018327825.1_ASM1832782v2_genomic.fna.gz"
+        }
+      ],
+      "genes": {}
+    },
+    "Tardigrade": {
+      "meta": {
+        "key": "Tardigrade",
+        "scientific_name": "Hypsibius exemplaris",
+        "clade_group": "tardigrada_dsup",
+        "max_lifespan_yr": 1.0,
+        "adult_mass_g": 1e-06,
+        "is_immortal": false,
+        "notes": "Extreme DNA-repair extremophile (Dsup radioprotection, ~1 yr)"
+      },
+      "assembly": {
+        "assembly_uid": "1063911",
+        "assembly_acc": "GCA_002082055.1",
+        "assembly_name": "nHd_3.1",
+        "assembly_status": "Scaffold",
+        "scaffold_n50": 342180,
+        "contig_n50": 76809,
+        "taxid": "2072580",
+        "is_refseq": false,
+        "ftp_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/082/055/GCA_002082055.1_nHd_3.1",
+        "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/082/055/GCA_002082055.1_nHd_3.1/GCA_002082055.1_nHd_3.1_genomic.fna.gz"
+      },
+      "top_sequences": [
+        {
+          "acc": "GCA_002082055.1",
+          "slen": 40000000,
+          "max_scaffold_bp": 2115976,
+          "n_scaffolds_total": 1421,
+          "n_scaffolds_ge5kb": 801,
+          "title": "nHd_3.1 WGS genomic pool (top 40.0 Mb from 1,421 scaffolds, max 2116.0 kb)",
+          "source_mode": "ftp_genomic_pool",
+          "ftp_genomic_url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/082/055/GCA_002082055.1_nHd_3.1/GCA_002082055.1_nHd_3.1_genomic.fna.gz"
         }
       ],
       "genes": {}
