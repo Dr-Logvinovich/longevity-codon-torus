@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-title: "The Toric Architecture of Extreme Animal Longevity and Biological Immortality: Exact Zero-RNG Klein V4 Spectral Algebra, Archosaurian Stasis, and Four Evolutionary Genomic Strategies Across 22 Animal Species"
+title: "The Toric Architecture of Extreme Animal Longevity, Biological Immortality, and 122,000 Years of Ancient DNA: Exact Zero-RNG Klein V4 Spectral Algebra, Convergent Endothermy, Archosaurian Stasis, and Paleogenomic Verification Across 100 Living Metazoans, 8 Ancient Hominins, and Ice-Age Megafauna"
 message: "If you use this software, dataset, or algebraic framework in your research, please cite it using the metadata below."
 type: software
-version: "1.6"
-date-released: "2026-11-26"
-doi: "10.5281/zenodo.24570020"
+version: "2.1"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.24584221"
 license: MIT
 repository-code: "https://github.com/Dr-Logvinovich/longevity-codon-torus"
-url: "https://doi.org/10.5281/zenodo.24570020"
+url: "https://doi.org/10.5281/zenodo.24584221"
 authors:
   - family-names: Logvinovich
     given-names: Victor
@@ -23,19 +23,25 @@ keywords:
   - "double-stranded codon torus"
   - "extreme animal longevity"
   - "biological immortality"
+  - "convergent endothermy"
+  - "Archosaurian stasis"
+  - "paleogenomics"
+  - "ancient DNA"
   - "Aldabra giant tortoise"
   - "Greenland shark"
   - "Arctica islandica"
   - "Hydra vulgaris"
   - "Turritopsis dohrnii"
-  - "Archosaurian stasis"
+  - "Schmidtea mediterranea"
+  - "Neanderthal"
+  - "Woolly Mammoth"
   - "zero-RNG bioinformatics"
   - "Hurst exponent"
   - "COSMIC mutational signatures"
   - "comparative genomics"
 preferred-citation:
   type: article
-  title: "The Toric Architecture of Extreme Animal Longevity and Biological Immortality: Exact Zero-RNG Klein V4 Spectral Algebra, Archosaurian Stasis, and Four Evolutionary Genomic Strategies Across 22 Animal Species"
+  title: "The Toric Architecture of Extreme Animal Longevity, Biological Immortality, and 122,000 Years of Ancient DNA: Exact Zero-RNG Klein V4 Spectral Algebra, Convergent Endothermy, Archosaurian Stasis, and Paleogenomic Verification Across 100 Living Metazoans, 8 Ancient Hominins, and Ice-Age Megafauna"
   authors:
     - family-names: Logvinovich
       given-names: Victor
@@ -45,5 +51,5 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0001-6446-2042"
   year: 2026
   month: 11
-  doi: "10.5281/zenodo.24570020"
-  url: "https://doi.org/10.5281/zenodo.24570020"
+  doi: "10.5281/zenodo.24584221"
+  url: "https://doi.org/10.5281/zenodo.24584221"
