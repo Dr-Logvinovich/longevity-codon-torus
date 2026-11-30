@@ -9,7 +9,7 @@ on:
 
 jobs:
   verify-zero-rng:
-    name: 64/64 Self-Tests, Zero-RNG AST & Archive Integrity
+    name: 150/150 Self-Tests (72+14+64), Zero-RNG AST & Dual-Edition Integrity
     runs-on: ubuntu-latest
 
     steps:
@@ -24,52 +24,107 @@ jobs:
       - name: Install scientific dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install numpy scipy matplotlib
+          pip install numpy scipy matplotlib pyyaml
 
-      - name: 1. Static AST Zero-RNG & SHA-256 Engine Audit
+      - name: 1. Static AST Zero-RNG, SHA-256 & LaTeX Certificate Sync Audit
         run: |
           python3 - <<'PY'
-          import ast, hashlib
+          import ast
+          import hashlib
+          import yaml
           from pathlib import Path
 
-          src_path = Path("tortoise_longevity_torus_v1_0.py")
-          raw = src_path.read_bytes()
-          sha = hashlib.sha256(raw).hexdigest()
-          expected = "a509e148a8c0608be7d3c81d74168b3e3ac318f30854a26c38e104c97bb545db"
-          assert sha == expected, f"Engine SHA-256 mismatch: {sha} != {expected}"
+          engines = {
+              "tortoise_longevity_torus_v1_0_7.py": "c2f0510e022e3d673c993218e0d8eef83e981e3a715298f5fc5fc8530d884233",
+              "paleo_torus_v1_0.py": "e8813fe6b25b100aabdc2e1b693dc502e9b304789787361483e83f2854f36a73",
+              "tortoise_longevity_torus_v1_0.py": "a509e148a8c0608be7d3c81d74168b3e3ac318f30854a26c38e104c97bb545db",
+          }
 
-          tree = ast.parse(raw.decode("utf-8"))
           banned = {"random", "secrets", "numpy.random"}
-          for node in ast.walk(tree):
-              if isinstance(node, ast.Import):
-                  for alias in node.names:
-                      assert alias.name not in banned, f"Forbidden RNG import: {alias.name}"
-              elif isinstance(node, ast.ImportFrom):
-                  mod = node.module or ""
-                  assert mod not in banned and not mod.startswith("numpy.random"), f"Forbidden RNG import: {mod}"
-              elif isinstance(node, ast.Attribute) and node.attr == "random":
-                  raise AssertionError("Forbidden .random attribute usage detected")
+          tex_clean = Path("longevity_torus_v2_1.tex").read_text(encoding="utf-8").replace(r"\allowbreak ", "")
 
-          print(f"[PASS] Static AST Zero-RNG clean | SHA-256 verified: {sha[:16]}...")
+          for fname, expected in engines.items():
+              p = Path(fname)
+              assert p.is_file(), f"Missing engine: {fname}"
+              raw = p.read_bytes()
+              sha = hashlib.sha256(raw).hexdigest()
+              assert sha == expected, f"SHA-256 mismatch for {fname}: {sha} != {expected}"
+
+              tree = ast.parse(raw.decode("utf-8"))
+              for node in ast.walk(tree):
+                  if isinstance(node, ast.Import):
+                      for alias in node.names:
+                          assert alias.name not in banned, f"Forbidden RNG import in {fname}: {alias.name}"
+                  elif isinstance(node, ast.ImportFrom):
+                      mod = node.module or ""
+                      assert mod not in banned and not mod.startswith("numpy.random"), (
+                          f"Forbidden RNG import in {fname}: {mod}"
+                      )
+                  elif isinstance(node, ast.Attribute) and node.attr == "random":
+                      raise AssertionError(f"Forbidden .random attribute usage in {fname}")
+
+              if fname in ("tortoise_longevity_torus_v1_0_7.py", "paleo_torus_v1_0.py"):
+                  assert sha in tex_clean, f"{fname} SHA-256 not synced in longevity_torus_v2_1.tex!"
+
+              print(f"[PASS] {fname} | AST Zero-RNG clean | SHA-256 verified: {sha[:16]}...")
+
+          cff = yaml.safe_load(Path("CITATION.cff").read_text(encoding="utf-8"))
+          assert cff.get("cff-version") == "1.2.0", "Invalid CFF version"
+          assert str(cff.get("version")) == "2.1", f"Expected CITATION.cff version 2.1, got {cff.get('version')}"
+          assert len(cff.get("authors", [])) == 2, "Expected 2 authors in CITATION.cff"
+          print("[PASS] CITATION.cff valid YAML & synced to Edition v2.1")
           PY
 
-      - name: 2. Execute 64/64 Automated Algebraic Self-Tests
+      - name: 2. Execute 72/72 Atlas-100 Engine Self-Tests (v2.1 Exact-DP)
+        run: |
+          python3 tortoise_longevity_torus_v1_0_7.py --self-test
+
+      - name: 3. Execute 14/14 Paleogenomics Engine Self-Tests (v1.0.3, Offline)
+        run: |
+          python3 paleo_torus_v1_0.py --self-test
+
+      - name: 4. Execute 64/64 Legacy Engine Self-Tests (v1.5.0 Archive)
         run: |
           python3 tortoise_longevity_torus_v1_0.py --self-test
 
-      - name: 3. Verify 30-Species Audited Edition v1.6 Archive Integrity
+      - name: 5. Verify Dual-Edition Archive Integrity (v2.1 Atlas-100 + Paleo & v1.6 Legacy)
         run: |
           python3 - <<'PY'
           import json
           from pathlib import Path
 
-          required_files = [
+          required_v2_1 = [
+              "longevity_torus_v2_1.pdf",
+              "longevity_torus_v2_1.tex",
+              "tortoise_longevity_torus_v1_0_7.py",
+              "paleo_torus_v1_0.py",
+              "tortoise_ncbi_manifest.json",
+              "LEXICON.md",
+              "CITATION.cff",
+              "README.md",
+              "results_atlas100_v2_1/extremes_immortals_audit.json",
+              "results_atlas100_v2_1/extremes_immortals_audit.md",
+              "results_atlas100_v2_1/deep_toric_physics_L8.json",
+              "results_atlas100_v2_1/deep_toric_physics_L8.md",
+              "results_atlas100_v2_1/figures/fig_L7a_toric_architecture_and_matrix.png",
+              "results_atlas100_v2_1/figures/fig_L7b_cpg_and_repeat_distributions.png",
+              "results_atlas100_v2_1/figures/fig_L8_extremes_ideogram.png",
+              "results_atlas100_v2_1/figures/fig_L9a_memory_decay_and_clock.png",
+              "results_atlas100_v2_1/figures/fig_L9b_null_tower_and_reliability.png",
+              "results_atlas100_v2_1/figures/fig_L10a_isotropy_and_hurst.png",
+              "results_atlas100_v2_1/figures/fig_L10b_palindromes_and_cosmic.png",
+              "results_atlas100_v2_1/figures/fig_L11_endothermy_and_sauropsid_law.png",
+              "results_paleo_v1_0/paleo_torus_report.md",
+              "results_paleo_v1_0/track_P3_extinct_megafauna.json",
+              "results_paleo_v1_0/figures/fig_P1_taphonomic_decay_physics.png",
+              "results_paleo_v1_0/figures/fig_P2_ancient_hominins_timeline.png",
+              "results_paleo_v1_0/figures/fig_P3_extinct_megafauna_vs_sisters.png",
+          ]
+
+          required_v1_6 = [
               "longevity_torus_v1_6.pdf",
               "longevity_torus_v1_6.tex",
               "tortoise_longevity_torus_v1_0.py",
-              "tortoise_ncbi_manifest.json",
-              "CITATION.cff",
-              "README.md",
               "results_tortoise_v1_5/extremes_immortals_audit.json",
               "results_tortoise_v1_5/extremes_immortals_audit.md",
               "results_tortoise_v1_5/deep_toric_physics_L8.json",
@@ -79,21 +134,51 @@ jobs:
               "results_tortoise_v1_5/figures/fig_L9_deep_memory_and_evolutionary_clock.png",
               "results_tortoise_v1_5/figures/fig_L10_metazoan_invariants.png",
           ]
-          missing = [f for f in required_files if not Path(f).is_file() or Path(f).stat().st_size == 0]
+
+          missing = [
+              f for f in (required_v2_1 + required_v1_6)
+              if not Path(f).is_file() or Path(f).stat().st_size == 0
+          ]
           assert not missing, f"Missing or empty archive files: {missing}"
 
-          ext = json.loads(Path("results_tortoise_v1_5/extremes_immortals_audit.json").read_text(encoding="utf-8"))
-          deep = json.loads(Path("results_tortoise_v1_5/deep_toric_physics_L8.json").read_text(encoding="utf-8"))
-          assert ext["n_species_total"] == 30, f"Expected 30 species in Track C, got {ext['n_species_total']}"
-          assert ext["n_mortal_vertebrates"] == 17, f"Expected 17 mortal vertebrates, got {ext['n_mortal_vertebrates']}"
-          assert ext["n_sauropsids"] == 8, f"Expected 8 sauropsids, got {ext['n_sauropsids']}"
-          assert deep["n_species"] == 30, f"Expected 30 species in Track D, got {deep['n_species']}"
-          assert len(deep["evolutionary_clock_L8"]) == 17, f"Expected 17 clock pairs, got {len(deep['evolutionary_clock_L8'])}"
+          # --- v2.1 Atlas-100 & Paleo assertions ---
+          ext100 = json.loads(Path("results_atlas100_v2_1/extremes_immortals_audit.json").read_text(encoding="utf-8"))
+          deep100 = json.loads(Path("results_atlas100_v2_1/deep_toric_physics_L8.json").read_text(encoding="utf-8"))
+          p3 = json.loads(Path("results_paleo_v1_0/track_P3_extinct_megafauna.json").read_text(encoding="utf-8"))
 
+          n_sp_100 = ext100.get("n_species_total", ext100.get("n_species"))
+          assert n_sp_100 == 100, f"Expected 100 species in Atlas-100 Track C, got {n_sp_100}"
+          if "n_mortal_vertebrates" in ext100:
+              assert ext100["n_mortal_vertebrates"] == 76, f"Expected 76 mortal verts, got {ext100['n_mortal_vertebrates']}"
+          assert deep100.get("n_species") == 100, f"Expected 100 species in Atlas-100 Track D, got {deep100.get('n_species')}"
+          assert len(deep100["evolutionary_clock_L8"]) == 42, (
+              f"Expected 42 clock pairs in Atlas-100, got {len(deep100['evolutionary_clock_L8'])}"
+          )
+          assert len(p3["megafauna_records"]) == 6, (
+              f"Expected 6 megafauna/sister records in Track P3, got {len(p3['megafauna_records'])}"
+          )
+
+          # --- v1.6 Legacy 30-species assertions ---
+          ext30 = json.loads(Path("results_tortoise_v1_5/extremes_immortals_audit.json").read_text(encoding="utf-8"))
+          deep30 = json.loads(Path("results_tortoise_v1_5/deep_toric_physics_L8.json").read_text(encoding="utf-8"))
+          assert ext30["n_species_total"] == 30, f"Expected 30 species in v1.6 Track C, got {ext30['n_species_total']}"
+          assert ext30["n_mortal_vertebrates"] == 17, f"Expected 17 mortal verts in v1.6, got {ext30['n_mortal_vertebrates']}"
+          assert ext30["n_sauropsids"] == 8, f"Expected 8 sauropsids in v1.6, got {ext30['n_sauropsids']}"
+          assert deep30["n_species"] == 30, f"Expected 30 species in v1.6 Track D, got {deep30['n_species']}"
+          assert len(deep30["evolutionary_clock_L8"]) == 17, (
+              f"Expected 17 clock pairs in v1.6, got {len(deep30['evolutionary_clock_L8'])}"
+          )
+
+          # --- Checkpoint & transcript cache counts ---
           n_chr_ckpt = len(list(Path("chr_audit_cache").glob("*.json")))
+          n_paleo_ckpt = len(list(Path("ckpt_paleo").glob("*.json")))
           n_gene_fa = len(list(Path("gene_cache").glob("*.fna.gz")))
-          assert n_chr_ckpt >= 80, f"Too few chr_audit_cache JSON checkpoints: {n_chr_ckpt}"
+          assert n_chr_ckpt >= 100, f"Too few chr_audit_cache JSON checkpoints: {n_chr_ckpt}"
+          assert n_paleo_ckpt >= 8, f"Too few ckpt_paleo JSON checkpoints: {n_paleo_ckpt}"
           assert n_gene_fa == 338, f"Expected 338 gene_cache transcripts, got {n_gene_fa}"
 
-          print(f"[PASS] Archive integrity OK: 30 species, 17 clock pairs, {n_chr_ckpt} chr checkpoints, {n_gene_fa} transcripts.")
+          print(
+              f"[PASS] Dual-edition integrity OK | v2.1: 100 species, 42 clock pairs, 6 P3 records | "
+              f"v1.6: 30 species, 17 clock pairs | Caches: {n_chr_ckpt} chr, {n_paleo_ckpt} paleo, {n_gene_fa} genes."
+          )
           PY
