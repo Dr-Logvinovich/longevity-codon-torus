@@ -377,7 +377,7 @@ All engines enforce static AST prohibition of stochastic/RNG modules and execute
   - `#57–#64`: Exact `447/512` and `1/32` isotropy quanta & radial–angular Pythagorean identity (`2.22e-16`).
   - `#65–#72`: Atlas-100 taxonomy partition, allometric LQ zero-mean identity, 42-pair clock integrity, and Aves/Mammalia endothermy DP invariants.
 - **Paleogenomics Extension (`paleo_torus_v1_0.py`, `v1.0.3`, `14/14 PASS`):**  
-  SHA-256: `e8813fe6b25b100aabdc2e1b693dc502e9b304789787361483e83f2854f36a73`
+  SHA-256: `8ac06e37d3b2dfd494604a19b64c70b4587f7bcf619d1888c13dbaf31acb349c`
   - `#01–#05`: Rate-table row-stochasticity and $R$-equivariance for 5mC CpG dsDNA, global dsDNA, and asymmetric ssDNA deamination channels.
   - `#06–#08`: Exact de novo chiral annihilation (`< 1e-24`) for dsDNA deamination vs. strict PR2 breaking (`> 1e-4`) for ssDNA `C>T` decay.
   - `#09–#13`: Streaming byte-level VCF filter integrity (`LowQual` & `INFO/DP` rejection, transition-shielded exact masking, hard reference-mismatch abort).
