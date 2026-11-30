@@ -26,6 +26,7 @@
 
 - [Two Audited Editions in This Repository (v2.1 vs. v1.6)](#two-audited-editions-in-this-repository-v21-vs-v16)
 - [Executive Summary & Core Discoveries (Theorems L1–L9a & P1–P3)](#executive-summary--core-discoveries-theorems-l1l9a--p1p3)
+- [Strict Falsifications & Blind Forensic Detections](#strict-falsifications--blind-forensic-detections)
 - [Visual Atlas (v2.1 Native 300-DPI Outputs)](#visual-atlas-v21-native-300-dpi-outputs)
 - [Exact Mathematical Framework](#exact-mathematical-framework)
 - [Atlas-100 Superclade Summary & Flagship Ledger](#atlas-100-superclade-summary--flagship-ledger)
@@ -54,16 +55,28 @@ To guarantee strict backward reproducibility alongside our major 2026 expansion,
 
 Can **raw double-stranded DNA geometry**—computed directly on unannotated chromosomes with **zero repeat libraries, zero sequence alignments, zero Monte Carlo sampling, and zero fitted parameters (`p = 0`)**—distinguish centenarian giant tortoises, a 400-yr Greenland shark, a 507-yr ocean quahog, long-lived parrots, three phylogenetically independent biological immortals, and 122,000-year-old ancient humans from short-lived taxa?
 
-Originating from Christophe Chauprade's open-science challenge (*"probe the Aldabra giant tortoise"*, `@CY_Chauprade`), Edition `v2.1` executes a **five-track adversarial audit** (Tracks A/A+, B, C, D, and Paleogenomics Track P) audited by **`72/72` Atlas-100 + `14/14` Paleogenomic Zero-RNG self-tests** and intra-chromosome split-half reliability `cos`<sub>Beyond-M2</sub>`(L, R)` median **`0.9920`** (IQR `[0.9829, 0.9954]`, `92/100 >= 0.95`).
+Originating from Christophe Chauprade's open-science challenge (*"probe the Aldabra giant tortoise"*, `@CY_Chauprade`), Edition `v2.1` executes a **five-track adversarial audit** (Tracks A/A+, B, C, D, and Paleogenomics Track P) verified by **`72/72` Atlas-100 + `14/14` Paleogenomic Zero-RNG self-tests** and intra-chromosome split-half reliability `cos`<sub>Beyond-M2</sub>`(L, R)` median **`0.9920`** (IQR `[0.9829, 0.9954]`, `92/100 >= 0.95`).
 
 | Law / Theorem | Empirical & Algebraic Discovery (`v2.1`) | Exact Statistical & Algebraic Proof |
 |---|---|---|
-| **1. Global 28-Sauropsid Lifespan Law & Quiet-Arrow Scaling** (`THM-L7`) | Expanding Sauropsida from 8 to **28 species** (16 non-avian reptiles + 12 birds, 6-yr Quail to 190-yr Aldabra Tortoise) establishes euchromatin `3600-D` non-envelope share as the **global BH-FDR `#1` hit** across all `m = 88` Atlas-100 tests, surviving joint `FWL(GC + Mass)` control. Simultaneously, euchromatin time-arrow amplitude `‖W_-+‖²` emerges as **BH-FDR `#3`** in Aves and scales negatively after `FWL(GC + Mass)` in **both birds and reptiles**, whereas mammals show zero scaling (`rho_S = +0.001, +0.006`) and pooled mortal vertebrates (`n = 76`) reject a single universal ruler (`CpG O/E` `rho_S = +0.009`). | All-28 `3600-D`: `rho_S = -0.790`, `p = 5.71e-7`, `q_BH = 0.0001`; `FWL(GC+Mass)` `-0.550` (`p = 2.42e-3`); 16 Reptiles `FWL(GC+Mass)` `-0.626` (`p = 9.41e-3`). Aves `‖W_-+‖²`: `-0.876`, `q_BH = 0.0056`; `FWL(GC+Mass)` Aves `-0.790` (`p = 2.22e-3`), Reptiles `-0.662` (`p = 5.23e-3`) |
-| **2. Triplet Convergent Endothermy & Three Linearly Separable Amniote Islands** (`THM-L9a`) | Warm-blooded **Aves (`n = 12`)** and **Mammalia (`n = 24`)** independently converged relative to **16 ectothermic reptiles** on three axes: (i) **64-palindrome `W_-+` depletion** below the exact `1/32 = 3.125%` quantum (`2.16%` & `2.20%` vs `3.12%`), consistent with Forsdyke's DNA stem-loop vs. RNA innate immunity (PKR/ADAR1) selective-conflict model; (ii) **APOBEC3 `TCW O/E` enrichment** (`1.179` & `1.187` vs `1.124`); and (iii) **de novo `SBS2` chirality**. Paired with Markov-2 overshoot `Delta E = E_M2 - E_M1` (Aves `-18.9 pp` vs Mammalia `+4.2 pp`), all **52 living amniotes** (plus extinct Mammoth, Thylacine & Moa) separate into **three 100% pairwise linearly separable islands**. | Pal% Aves vs Rep: `U = 0/192`, DP `p = 6.57e-8`; `TCW O/E` Mam vs Rep: `U = 384/384`, DP `p = 3.18e-11` (36 Endo vs 16 Rep `r_rb = +0.993`, DP `p = 7.72e-13`); `SBS2` Aves vs Rep: `U = 192/192`, DP `p = 6.57e-8`; `Delta E` Aves vs Mam: `U = 0/288`, DP `p = 1.60e-9` |
-| **3. 42-Pair Toric Evolutionary Slowdown Clock (+ Proboscidea Record)** (`THM-L8`) | Calibrated across **42 Atlas-100 TimeTree pairs** plus living Proboscidea, Beyond-Markov-2 drift spans **`0.00093 / 100 Myr`** (Asian × African Elephant, `61.7 ppm / 6.6 Myr`), `0.0022` (Human × Chimp), and `0.0075–0.0431` across Archelosauria (`210-Myr` Cryptodira–Pleurodira `0.0154`; `255-Myr` Tortoise–Alligator `0.0431`) vs. **`0.326–0.450`** in placental mammals and **`0.4881`** in transposon-expanded Culicidae (*Anopheles* × *Aedes*). | Split-half stationarity across all 100 species: median `0.9920`, `92/100 >= 0.95`, `59/100 >= 0.99`, median `\|Delta 3600-D\| = 1.12 pp` |
+| **1. Global 28-Sauropsid Lifespan Law & Quiet-Arrow Scaling** (`THM-L7`) | Expanding Sauropsida from 8 to **28 species** (16 non-avian reptiles + 12 birds, 6-yr Quail to 190-yr Aldabra Tortoise) establishes euchromatin `3600-D` non-envelope share as the **global BH-FDR `#1` hit** across all `m = 88` Atlas-100 tests, surviving joint `FWL(GC + Mass)` control. Simultaneously, euchromatin time-arrow amplitude `‖W_-+‖²` emerges as **BH-FDR `#3`** in Aves and scales negatively after `FWL(GC + Mass)` in **both birds and reptiles**, whereas mammals show zero scaling (`rho_S = +0.001, +0.006`). | All-28 `3600-D`: `rho_S = -0.790`, `p = 5.71e-7`, `q_BH = 0.0001`; `FWL(GC+Mass)` `-0.550` (`p = 2.42e-3`); 16 Reptiles `FWL(GC+Mass)` `-0.626` (`p = 9.41e-3`). Aves `‖W_-+‖²`: `-0.876`, `q_BH = 0.0056`; `FWL(GC+Mass)` Aves `-0.790` (`p = 2.22e-3`), Reptiles `-0.662` (`p = 5.23e-3`) |
+| **2. Triplet Convergent Endothermy & Three Linearly Separable Amniote Islands** (`THM-L9a`) | Warm-blooded **Aves (`n = 12`)** and **Mammalia (`n = 24`)** independently converged relative to **16 ectothermic reptiles** on three axes: (i) **64-palindrome `W_-+` depletion** below the exact `1/32 = 3.125%` quantum (`2.16%` & `2.20%` vs `3.12%`), aligning with Forsdyke's selective-conflict model between DNA-level stem-loops and RNA innate immune sensing (PKR/ADAR1); (ii) **APOBEC3 `TCW O/E` enrichment** (`1.179` & `1.187` vs `1.124`); and (iii) **de novo `SBS2` chirality**. Paired with Markov-2 overshoot `Delta E = E_M2 - E_M1` (Aves `-18.9 pp` vs Mammalia `+4.2 pp`), all **52 living amniotes** (plus extinct Mammoth, Thylacine & Moa) separate into **three 100% pairwise linearly separable islands**. | Pal% Aves vs Rep: `U = 0/192`, DP `p = 6.57e-8`; `TCW O/E` Mam vs Rep: `U = 384/384`, DP `p = 3.18e-11` (36 Endo vs 16 Rep `r_rb = +0.993`, DP `p = 7.72e-13`); `SBS2` Aves vs Rep: `U = 192/192`, DP `p = 6.57e-8`; `Delta E` Aves vs Mam: `U = 0/288`, DP `p = 1.60e-9` |
+| **3. 42-Pair Toric Evolutionary Slowdown Clock (+ Proboscidea Record)** (`THM-L8`) | Calibrated across **42 Atlas-100 TimeTree pairs** plus living Proboscidea, Beyond-Markov-2 drift spans **`0.00093 / 100 Myr`** (Asian × African Elephant, `61.7 ppm / 6.6 Myr`), `0.0022` (Human × Chimp), and `0.0075–0.0431` across Archelosauria (`210-Myr` Cryptodira–Pleurodira `0.0154`; `255-Myr` Tortoise–Alligator `0.0431`) vs. **`0.326–0.450`** in placental mammals and **`0.4881`** in transposon-expanded Culicidae (*Anopheles* × *Aedes*). | Split-half stationarity across all 100 species: median `0.9920`, `92/100 >= 0.95`, `59/100 >= 0.99`, median `abs(Delta 3600-D) = 1.12 pp` |
 | **4. Universal PR2, Metazoan Invariants & Mod-4 Microsatellite Annihilation** (`THM-L5c-e`, `THM-L8b`) | `99/100` species exceed `96.0%` PR2 compliance (`96/100 >= 99.5%`, median `100.00%`); `92/100` relax toward the exact `447/512 = 87.30%` isotropy ceiling by `d = 30 bp`; amniotes bifurcate sharply from non-amniotes in megabase Hurst `H(W_-+)` and UV `SBS7a`; tripolar immortality spans *T. dohrnii*, *H. vulgaris*, and *S. mediterranea*; and the unmasked *Hypsibius exemplaris* (Tardigrade) WGS pool (`75.3%` of `W_-+` in `(GACA)_n/(TGTC)_n`) realizes **exact algebraic mod-4 annihilation** on `d ≡ 2 (mod 4)` lags (`d = 6`: `39.2%`, `d = 10`: `46.7%`). | 1-Mb coherence `95/95` chr species (`t_HAC = 8.4–538.2`); Hurst (`n1 = 47` vs `n2 = 44`): `r_rb = +0.673`, DP `p = 5.21e-9`; UV `SBS7a`: `r_rb = +0.796`, DP `p = 6.51e-14`; exact mod-4 certificate (`3600-D = 7/8` at odd lags, `W_-+ = 0` at `d ≡ 2 mod 4`) |
-| **5. 122,000-Year Hominin Stasis & Shot-Noise Invariance Law (`K_0`)** (`THM-P1`, `THM-P2`) | Exact degree-6 taphonomic calibration proves fragmentation immunity down to **`45 bp`** (`cos_M2 = 0.999851`) and algebraically separates PR2-preserving dsDNA deamination from PR2-breaking ssDNA `C>T` decay (`94.37%` at 25%). Across **8 MPI-EVA ancient hominins** (`122,000–7,000 BP`, GRCh37 Chr21+22, Zero Reference Bias + Transition-Shielded Firewall), all distances (`1.18–24.80 ppm`; 45-kyr Ust'-Ishim `cos = 0.999999`, shielded `1.000000`) obey one constant Poisson SNP shot-noise invariant `K_TV ∈ [1.30, 1.55]×10⁻³` — proving **zero coherent drift over 122 kyr** and strictly falsifying lost Paleolithic super-longevity genome hypotheses. | `K/K_0 ≈ 1.0` across all 8 hominins vs. **`15.9×` coherent excess** in `6.4-Myr` Human × Chimpanzee (`K = 2.15×10⁻²`); clean hominin `\|Delta 3600-D\| <= 0.028 pp` (`~1,000×` smaller than Human vs. Giant Tortoise) |
-| **6. Extinct Ice-Age Megafauna & Blind Paleogenomic Forensics** (`THM-P3`) | Auditing 4 extinct vertebrates + 2 living sisters validates all Atlas-100 laws on ancient DNA and yields two blind alignment-free forensic detections: (i) **52-kyr Woolly Mammoth** (`cos = +0.99948` vs Asian Elephant, `+0.99961` vs African Elephant) quantitatively decomposes into `~391 ppm` aDNA/draft noise + `130 ppm` directional shift toward *Loxodonta* (blindly exposing `Loxafr3.0` assisted Hi-C scaffolding); (ii) **Thylacine** sets the 106-species `CpG O/E` minimum (`0.107`, `+0.9838` vs Tasmanian Devil); (iii) **Little Bush Moa** lands inside the Aves island (`Delta E = -21.3 pp`, `+0.9691` vs Ostrich); (iv) **Steller's Sea Cow** (`N50 = 1.4 kb`) is blindly flagged for high-GC fragmented/microbial bias (`GC = 57.06%`, `cos = +0.4923` vs Dugong). | All three clean extinct endotherms exceed the global reptile `SBS2` ceiling (`0.113×10⁻⁴`): Mammoth `0.119`, Moa `0.122`, Thylacine `0.134` |
+| **5. 122,000-Year Hominin Stasis & Shot-Noise Invariance Law (`K_0`)** (`THM-P1`, `THM-P2`) | Exact degree-6 taphonomic calibration proves fragmentation immunity down to **`45 bp`** (`cos_M2 = 0.999851`) and algebraically separates PR2-preserving dsDNA deamination from PR2-breaking ssDNA `C>T` decay (`94.37%` at 25%). Across **8 MPI-EVA ancient hominins** (`122,000–7,000 BP`, GRCh37 Chr21+22, Zero Reference Bias + Transition-Shielded Firewall), all distances (`1.18–24.80 ppm`; 45-kyr Ust'-Ishim `cos = 0.999999`, shielded `1.000000`) obey one constant Poisson SNP shot-noise invariant `K_TV ∈ [1.30, 1.55]×10⁻³` — proving **zero coherent drift over 122 kyr**. | `K/K_0 ≈ 1.0` across all 8 hominins vs. **`15.9×` coherent excess** in `6.4-Myr` Human × Chimpanzee (`K = 2.15×10⁻²`); clean hominin `abs(Delta 3600-D) <= 0.028 pp` (`~1,000×` smaller than Human vs. Giant Tortoise) |
+| **6. Extinct Ice-Age Megafauna & Blind Paleogenomic Forensics** (`THM-P3`) | Auditing 4 extinct vertebrates + 2 living sisters validates all Atlas-100 laws on ancient DNA and yields two blind alignment-free forensic detections: (i) **52-kyr Woolly Mammoth** (`cos = +0.99948` vs Asian Elephant, `+0.99961` vs African Elephant) decomposes into `~391 ppm` aDNA/draft noise + `130 ppm` directional shift toward *Loxodonta* (exposing `Loxafr3.0` assisted Hi-C scaffolding); (ii) **Thylacine** sets the 106-species `CpG O/E` minimum (`0.107`); (iii) **Little Bush Moa** lands inside the Aves island (`Delta E = -21.3 pp`, `+0.9691` vs Ostrich); (iv) **Steller's Sea Cow** (`N50 = 1.4 kb`) is blindly flagged for high-GC fragmented/microbial bias (`GC = 57.06%`, `cos = +0.4923` vs Dugong). | All three clean extinct endotherms exceed the global reptile `SBS2` ceiling (`0.113×10⁻⁴`): Mammoth `0.119`, Moa `0.122`, Thylacine `0.134` |
+
+---
+
+## Strict Falsifications & Blind Forensic Detections
+
+This study is explicitly falsification-driven. Alongside positive invariants, our zero-parameter engines strictly refuted four common hypotheses and surfaced two unprompted assembly artifacts:
+
+- **Falsified — Single Universal Vertebrate Lifespan Ruler:** Pooling all `n = 76` mortal vertebrates yields `CpG O/E` `rho_S = +0.009` (`p = 0.941`), while Mammalia (`n = 24`) show strictly zero `3600-D` (`+0.001`) and `‖W_-+‖²` (`+0.006`) lifespan correlation. Longevity architecture is clade-structured, not one-dimensional.
+- **Falsified — Single-Gene Coding-mRNA Longevity Bias (Track A+ Negative Control):** Pooling the 16 strictly shared orthologs across 12 vertebrates eliminates `3600-D` and `CpG O/E` scaling once GC% and transcript length are controlled (`FWL(GC+Len)` `p = 0.557` and `0.863`).
+- **Falsified — Unmethylated CpG Retention as an Immortality Signature:** Ephemeral Diptera (`0.925–1.073`) and eusocial Hymenoptera (`1.463–1.682`) exceed immortal cnidarians, while *Turritopsis dohrnii*, *Hydra vulgaris*, and *Schmidtea mediterranea* span three separate regions of toric space.
+- **Falsified — Lost Paleolithic Super-Longevity Genome Architecture:** All 8 ancient hominins (`122,000–7,000 BP`) sit squarely on the neutral Poisson SNP shot-noise floor (`K_TV ∈ [1.30, 1.55]×10⁻³`, `abs(Delta 3600-D) <= 0.028 pp`).
+- **Blind Alignment-Free Forensics (`THM-P3`):** Without BLAST or alignment, Klein V<sub>4</sub> algebra independently detected both the `130 ppm` African-elephant (`Loxafr3.0`) scaffolding imprint inside the DNA Zoo Woolly Mammoth draft and severe high-GC/microbial bias (`57.06%` GC, `cos = +0.492`) in the fragmented `N50 = 1.4 kb` Steller's Sea Cow assembly (`GCA_013391785.1`).
 
 ---
 
@@ -112,17 +125,51 @@ Originating from Christophe Chauprade's open-science challenge (*"probe the Alda
 
 For any valid ACGT DNA sequence $s$ of length $L$ and physical lag $d \ge 3$ bp, both engines accumulate the exact $64 \times 64$ empirical triplet-pair matrix $M = B^{(d)} / N$ on the double-stranded codon torus $\mathbb{T}_4^3 = (\mathbb{Z}/4\mathbb{Z})^3$ without crossing `N`-barriers, and decompose it under two commuting orthogonal involutions $T$ (transposition) and $R$ (reverse-complement strand conjugation).
 
-1. **Klein $V_4$ Orthogonal Decomposition (`Theorem 2.1`):**
-   $$M = W_{++} + W_{+-} + W_{-+} + W_{--}, \qquad \dim = 1056 + 1024 + 1024 + 992 = 4096$$
-   Closed-form U-statistic debiasing removes all $O(1/N)$ finite-length bias identically. Here $W_{-+}$ is the **PR2-compliant structural time arrow** ($T=-1, R=+1$), while $W_{--}$ is the **chiral PR2-breaking flow** ($T=-1, R=-1$), vanishing identically on any Chargaff PR2-symmetric duplex.
-2. **$V_4$-Commuting $496 + 3600$ Screen Envelope & Exact $447/512$ Isotropy Ceiling (`Theorem 2.2`):**
-   $$\Pi_{\mathrm{env}}(M) = D_S M D_O + D_O M D_S - D_{C_2} M D_{C_2}, \qquad [g, \Pi_{\mathrm{env}}] = 0 \quad \forall g \in V_4$$
-   Inside $W_{-+}$ ($\dim = 1024$), the non-envelope complement has exact dimension $894$, yielding the parameter-free isotropy ceiling $\mathrm{Iso}_{3600}(W_{-+}) = 894/1024 = 447/512 \approx 87.3047\%$. Together with the stationary Markov-2 null $W_{-+}(P_{\mathrm{M2}})$, this separates base/trinucleotide composition from higher-order $k$-mer syntax analytically—eliminating the sequence-shuffling Monte Carlo step of classical FORS-D assays.
-3. **Symmetric Mutagenesis Annihilation & Exact $1/32$ Palindromic Quantum (`Theorem 2.3`):**
-   - For any strand-symmetric mutational signature (`SBS1` CpG deamination or double-stranded post-mortem aDNA deamination), the de novo chiral susceptibility $\chi_{--}^{\mathrm{dn}}(S) = \|P_{--}\tfrac{1}{2N}(J_S(s)+J_S(s^{\mathrm{rc}}))\|_F^2 \equiv 0$ identically.
-   - All 64 6-bp palindromic states $E_{u,r(u)}$ lie strictly in $\ker(R - I) = W_{++} \oplus W_{-+}$, spanning a 32-D subspace of $W_{-+}$ immune to $W_{--}$ leakage with exact isotropy quantum $\mathrm{Iso}_{\mathrm{pal}}(W_{-+}) = 32/1024 = 1/32 = 3.125\%$.
-4. **Radial–Angular Pythagorean Null-Tower Identity (`Proposition 2.5`) & Shot-Noise Invariant (`Theorem 7.2`):**
-   $$E_{\mathrm{M}k} \equiv \frac{\|W_{-+} - W_{-+}(P_{\mathrm{M}k})\|_F^2}{\|W_{-+}\|_F^2} = \sin^2\theta_{\mathrm{M}k} + (\kappa_{\mathrm{M}k} - \cos\theta_{\mathrm{M}k})^2, \qquad K \equiv \frac{(1 - \cos_{\mathrm{Beyond\text{-}M2}}) \cdot N_{d3} \cdot \|W_{-+}^{\perp\mathrm{M2}}\|_F^2}{\mathrm{Div/kb}}$$
+### 1. Klein V<sub>4</sub> Orthogonal Decomposition (`Theorem 2.1`)
+
+```math
+M = W_{++} + W_{+-} + W_{-+} + W_{--}, \qquad \dim = 1056 + 1024 + 1024 + 992 = 4096
+```
+
+Closed-form U-statistic debiasing removes all $O(1/N)$ finite-length bias identically. Here $W_{-+}$ is the **PR2-compliant structural time arrow** ($T = -1, R = +1$), while $W_{--}$ is the **chiral PR2-breaking flow** ($T = -1, R = -1$), vanishing identically on any Chargaff PR2-symmetric duplex.
+
+### 2. V<sub>4</sub>-Commuting 496 + 3600 Screen Envelope & Exact 447/512 Isotropy Ceiling (`Theorem 2.2`)
+
+```math
+\Pi_{\mathrm{env}}(M) = D_S M D_O + D_O M D_S - D_{C_2} M D_{C_2}, \qquad [g, \Pi_{\mathrm{env}}] = 0 \quad \forall g \in V_4
+```
+
+Inside $W_{-+}$ ($\dim = 1024$), the non-envelope complement has exact dimension $894$, yielding the parameter-free isotropy ceiling:
+
+```math
+\mathrm{Iso}_{3600}(W_{-+}) = \frac{894}{1024} = \frac{447}{512} \approx 87.3047\%
+```
+
+Together with the stationary Markov-2 null $W_{-+}(P_{\mathrm{M2}})$, this separates base/trinucleotide composition from higher-order $k$-mer syntax analytically—eliminating the sequence-shuffling Monte Carlo step of classical FORS-D assays.
+
+### 3. Symmetric Mutagenesis Annihilation & Exact 1/32 Palindromic Quantum (`Theorem 2.3`)
+
+- **De novo chiral annihilation:** For any strand-symmetric mutational signature (`SBS1` CpG deamination or double-stranded post-mortem aDNA deamination), the de novo chiral susceptibility vanishes identically on every sequence:
+
+```math
+\chi_{--}^{\mathrm{dn}}(S) = \left\lVert P_{--}\,\frac{1}{2N}\bigl(J_S(s) + J_S(s^{\mathrm{rc}})\bigr) \right\rVert_F^2 \equiv 0
+```
+
+- **Palindromic blindness & `1/32` quantum:** All 64 6-bp palindromic basis states $E_{u,r(u)}$ lie strictly in $\ker(R - I) = W_{++} \oplus W_{-+}$, spanning a 32-D subspace of $W_{-+}$ immune to $W_{--}$ leakage with exact isotropy quantum:
+
+```math
+\mathrm{Iso}_{\mathrm{pal}}(W_{-+}) = \frac{32}{1024} = \frac{1}{32} = 3.125\%
+```
+
+### 4. Radial–Angular Pythagorean Null-Tower Identity (`Proposition 2.5`) & Shot-Noise Invariant (`Theorem 7.2`)
+
+```math
+E_{\mathrm{M}k} \equiv \frac{\lVert W_{-+} - W_{-+}(P_{\mathrm{M}k}) \rVert_F^2}{\lVert W_{-+} \rVert_F^2} = \sin^2\theta_{\mathrm{M}k} + (\kappa_{\mathrm{M}k} - \cos\theta_{\mathrm{M}k})^2
+```
+
+```math
+K \equiv \frac{(1 - \cos_{\mathrm{Beyond\text{-}M2}}) \cdot N_{d3} \cdot \lVert W_{-+}^{\perp\mathrm{M2}} \rVert_F^2}{\mathrm{Div/kb}}
+```
 
 ---
 
@@ -130,7 +177,7 @@ For any valid ACGT DNA sequence $s$ of length $L$ and physical lag $d \ge 3$ bp,
 
 ### Six Metazoan Superclades (`n = 100` Living Species, Zero-RNG Medians)
 
-| Superclade | `n` | CpG O/E | 3600-D% | <i>I</i><sub>nonbr</sub> | Pal% | ΔE (pp) | <i>H</i>(<i>W</i><sub>-+</sub>) | PR2-ok% | Intra cos<sub>M2</sub> |
+| Superclade | `n` | CpG O/E | 3600-D% | <i>I</i><sub>nonbr</sub> | Pal% | ΔE (pp) | Hurst <i>H</i> | PR2-ok% | Intra cos<sub>M2</sub> |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **Mammalia** | 24 | 0.245 | 29.3% | 0.0170 | **2.20%** | **+4.2** | 0.846 | 100.00% | +0.76 |
 | **Aves** | 12 | 0.215 | 23.4% | 0.0106 | **2.16%** | **-18.9** | 0.784 | 100.00% | **+0.95** |
@@ -334,7 +381,7 @@ All engines enforce static AST prohibition of stochastic/RNG modules and execute
   - `#01–#05`: Rate-table row-stochasticity and $R$-equivariance for 5mC CpG dsDNA, global dsDNA, and asymmetric ssDNA deamination channels.
   - `#06–#08`: Exact de novo chiral annihilation (`< 1e-24`) for dsDNA deamination vs. strict PR2 breaking (`> 1e-4`) for ssDNA `C>T` decay.
   - `#09–#13`: Streaming byte-level VCF filter integrity (`LowQual` & `INFO/DP` rejection, transition-shielded exact masking, hard reference-mismatch abort).
-  - `#14`: Exact degree-6 finite-dose mass conservation (`|sum C_m| < 1e-8`, $m = 1 \dots 6$).
+  - `#14`: Exact degree-6 finite-dose mass conservation (`abs(sum C_m) < 1e-8`, $m = 1 \dots 6$).
 - **Archived Legacy Engine (`tortoise_longevity_torus_v1_0.py`, `v1.5.0`, `64/64 PASS`):**  
   SHA-256: `a509e148a8c0608be7d3c81d74168b3e3ac318f30854a26c38e104c97bb545db`
 
