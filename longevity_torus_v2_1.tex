@@ -1,0 +1,879 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,multirow}
+\usepackage{graphicx,float}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[breaklinks=true,colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\emergencystretch=3em
+\hyphenation{Align-ment}
+\allowdisplaybreaks
+\let\origunderscore\_
+\renewcommand{\_}{\origunderscore\penalty200\relax}
+
+\graphicspath{{results_atlas100_v2_1/figures/}{results_atlas100_v2_0/figures/}{results_paleo_v1_0/figures/}{results_tortoise_v1_5/figures/}{results_tortoise_v1_4/figures/}{figures/}{./}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{The Toric Architecture of Extreme Animal Longevity, Biological Immortality, and 122,000 Years of Ancient DNA:}\\
+\large Exact Zero-RNG Klein $V_4$ Spectral Algebra, Convergent Endothermy, Archosaurian Stasis, and Paleogenomic Verification Across 100 Living Metazoans, 8 Ancient Hominins, and Ice-Age Megafauna}
+
+\author{%
+\textbf{Victor Logvinovich}$^{1}$ and \textbf{Jean-Claude Perez}$^{2}$\\[6pt]
+\small $^{1}$Master of Physical and Mathematical Sciences, Researcher in Pedagogical Sciences (Mathematics),\\
+\small Kobrin, Belarus. \texttt{lomakez@icloud.com}, ORCID: \href{https://orcid.org/0009-0007-2040-6955}{0009-0007-2040-6955}\\[4pt]
+\small $^{2}$PhD in Mathematics and Computer Science, Retired IBM AI European Research Centre, Montpellier;\\
+\small Luc Montagnier Foundation. \texttt{jeanclaudeperez2@gmail.com}, ORCID: \href{https://orcid.org/0000-0001-6446-2042}{0000-0001-6446-2042}
+}
+\date{November 30, 2026 \quad (\textit{Atlas-100 \& Paleogenomics Edition v2.1; Engine v1.0.7 / v2.1 Exact-DP + Paleo v1.0.3, 72/72 + 14/14 Zero-RNG Self-Tests})\\[4pt]
+\small Repository: \href{https://github.com/Dr-Logvinovich/longevity-codon-torus}{\nolinkurl{github.com/Dr-Logvinovich/longevity-codon-torus}}\\
+\small Engines: \texttt{tortoise\_longevity\_torus\_v1\_0\_7.py} \& \texttt{paleo\_torus\_v1\_0.py}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Can macro-scale DNA geometry distinguish centenarian giant tortoises, a $400\text{-yr}$ Greenland shark, a $507\text{-yr}$ ocean quahog, long-lived parrots, biologically immortal animals, and $122{,}000\text{-yr}$-old ancient humans from short-lived taxa without Monte Carlo sampling, sequence alignment, or fitted parameters? Extending our exact Zero-RNG double-stranded codon-torus framework on $\mathbb{T}_4^3 = (\mathbb{Z}/4\mathbb{Z})^3$ to a \textbf{100-species living metazoan atlas} spanning six superclades (24 Mammalia, 12 Aves, 16 Non-Avian Sauropsida, 7 Amphibia \& Sarcopterygii, 17 Fishes \& Agnatha, and 24 Invertebrata including three independent biological immortals: \textit{Turritopsis dohrnii}, \textit{Hydra vulgaris}, and \textit{Schmidtea mediterranea}) alongside \textbf{8 ancient hominin genomes ($122{,}000\text{--}7{,}000\text{ BP}$)} and \textbf{4 extinct Ice-Age/historical megafauna} (52-kyr Woolly Mammoth, Steller's Sea Cow, Thylacine, and Little Bush Moa), we establish exact algebraic theorems and seven overarching empirical laws (Theorems~L1--L9a and~P1--P3), audited by 72/72 Atlas-100 and 14/14 paleogenomic Zero-RNG self-tests and intra-chromosome split-half reliability $\cos_{\mathrm{Beyond\text{-}M2}}(\mathrm{L},\mathrm{R})$ median $0.9920$ (IQR $[0.9829, 0.9954]$, $92/100 \ge 0.95$).
+\textbf{(1) Global 28-Sauropsid Lifespan Law \& Quiet-Arrow Scaling:} Expanding Sauropsida from 8 to 28 species (16 reptiles + 12 birds) makes euchromatin $3600\text{-D}$ non-envelope share the global BH-FDR \#1 hit across all $m=88$ tests ($\rho_S = -0.790$, $p = 5.71 \times 10^{-7}$, $q_{\mathrm{BH}} = 0.0001$), surviving joint $\mathrm{FWL}(\mathrm{GC+Mass})$ control across all 28 sauropsids ($\rho_S = -0.550$, $p = 2.42 \times 10^{-3}$) and 16 non-avian reptiles ($\rho_S = -0.626$, $p = 9.41 \times 10^{-3}$). Simultaneously, euchromatin time-arrow amplitude $\|W_{-+}\|^2$ emerges as the global BH-FDR \#3 hit in Aves ($\rho_S = -0.876$, $q_{\mathrm{BH}} = 0.0056$), surviving $\mathrm{FWL}(\mathrm{GC+Mass})$ in both birds ($\rho_S = -0.790$, $p = 2.22 \times 10^{-3}$) and reptiles ($\rho_S = -0.662$, $p = 5.23 \times 10^{-3}$), while all $n=76$ mortal vertebrates pooled reject a single universal linear ruler ($\mathrm{CpG}$ O/E raw $\rho_S = +0.009$).
+\textbf{(2) Triplet Convergent Endothermy and Three Linearly Separable Amniote Islands (Theorem~L9a):} Warm-blooded Aves ($n=12$) and Mammalia ($n=24$) independently converged on three distinct genomic axes relative to 16 ectothermic reptiles: palindromic $W_{-+}$ depletion below the exact $1/32 = 3.125\%$ isotropy quantum ($2.16\%$ and $2.20\%$ vs.\ $3.12\%$; Aves vs.\ Reptiles zero overlap $U=0/192$, exact DP $p = 6.57 \times 10^{-8}$), APOBEC3 \texttt{TCW} enrichment ($1.179$ and $1.187$ vs.\ $1.124$; Mammals vs.\ Reptiles zero overlap $U=384/384$, exact DP $p=3.18 \times 10^{-11}$; all 36 endotherms vs.\ 16 reptiles $r_{\mathrm{rb}}=+0.993$, exact DP $p=7.72 \times 10^{-13}$), and \texttt{SBS2} de novo chirality (Aves vs.\ Reptiles zero overlap $U=192/192$, exact DP $p=6.57 \times 10^{-8}$; all endotherms vs.\ reptiles exact DP $p=9.80 \times 10^{-11}$). Paired with Markov-2 overshoot $\Delta E = E_{\mathrm{M2}} - E_{\mathrm{M1}}$ (Aves vs.\ Mammalia zero overlap $U = 0/288$, exact DP $p = 1.60 \times 10^{-9}$), all 52 amniotes partition into three \textbf{100\% pairwise linearly separable} islands in $(\mathrm{TCW\;O/E}, \Delta E)$ and $(\mathrm{SBS2}, \Delta E)$ space.
+\textbf{(3) 42-Pair Toric Evolutionary Slowdown Clock (+ Proboscidea Record):} Calibrated across 42 Atlas-100 TimeTree pairs plus living Proboscidea, Beyond-Markov-2 drift spans $0.00093$ per $100\text{ Myr}$ (Asian $\times$ African Elephant, $61.7\text{ ppm}$ over $6.6\text{ Myr}$), $0.0022$ (Human $\times$ Chimp), and $0.0075\text{--}0.0431$ across Archelosauria ($210\text{-Myr}$ Cryptodira--Pleurodira $0.0154$; $255\text{-Myr}$ Tortoise--Alligator $0.0431$) versus $0.326\text{--}0.450$ in placental mammals and $0.4881$ in transposon-expanded Culicidae.
+\textbf{(4) Metazoan Invariants, Universal PR2, and Mod-4 Microsatellite Annihilation:} Across all 100 species, $99/100$ exceed $96.0\%$ PR2 compliance (median $100.00\%$); $92/100$ relax toward the exact $447/512 = 87.30\%$ isotropy ceiling by $d=30\text{ bp}$; amniotes bifurcate sharply from non-amniotes in megabase Hurst $H(W_{-+})$ ($n_1=47$ vs.\ $n_2=44$, $r_{\mathrm{rb}}=+0.673$, exact DP $p=5.21 \times 10^{-9}$) and UV \texttt{SBS7a} ($r_{\mathrm{rb}}=+0.796$, exact DP $p=6.51 \times 10^{-14}$), while the unmasked \textit{Hypsibius exemplaris} WGS pool ($75.3\%$ of $W_{-+}$ in $(\mathrm{GACA})_n/(\mathrm{TGTC})_n$) empirically demonstrates exact algebraic $\bmod\text{-}4$ annihilation on $d \equiv 2 \pmod 4$ lags.
+\textbf{(5) 122,000-Year Paleogenomic Validation \& Shot-Noise Invariance Law (Theorems~P1--P3):} Exact degree-6 taphonomic calibration proves invariance down to $45\text{-bp}$ fragments ($\cos_{\mathrm{M2}} = 0.999851$); across all 8 ancient hominins on GRCh37 Chr21+22 ($122{,}000\text{--}7{,}000\text{ BP}$, including $45\text{-kyr}$ Ust'-Ishim $\cos = 0.999999$, shielded $1.000000$), Beyond-Markov-2 distance obeys a universal Poisson SNP shot-noise invariant $K = (1-\cos)N_{d3}\|W_{-+}^{\perp\mathrm{M2}}\|_F^2 / (\mathrm{Div/kb}) \in [1.30, 1.55]\times 10^{-3}$---proving zero coherent macro-architectural drift over $122\text{ kyr}$ (versus a $15.9\times$ coherent excess in $6.4\text{-Myr}$ Human $\times$ Chimp) and strictly falsifying lost Paleolithic super-longevity genome hypotheses. Extinct $52\text{-kyr}$ Woolly Mammoth ($\cos=+0.99948$ vs.\ Asian Elephant, decomposing into $\sim 391\text{ ppm}$ aDNA/draft noise plus a $130\text{ ppm}$ \texttt{Loxafr3.0} scaffolding imprint vs.\ $61.7\text{ ppm}$ between living elephants), Thylacine ($\mathrm{CpG}$ O/E $= 0.107$, minimum across 106 species), Little Bush Moa (landing inside the Aves island, $\cos=+0.969$ vs.\ Ostrich), and Steller's Sea Cow (blindly exposing fragmented GC/microbial bias) validate alignment-free paleogenomic forensics.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Klein four-group $V_4$; double-stranded codon torus; extreme longevity; Aldabra giant tortoise; Greenland shark; \textit{Turritopsis dohrnii}; \textit{Hydra vulgaris}; evolutionary stasis; zero-RNG bioinformatics.
+
+% =====================================================================
+\section{Introduction}
+Maximum animal lifespan spans nearly four orders of magnitude across metazoans, from ephemeral nematodes ($0.06\text{ yr}$ in \textit{Caenorhabditis elegans}) and dipteran insects ($0.15\text{--}0.25\text{ yr}$) through annual killifish ($0.6\text{ yr}$), short-lived shrews ($3.2\text{ yr}$), and eusocial insect queens ($7\text{--}28.8\text{ yr}$) to negligibly senescent crustaceans and echinoderms ($100\text{ yr}$), kakapo parrots ($90\text{ yr}$), bowhead-class cetaceans ($110\text{ yr}$), centenarian giant tortoises ($175\text{--}190\text{ yr}$), the $205\text{-yr}$ rougheye rockfish, the $400\text{-yr}$ Greenland shark, the $507\text{-yr}$ ocean quahog, and three phylogenetically independent biologically non-senescent animals (\textit{Hydra vulgaris}, \textit{Turritopsis dohrnii}, and the planarian flatworm \textit{Schmidtea mediterranea}). Prior comparative genomics of extreme longevity has centered on positively selected coding substitutions, gene-family expansions, and epigenetic CpG methylation clocks \cite{Quesada2019,Cilingir2022,Kolora2021,PascualTorner2022}.
+
+A distinct, largely unexplored question is whether \emph{global double-stranded sequence geometry}---measured directly on raw genomic DNA without gene annotations, repeat libraries, sequence alignments, curve-fitting parameters, or Monte Carlo simulations---encodes structural invariants of vertebrate evolution, endothermy, and extreme longevity, and whether those invariants persist across tens of thousands of years of ancient DNA decay. Originating from Christophe Chauprade's open-science stress test (\texttt{@CY\_Chauprade}: ``probe the Aldabra giant tortoise'') and building on the fractal DNA meta-code program \cite{Perez1991,Perez1997,Perez2009,Perez2010,Perez2015,Perez2017,Perez2018,Perez2021,PerezMontagnier2021,Perez2022} and our Zero-RNG double-stranded codon-torus spectral algebra \cite{LogvinovichPerez2026a,LogvinovichPerez2026b}, we execute a five-track adversarial audit spanning 100 living metazoans, 8 ancient humans, and 4 extinct Ice-Age/historical megafauna:
+\begin{itemize}
+  \item \textbf{Track~A \& A+ (Theorems~L1--L4b):} Blind audit of 30 canonical longevity, DNA-repair, tumor-suppressor, and housekeeping orthologs across 12 vertebrates (338 transcripts), paired with zero-censoring pooled red-team controls and joint FWL(GC + length) negative controls.
+  \item \textbf{Track~B (Theorems~L5--L6):} Whole-Chromosome~1 macro-audits across core vertebrates including \textit{Aldabrachelys gigantea} ($382.7\text{ Mb}$) and \textit{Homo sapiens} T2T-CHM13v2.0 ($248.4\text{ Mb}$), with parameter-free Kittler--BIC euchromatin/satellite separation and true-Mb physical toric ideograms.
+  \item \textbf{Track~C (Theorems~L7--L7b, Atlas-100):} Full expansion to \textbf{100 living metazoan species} spanning six superclades---24 Mammalia (including egg-laying monotremes, marsupials, cetaceans, bats, and mole-rats), 12 Aves, 16 Non-Avian Sauropsida (including Pleurodira, Tuatara, snakes, and crocodilians), 7 Amphibia \& Sarcopterygii (Coelacanth, Lungfish, Axolotl), 17 Fishes \& Agnatha (Sea Lamprey to Greenland Shark), and 24 Invertebrata (Porifera, Tunicata, Tardigrada, Cephalopoda, Echinodermata, Arthropoda, Mollusca, and 3 biological immortals)---with within-clade allometric Longevity Quotients (LQ).
+  \item \textbf{Track~D (Theorems~L8--L9a):} Offline deep physics battery across all 100 euchromatin assemblies: 7-lag memory decay ($d=3\text{--}90\text{ bp}$), asymptotic $447/512$ isotropy relaxation, the triplet convergent endothermy test ($\mathrm{Pal}\%$, \texttt{TCW} O/E, \texttt{SBS2}), the Three Linearly Separable Amniote Islands, intra-chromosome split-half reliability, and the 42-pair \emph{Toric Evolutionary Slowdown Clock}.
+  \item \textbf{Track~P (Theorems~P1--P3, Paleogenomic Extension):} Exact degree-6 post-mortem aDNA degradation and $45\text{-bp}$ fragmentation calibration, a $122{,}000\text{-yr}$ ancient hominin time-series (8 MPI-EVA genomes from Altai Neanderthal and $45\text{-kyr}$ Ust'-Ishim \textit{H.\ sapiens} to Neolithic farmers) with zero-reference-bias masking and transition-shielded controls, plus extinct megafauna (52-kyr Woolly Mammoth, Steller's Sea Cow, Thylacine, Little Bush Moa) paired against their living sisters.
+\end{itemize}
+
+% =====================================================================
+\section{Exact Zero-RNG Mathematical Framework and Algebraic Proofs}
+% =====================================================================
+All calculations are deterministic, closed-form, and strictly free of pseudo-random number generators (\texttt{zero\_rng = true}, verified by static AST inspection) and continuous fitting parameters ($p=0$).
+
+\subsection{Klein \texorpdfstring{$V_4$}{V4} Spectral Decomposition on the Double-Stranded Torus \texorpdfstring{$\mathbb{T}_4^3$}{T4\textasciicircum 3}}
+Let $\Sigma = \{A,C,G,T\}$ be indexed by $\mathbb{Z}/4\mathbb{Z}$ with Watson--Crick complement $\bar{b} = 3 - b$.
+Every nucleotide triplet $u = (a_1,a_2,a_3) \in \mathbb{T}_4^3 = (\mathbb{Z}/4\mathbb{Z})^3$ ($|\mathbb{T}_4^3| = 64$) has reverse complement $r(u) = (\bar{a}_3, \bar{a}_2, \bar{a}_1)$, represented by the symmetric permutation matrix $(R_0)_{u,v} = \delta_{v, r(u)}$ ($R_0^2 = I$).
+For any valid ACGT sequence $s$ of length $L$ and physical lag $d \ge 3\text{ bp}$, we accumulate the exact $64 \times 64$ empirical triplet-pair count matrix $B^{(d)}_{u,v} = \#\{i : (s_{i:i+3}, s_{i+d:i+d+3}) = (u,v)\}$ without crossing ambiguous (\texttt{N}) barriers, and normalize $M = B^{(d)} / N$ with $N = \sum_{u,v} B^{(d)}_{u,v}$.
+
+Two commuting orthogonal involutions act on the Frobenius Hilbert space $\mathcal{H} = (\mathbb{R}^{64 \times 64}, \langle \cdot, \cdot \rangle_F)$:
+\begin{equation}
+(TM)_{u,v} = M_{v,u}, \quad (RM)_{u,v} = M_{r(v), r(u)} = (R_0 M^\top R_0)_{u,v}, \quad (SM)_{u,v} = (TRM)_{u,v} = (R_0 M R_0)_{u,v}.
+\end{equation}
+
+\begin{theorem}[Klein $V_4$ Orthogonal Decomposition, Equivariance, and Exact Dimension Split]
+\label{thm:V4}
+The group $V_4 = \{I, T, R, S\}$ acts orthogonally on $\mathcal{H} = \mathbb{R}^{64\times 64}$ and satisfies:
+\begin{enumerate}
+  \item \textbf{Strand equivariance:} $B^{(d)}(s^{\mathrm{rc}}) = R\,B^{(d)}(s)$ identically for every sequence $s$ and lag $d \ge 3$.
+  \item \textbf{Orthogonal decomposition:} $M = W_{++} + W_{+-} + W_{-+} + W_{--}$ with $W_{\epsilon_T\epsilon_R} = P_{\epsilon_T\epsilon_R} M = \frac{1}{4}(I + \epsilon_T T + \epsilon_R R + \epsilon_T\epsilon_R S)M$ and exact Frobenius Pythagorean identity $\|M\|_F^2 = \sum_{\epsilon_T,\epsilon_R} \|W_{\epsilon_T\epsilon_R}\|_F^2$.
+  \item \textbf{Exact subspace dimensions:} $\dim(W_{++}) = 1056$, $\dim(W_{+-}) = 1024$, $\dim(W_{-+}) = 1024$, and $\dim(W_{--}) = 992$.
+  \item \textbf{Exact U-statistic debiasing:} For i.i.d.\ draws from a pair distribution $P$, the four unbiased quadratic functionals $f_g = (N\langle M, gM\rangle_F - \mathrm{fix}_g)/(N-1)$ with $\mathrm{fix}_I = 1$, $\mathrm{fix}_T = \mathrm{tr}(M)$, $\mathrm{fix}_R = \sum_u M_{u,r(u)}$, and $\mathrm{fix}_S = 0$ satisfy $\mathbb{E}[u_{\epsilon_T\epsilon_R}] = \|P_{\epsilon_T\epsilon_R} P\|_F^2$ identically, where $u_{\epsilon_T\epsilon_R} = \frac{1}{4}(f_I + \epsilon_T f_T + \epsilon_R f_R + \epsilon_T\epsilon_R f_S)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Reversing and complementing $s$ maps every ordered triplet pair $(u,v)$ at separation $d$ bijectively to $(r(v), r(u))$ at separation $d$, yielding $B^{(d)}(s^{\mathrm{rc}})_{u,v} = B^{(d)}(s)_{r(v),r(u)} = (RB^{(d)}(s))_{u,v}$.
+(2) Because $T$ and $R$ are commuting self-adjoint involutions, $\{P_{\epsilon_T\epsilon_R}\}$ are mutually orthogonal projections summing to $I_{\mathcal{H}}$.
+(3) By elementary character theory, $\dim(W_{\epsilon_T\epsilon_R}) = \frac{1}{4}(\mathrm{tr}(I) + \epsilon_T\mathrm{tr}(T) + \epsilon_R\mathrm{tr}(R) + \epsilon_T\epsilon_R\mathrm{tr}(S))$.
+Clearly $\mathrm{tr}(I) = 64^2 = 4096$, $\mathrm{tr}(T) = \#\{(u,u)\} = 64$, and $\mathrm{tr}(R) = \#\{(u, r(u))\} = 64$.
+For $S$, a fixed pair $(u,v) = (r(u), r(v))$ requires $r(u) = u$; since triplets have odd length $3$, the central base would satisfy $a_2 = 3 - a_2$, which has no solution in $\mathbb{Z}/4\mathbb{Z}$. Hence $\mathrm{tr}(S) = 0$.
+Substituting $(4096, 64, 64, 0)$ yields $(1056, 1024, 1024, 992)$.
+(4) Expanding
+\[
+N^2 \langle M, gM\rangle_F = \sum_{a=1}^N \langle E_{z_a}, g E_{z_a}\rangle_F + \sum_{a \ne b} \langle E_{z_a}, g E_{z_b}\rangle_F,
+\]
+the diagonal self-term equals $N\cdot \mathrm{fix}_g(M)$ (zero for $g=S$ since $S$ has no fixed points), while the $N(N-1)$ off-diagonal terms each have expectation $\langle P, gP\rangle_F$. Dividing by $N(N-1)$ gives $\mathbb{E}[f_g] = \langle P, gP\rangle_F$, and linearity over $V_4$ gives $\mathbb{E}[u_{\epsilon_T\epsilon_R}] = \|P_{\epsilon_T\epsilon_R}P\|_F^2$.
+\end{proof}
+
+Here $W_{-+}$ is the \textbf{PR2-compliant structural time arrow} ($T=-1, R=+1$), whereas $W_{--}$ is the \textbf{chiral PR2-breaking flow} ($T=-1, R=-1$), vanishing identically on any Chargaff PR2-symmetric duplex ($M = RM$).
+We define the unbiased PR2-compliant directed share
+\begin{equation}
+\mathrm{PR2\text{-}ok}^{\mathrm{unb}} = \frac{\max(u_{-+}, 0)}{\max(u_{-+}, 0) + \max(u_{--}, 0)}.
+\end{equation}
+
+\subsection{Commuting \texorpdfstring{$V_4$}{V4}-Closed \texorpdfstring{$496 + 3600$}{496 + 3600} Screen Envelope and Exact \texorpdfstring{$447/512$}{447/512} Isotropy Limit}
+Let $D_S$ and $D_O$ denote the orthogonal averaging projectors on $\mathbb{R}^{64}$ onto the 16 suffix dinucleotides $(a_2,a_3)$ and 16 prefix dinucleotides $(a_1,a_2)$, respectively, with $D_{C_2} = D_S D_O = D_O D_S$ (rank $4$, fixing only the central base $a_2$).
+Define the \textbf{screen-envelope operator} on $\mathcal{H}$:
+\begin{equation}
+\Pi_{\mathrm{env}}(M) = D_S M D_O + D_O M D_S - D_{C_2} M D_{C_2}.
+\end{equation}
+
+\begin{theorem}[$V_4$-Commuting Screen Envelope, Zero Quadrant Leakage, and $447/512$ Isotropy Ceiling]
+\label{thm:env496}
+The operator $\Pi_{\mathrm{env}}$ is an orthogonal projection of rank $496$ (complement rank $3600$) that commutes with every $g \in V_4$.
+Consequently, $\Pi_{\mathrm{env}}$ splits each Klein quadrant orthogonally with zero cross-quadrant leakage into dimensions $(132, 118, 130, 116) + (924, 906, 894, 876)$.
+In particular, inside the PR2-compliant time arrow $W_{-+}$ ($\dim = 1024$), the pure non-envelope complement $(I - \Pi_{\mathrm{env}})W_{-+}$ has exact dimension $894$, yielding the exact isotropic $3600\text{-D}$ ceiling
+\begin{equation}
+\mathrm{Iso}_{3600}(W_{-+}) = \frac{894}{1024} = \frac{447}{512} \approx 87.3047\%.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Since $D_S, D_O$ are commuting self-adjoint projections of rank $16$ with product $D_{C_2}$ of rank $4$, $(D_S \otimes D_O)$ and $(D_O \otimes D_S)$ are commuting orthogonal projections on $\mathcal{H}$ whose product is $(D_{C_2} \otimes D_{C_2})$.
+Thus $\Pi_{\mathrm{env}}$ is an orthogonal projection of trace $16^2 + 16^2 - 4^2 = 496$.
+Under triplet reverse complementation, suffix $(a_2,a_3)$ maps bijectively to prefix $(\bar{a}_3,\bar{a}_2)$, so $R_0 D_S R_0 = D_O$, $R_0 D_O R_0 = D_S$, and $R_0 D_{C_2} R_0 = D_{C_2}$.
+Therefore
+\begin{align*}
+T\Pi_{\mathrm{env}}(M) &= D_O M^\top D_S + D_S M^\top D_O - D_{C_2} M^\top D_{C_2} = \Pi_{\mathrm{env}}(TM),\\
+R\Pi_{\mathrm{env}}(M) &= R_0 (D_O M^\top D_S + D_S M^\top D_O - D_{C_2} M^\top D_{C_2}) R_0 \\
+&= D_S (R_0 M^\top R_0) D_O + D_O (R_0 M^\top R_0) D_S - D_{C_2} (R_0 M^\top R_0) D_{C_2} = \Pi_{\mathrm{env}}(RM),
+\end{align*}
+proving $[g, \Pi_{\mathrm{env}}] = 0$ for all $g \in V_4$.
+
+To determine the exact quadrant ranks, we compute the four character traces on $\Pi_{\mathrm{env}}$:
+(i) $\mathrm{tr}(I\,\Pi_{\mathrm{env}}) = 496$;
+(ii) using $\mathrm{tr}(T(A \otimes B)) = \mathrm{tr}(AB^\top)$, $\mathrm{tr}(T\,\Pi_{\mathrm{env}}) = 2\,\mathrm{tr}(D_S D_O) - \mathrm{tr}(D_{C_2}^2) = 2(4) - 4 = 4$;
+(iii) using $\mathrm{tr}(R(A \otimes B)) = \mathrm{tr}(A R_0 B^\top R_0)$, $\mathrm{tr}(R\,\Pi_{\mathrm{env}}) = \mathrm{tr}(D_S^2) + \mathrm{tr}(D_O^2) - \mathrm{tr}(D_{C_2}^2) = 16 + 16 - 4 = 28$;
+(iv) since $(D_S R_0)_{u,u} = 0$ for every triplet (requiring $a_2 = 3 - a_2$), $\mathrm{tr}(D_S R_0) = \mathrm{tr}(D_O R_0) = \mathrm{tr}(D_{C_2} R_0) = 0$, hence $\mathrm{tr}(S\,\Pi_{\mathrm{env}}) = 0$.
+Applying $\frac{1}{4}(496 + 4\epsilon_T + 28\epsilon_R)$ gives $(132, 118, 130, 116)$, leaving $1024 - 130 = 894$ non-envelope dimensions in $W_{-+}$ and isotropic ratio $894/1024 = 447/512$.
+\end{proof}
+
+We evaluate the exact U-statistic unbiased non-envelope share
+\[
+\mathrm{3600\text{-}D}^{\mathrm{unb}} = \frac{\max(u_{-+}^{(3600)}, 0)}{\max(u_{-+}^{(496)}, 0) + \max(u_{-+}^{(3600)}, 0)},
+\]
+alongside the four-term mutual-information identity on the $16\times 16$ dinucleotide junction screen $(S,O)$, $I(X;Y) = I_{\mathrm{bridge}} + D_{5'\text{-lead}} + D_{3'\text{-wob}} + D_{1,3}$, yielding Miller--Madow debiased \textbf{non-bridge memory} $I_{\mathrm{nonbr}}(d) = (D_{5'\text{-lead}} + D_{3'\text{-wob}} + D_{1,3}) - \mathrm{df}_{\mathrm{nonbr}}/(2N)$ and long-range persistence $R_{\mathrm{mem}} = I_{\mathrm{nonbr}}(30)/I_{\mathrm{nonbr}}(3)$.
+
+\subsection{Null-Tower Vanishing, De Novo Chiral Annihilation, and \texorpdfstring{$N$}{N}-Barrier Additivity}
+For any sequence, the exact stationary Markov-1 pair table $P_{\mathrm{M1}}$ (from $4\times 4$ dinucleotides) and stationary Markov-2 pair table $P_{\mathrm{M2}}$ (from $64$-trinucleotides) satisfy $I_{\mathrm{nonbr}}(P_{\mathrm{M1}}) = I_{\mathrm{nonbr}}(P_{\mathrm{M2}}) = 0$ identically (verified to $<10^{-16}$ in self-tests~\#11--12).
+The \textbf{Beyond-Markov-2 residual arrow} $W_{-+}^{\perp\mathrm{M2}} = W_{-+} - W_{-+}(P_{\mathrm{M2}})$ defines the irreducible higher-order energy share $\|W_{-+}^{\perp\mathrm{M2}}\|_F^2 /\allowbreak \|W_{-+}\|_F^2$ and cross-species toric distance $d_{\mathrm{toric}}(A,B) = 1 - \cos(W_{-+}^{\perp\mathrm{M2}}(A),\allowbreak W_{-+}^{\perp\mathrm{M2}}(B))$.
+
+\begin{theorem}[De Novo Chiral Annihilation for Symmetric Mutagenesis and Palindromic Blindness]
+\label{thm:sbs1_pal}
+\leavevmode
+\begin{enumerate}
+  \item Let $J_S(s) \in \mathbb{R}^{64\times 64}$ be the exact first-order mutagenesis Jacobian of a COSMIC signature $S$ and define the de novo chiral susceptibility $\chi_{--}^{\mathrm{dn}}(S) = \|P_{--}\tfrac{1}{2N}(J_S(s) + J_S(s^{\mathrm{rc}}))\|_F^2$ (reported in tables and figures in units of $10^{-4}$, i.e., $10^4\,\chi_{--}^{\mathrm{dn}}$).
+  If $S$ is strand-symmetric (such as clock-like CpG deamination \texttt{SBS1}: $\mathrm{NCG}\to\mathrm{NTG}$ paired identically with $\mathrm{CGN}\to\mathrm{CAN}$), then $\chi_{--}^{\mathrm{dn}}(S) \equiv 0$ identically on every sequence $s$, regardless of strand bias.
+  \item Every 6-bp palindromic pair basis element $E_{u, r(u)}$ ($u \in \mathbb{T}_4^3$, 64 pairs) satisfies $P_{+-} E_{u,r(u)} = P_{--} E_{u,r(u)} = 0$, rendering the palindromic anti-diagonal of $W_{-+}$ algebraically immune to chiral $W_{--}$ leakage. Moreover, the palindromic subspace $\mathcal{P}_{\mathrm{pal}} \cap W_{-+}$ has exact dimension $32$, yielding the exact palindromic isotropy quantum $\mathrm{Iso}_{\mathrm{pal}}(W_{-+}) = 32/1024 = 1/32 = 3.125\%$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) For a strand-symmetric rate table, mutating $s^{\mathrm{rc}}$ and taking reverse complement equals mutating $s$, so $J_S(s^{\mathrm{rc}}) = R\,J_S(s)$.
+Hence $\frac{1}{2}(J_S(s) + J_S(s^{\mathrm{rc}})) = \frac{1}{2}(I + R) J_S(s) \in \ker(R - I) = W_{++} \oplus W_{-+}$.
+Since $P_{--}(I + R) = 0$, we obtain $P_{--} J_S^{\mathrm{dn}} \equiv 0$.
+(2) Directly, $R E_{u, r(u)} = E_{r(r(u)), r(u)} = E_{u, r(u)}$, placing all 64 palindromic basis states strictly in $\ker(R - I) = W_{++} \oplus W_{-+}$. Because $r(u) \ne u$ for every triplet (the central base $a_2 = 3 - a_2$ has no solution in $\mathbb{Z}/4\mathbb{Z}$), transposition $T(E_{u,r(u)}) = E_{r(u),u}$ acts without fixed points and partitions the 64 states into exactly $32$ disjoint orbits $\{E_{u,r(u)}, E_{r(u),u}\}$. Their $32$ antisymmetric combinations $\frac{1}{\sqrt{2}}(E_{u,r(u)} - E_{r(u),u})$ span $\mathcal{P}_{\mathrm{pal}} \cap W_{-+}$, giving $\mathrm{Iso}_{\mathrm{pal}}(W_{-+}) = 32/1024 = 1/32 = 3.125\%$.
+\end{proof}
+
+\begin{theorem}[Exact $N$-Barrier Contig-Pool Additivity]
+\label{thm:nbarrier}
+Let $s^{(1)}, \dots, s^{(K)}$ be genomic scaffolds concatenated into $s_{\mathrm{pool}} = s^{(1)} \mathbin{\Vert} \mathtt{N}^b \mathbin{\Vert} s^{(2)} \mathbin{\Vert} \cdots \mathbin{\Vert} \mathtt{N}^b \mathbin{\Vert} s^{(K)}$ with barrier length $b \ge d + 2$.
+Then $B^{(d)}(s_{\mathrm{pool}}) = \sum_{k=1}^K B^{(d)}(s^{(k)})$ identically, with zero cross-scaffold contamination for all lags $\le d$ and all COSMIC 8-mer mutagenesis windows (when $b \ge 7$).
+\end{theorem}
+
+\begin{proof}
+Any valid lag-$d$ pair $(s_{i:i+3}, s_{i+d:i+d+3})$ spans indices $[i, i+d+2]$ of width $d+3$.
+If $i$ lies inside scaffold $s^{(k)}$ and $i+d+2$ lies beyond $s^{(k)}$, then the interval $[i, i+d+2]$ must contain at least one sentinel \texttt{N} from the $b \ge d+2$ barrier separating $s^{(k)}$ from $s^{(k+1)}$, causing it to be rejected by the valid-base mask.
+The surviving valid pairs are therefore the exact disjoint union of within-scaffold pairs.
+\end{proof}
+
+
+\begin{proposition}[Radial--Angular Pythagorean Decomposition of the Markov Null Tower]
+\label{prop:radial_angular}
+For any empirical time arrow $W_{-+} \ne 0$ and stationary Markov-$k$ null $W_{-+}(P_{\mathrm{M}k})$ ($k \in \{1,2\}$), define the cosine fidelity and norm ratio
+\[
+\cos\theta_{\mathrm{M}k} = \frac{\langle W_{-+}, W_{-+}(P_{\mathrm{M}k})\rangle_F}{\|W_{-+}\|_F \|W_{-+}(P_{\mathrm{M}k})\|_F}, \qquad \kappa_{\mathrm{M}k} = \frac{\|W_{-+}(P_{\mathrm{M}k})\|_F}{\|W_{-+}\|_F}.
+\]
+Then the normalized Beyond-Markov-$k$ residual energy obeys the exact Pythagorean identity
+\begin{equation}
+E_{\mathrm{M}k} \equiv \frac{\|W_{-+} - W_{-+}(P_{\mathrm{M}k})\|_F^2}{\|W_{-+}\|_F^2} = \underbrace{\sin^2\theta_{\mathrm{M}k}}_{\text{angular syntax}} + \underbrace{(\kappa_{\mathrm{M}k} - \cos\theta_{\mathrm{M}k})^2}_{\text{radial norm mismatch}}.
+\end{equation}
+In particular, because $W_{-+}(P_{\mathrm{M}k})$ is a compositional stationary expectation rather than an orthogonal projection of $W_{-+}$, radial projection overshoot ($\kappa_{\mathrm{M2}} > \cos\theta_{\mathrm{M2}}$, which holds broadly across vertebrates and reaches $\kappa_{\mathrm{M2}} > 1$ in extreme repeat-overshoot genomes such as \textit{Octopus bimaculoides} $E_{\mathrm{M2}} = 312.0\%$, \textit{Gadus morhua} $196.6\%$, and \textit{Homarus americanus} $121.8\%$) can produce $E_{\mathrm{M2}} > E_{\mathrm{M1}}$ whenever $(\kappa_{\mathrm{M2}} - \cos\theta_{\mathrm{M2}})^2$ outweighs the angular reduction $\sin^2\theta_{\mathrm{M1}} - \sin^2\theta_{\mathrm{M2}}$.
+\end{proposition}
+\begin{proof}
+Expanding $E_{\mathrm{M}k} = 1 - 2\kappa_{\mathrm{M}k}\cos\theta_{\mathrm{M}k} + \kappa_{\mathrm{M}k}^2$ and completing the square gives $(1 - \cos^2\theta_{\mathrm{M}k}) + (\kappa_{\mathrm{M}k} - \cos\theta_{\mathrm{M}k})^2$.
+\end{proof}
+
+Whole chromosomes are partitioned into euchromatin versus tandem/satellite firmware without hand-tuned thresholds via the exact Shannon half-entropy guard ($H_3 < 3.0\text{ bits}$) combined with heteroscedastic Kittler--Illingworth 2-component Gaussian BIC optimization on $\log_{10}(I_{\mathrm{nonbr}}^{\mathrm{raw}})$ constrained to the entropy-inversion half-space ($\Delta\mathrm{BIC} > 10.0$) \cite{Kittler1986}, while spatial changepoint concordance between $H_3$ and $I_{\mathrm{nonbr}}$ is cross-audited via exact Bartlett LRV-calibrated PELT $L_2$ segmentation \cite{Killick2012}.
+Every run of \href{https://github.com/Dr-Logvinovich/longevity-codon-torus/blob/main/tortoise_longevity_torus_v1_0_7.py}{\nolinkurl{tortoise_longevity_torus_v1_0_7.py}} executes \textbf{72/72 automated Zero-RNG Atlas-100 self-tests} (plus \textbf{14/14} paleogenomic self-tests in \texttt{paleo\_torus\_v1\_0.py}) prior to any biological inference (Appendix~\ref{app:selftest}).
+
+% =====================================================================
+\section{Data Provenance, Sampling Design, and Intra-Chromosome Reliability (Atlas-100)}
+Genomic assemblies for all \textbf{100 living metazoan species} were retrieved deterministically from NCBI RefSeq/GenBank via frozen manifest \texttt{tortoise\_ncbi\_manifest.json} (engine \texttt{v1.0.7} / \texttt{v2.0.0-alpha2} Exact-DP, 72/72 automated Zero-RNG self-tests passed). Across 100 species, $95$ assemblies are chromosome-level or mega-scaffold assemblies ($\ge 20\text{ Mb}$) audited on their single largest chromosome inside the parameter-free Kittler--BIC euchromatin partition, with a deterministic $[1\text{ bp}, 400\text{ Mb}]$ prefix cap on giant chromosomes ($>400\text{ Mb}$, e.g.\ Greenland Shark, Alligator, Lungfish, Axolotl, Koala, Opossum, Shrew, \textit{Aedes}) to maintain bounded $<8\text{ GB}$ RAM without random subsampling. The remaining $5$ fragmented WGS assemblies (including \textit{Turritopsis dohrnii}, \textit{Zootermopsis nevadensis}, \textit{Nannospalax galili}, \textit{Ciona intestinalis}, and \textit{Hypsibius exemplaris}) were assembled deterministically from official NCBI HTTPS \texttt{\_genomic.fna.gz} archives into exact $40\text{-Mb}$ pools separated by impenetrable $100\text{-bp}$ \texttt{N}-barriers (Theorem~\ref{thm:nbarrier}, zero cross-scaffold contamination).
+
+Intra-chromosome spatial stationarity was verified across all 100 species by partitioning each euchromatin-masked assembly into disjoint left ($\mathrm{L}$) and right ($\mathrm{R}$) halves. Split-half Beyond-Markov-2 cosine similarity achieved a global median of \textbf{0.9920} (IQR $[0.9829, 0.9954]$, range $[0.6556, 0.9990]$), with \textbf{92/100 species $\ge 0.95$} and \textbf{59/100 $\ge 0.99$}, and median $|\Delta\mathrm{3600\text{-}D}| = 1.12\text{ pp}$ (Figure~\ref{fig:L9b}B). All 8 species below $0.95$ (lowest: Sea Lamprey $0.656$, Sea Anemone $0.854$, Orca $0.884$, \textit{C.\ elegans} $0.901$) are explicitly labeled in Figure~\ref{fig:L9b}B.
+
+% =====================================================================
+\section{Track A \& A+: Blind Longevity Ortholog Audit and Red-Team Pooling Controls (Theorems L1--L4b)}
+Before auditing whole chromosomes, we executed a blind cross-species audit of 338 verified NCBI RefSeq transcripts spanning 12 vertebrate species ($0.6$ to $175\text{ yr}$) across the 30 positively selected DNA-repair, tumor-suppression, telomere-maintenance, and housekeeping genes highlighted in giant tortoise longevity genomics (29 core orthologs shared across $\ge 10$ species). Table~\ref{tab:trackA_species} confirms two sharp algebraic invariants across all transcripts: (i) exact symmetric SBS1 de novo chiral annihilation ($\chi_{--}^{\mathrm{dn}} < 10^{-31}$, Theorem~\ref{thm:sbs1_pal}), and (ii) tight cross-species conservation of the synonymous duplex barrier within $0.84\%$ across all 12 vertebrates (species medians $2.644\text{--}2.666\,\mathrm{count}^2$), systematically $3.6\%$ below the collision-free single-move quantum $705/256 \approx 2.7539$ owing to local $V_4$-orbit interference on finite-alphabet repeats.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Track A --- Species-Level Median Toric Architecture Across 29 Core Shared Longevity Orthologs (338 NCBI RefSeq Transcripts).}}
+\label{tab:trackA_species}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+\textbf{Species} & \textbf{Life (yr)} & \textbf{Genes} & \textbf{GC\%} & \textbf{CpG O/E} & \textbf{TCW O/E} & \textbf{SBS2 $\chi_{--}^{\mathrm{dn}}\!\times\!10^4$} & \textbf{SBS2 Hess$\times\!10^4$} & \textbf{Syn Bar.} & \textbf{$\cos_{\mathrm{M2}}$(Hum)} \\
+\midrule
+\textbf{Galapagos Tortoise} & 175.0 & 29/29 & 44.6\% & 0.337 & 1.204 & 0.129 & 0.230 & 2.661 & +0.143 \\
+\textbf{Human T2T} & 122.5 & 29/30 & 43.8\% & 0.348 & 1.237 & 0.121 & 0.272 & 2.650 & +1.000 \\
+\textbf{Desert Tortoise} & 80.0 & 28/28 & 45.7\% & 0.378 & 1.222 & 0.124 & 0.176 & 2.655 & +0.155 \\
+\textbf{African Elephant} & 70.0 & 29/30 & 44.4\% & 0.396 & 1.131 & 0.129 & 0.173 & 2.662 & +0.302 \\
+\textbf{Box Turtle} & 60.0 & 26/27 & 44.7\% & 0.326 & 1.219 & 0.138 & 0.223 & 2.653 & +0.145 \\
+\textbf{Painted Turtle} & 42.0 & 29/29 & 44.9\% & 0.387 & 1.169 & 0.117 & 0.169 & 2.657 & +0.149 \\
+\textbf{Naked Mole Rat} & 37.0 & 29/30 & 49.4\% & 0.448 & 1.153 & 0.115 & 0.214 & 2.655 & +0.309 \\
+\textbf{Softshell Turtle} & 25.0 & 29/29 & 44.8\% & 0.405 & 1.183 & 0.115 & 0.201 & 2.655 & +0.158 \\
+\textbf{Wall Lizard} & 8.0 & 28/28 & 45.4\% & 0.461 & 1.147 & 0.120 & 0.202 & 2.666 & +0.119 \\
+\textbf{Green Anole} & 7.2 & 28/28 & 43.0\% & 0.395 & 1.137 & 0.119 & 0.212 & 2.654 & +0.096 \\
+\textbf{House Mouse} & 4.0 & 29/30 & 47.5\% & 0.387 & 1.203 & 0.131 & 0.276 & 2.651 & +0.262 \\
+\textbf{Turquoise Killifish} & 0.6 & 20/20 & 50.1\% & 0.547 & 1.333 & 0.135 & 0.335 & 2.644 & +0.078 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Track A+ Red-Team Control: Zero-Censoring Pooled Orthologs and Joint FWL(GC + Length)}
+Single transcripts ($1\text{--}12\text{ kb}$) can suffer $O(1/N)$ U-statistic censoring in $3600\text{-D}$ shares. Track~A+ pooled the strictly identical 16 orthologs present across all 12 species into one joint $64\times 64$ pair table per species ($N \sim 6\times 10^4\text{--}1.3\times 10^5$, $z_{\mathrm{iid}}(W_{-+}) > 25$) and applied exact Frisch--Waugh--Lovell (FWL) partial Spearman regression controlling jointly for GC\% and $\log_{10}(\text{total bp})$. In the strictly matched 16-gene pool, \texttt{nonenv\_3600\_unb} gave raw $\rho_S = +0.035$ ($p = 9.14 \times 10^{-1}$), FWL(GC) $\rho_S = -0.098$ ($p = 7.62 \times 10^{-1}$), and joint FWL(GC+Len) $\rho_S = -0.189$ ($p = 5.57 \times 10^{-1}$), while transcript length itself scaled with lifespan ($\rho_S = +0.343$, $p = 2.76 \times 10^{-1}$) and pooled \texttt{cpg\_oe} yielded FWL(GC+Len) $\rho_S = -0.056$ ($p = 8.63 \times 10^{-1}$). The complete vanishing of pooled coding-mRNA correlations once transcript length and GC\% are controlled serves as an explicit negative control: longevity-associated toric geometry resides in whole-chromosome euchromatin macro-architecture ($N \sim 4\times 10^7\text{--}4\times 10^8$, Tracks~B--D) rather than single-gene mRNA bias.
+
+% =====================================================================
+\section{Track B \& C: Whole-Chromosome Architecture Across 100 Metazoan Species (Theorems L5--L7b)}
+Scaling the whole-chromosome euchromatin audit to \textbf{100 metazoan species} spanning six superclades confirms universal Chargaff PR2 compliance: \textbf{99/100 species exceed $96.0\%$} and \textbf{96/100 exceed $99.5\%$} (global median $100.00\%$; lowest: Sea Lamprey at $90.36\%$ and Starlet Sea Anemone at $96.01\%$; Figure~\ref{fig:L7b}B), alongside machine-zero symmetric \texttt{SBS1} de novo chirality across all 100 genomes (Theorem~\ref{thm:sbs1_pal}). Table~\ref{tab:superclade100} summarizes the six metazoan superclades, while Table~\ref{tab:flagship30_of_100} details 30 flagship extremes across all lineages (the complete 100-species atlas is archived in \texttt{extremes\_immortals\_audit.json} and summarized in Appendix~\ref{app:motifs}).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Atlas-100 Superclade Structural Summary ($n=100$ Living Metazoans, Zero-RNG).} Medians of euchromatin $\mathrm{CpG}$ O/E, $3600\text{-D}$ non-envelope share, repeat quietness $I_{\mathrm{nonbr}}$, 64-palindrome $W_{-+}$ share, Markov-2 overshoot $\Delta E = E_{\mathrm{M2}}-E_{\mathrm{M1}}$, megabase Hurst $H(W_{-+})$, PR2 compliance, and intra-superclade Beyond-Markov-2 cosine similarity.}
+\label{tab:superclade100}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+\textbf{Superclade} & \textbf{$n$} & \textbf{CpG O/E} & \textbf{3600-D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal\%} & \textbf{$\Delta E$ (pp)} & \textbf{$H(W_{-+})$} & \textbf{PR2-ok\%} & \textbf{Intra $\cos_{\mathrm{M2}}$} \\
+\midrule
+\textbf{Mammalia} & 24 & 0.245 & 29.3\% & 0.0170 & 2.20\% & +4.2 & 0.846 & 100.00\% & +0.76 \\
+\textbf{Aves} & 12 & 0.215 & 23.4\% & 0.0106 & 2.16\% & -18.9 & 0.784 & 100.00\% & +0.95 \\
+\textbf{Non-Avian Sauropsida} & 16 & 0.250 & 21.0\% & 0.0096 & 3.12\% & -10.2 & 0.792 & 100.00\% & +0.82 \\
+\textbf{Amphibia \& Sarcopterygii} & 7 & 0.399 & 26.2\% & 0.0130 & 2.88\% & -12.2 & 0.776 & 99.99\% & +0.54 \\
+\textbf{Fishes \& Agnatha} & 17 & 0.500 & 31.7\% & 0.0212 & 3.38\% & -3.4 & 0.709 & 99.98\% & +0.59 \\
+\textbf{Invertebrata} & 24 & 0.797 & 36.4\% & 0.0154 & 4.02\% & +0.1 & 0.596 & 99.95\% & +0.46 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.86}
+\caption{\textbf{Atlas-100 Flagship Extremes Ledger (30 Representative Taxa Selected from $n=100$ Audited Metazoans).} Covers all three biological immortals ($\infty$), extreme longevity vertebrates and bivalves ($90\text{--}507\text{ yr}$), egg-laying monotremes, marsupials, extremophile Tardigrade, and ephemeral controls.}
+\label{tab:flagship30_of_100}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+\textbf{Species} & \textbf{Superclade} & \textbf{Life} & \textbf{Valid Mb} & \textbf{GC\%} & \textbf{CpG O/E} & \textbf{3600-D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal\%} & \textbf{$\Delta E$ (pp)} & \textbf{Split $\cos_{\mathrm{M2}}$} \\
+\midrule
+\textbf{Immortal Jellyfish} & Invertebrata & $\infty$ & 40.0 & 34.4\% & 0.840 & 26.5\% & 0.0060 & 3.97\% & -13.2 & 0.990 \\
+\textbf{Hydra Immortal} & Invertebrata & $\infty$ & 82.8 & 27.8\% & 0.672 & 32.0\% & 0.0332 & 4.67\% & +16.5 & 0.999 \\
+\textbf{Planarian Immortal} & Invertebrata & $\infty$ & 298.4 & 29.9\% & 1.037 & 44.1\% & 0.0165 & 3.82\% & +0.9 & 0.999 \\
+\textbf{Ocean Quahog} & Invertebrata & 507 & 122.4 & 35.7\% & 0.744 & 41.8\% & 0.0105 & 3.29\% & -17.6 & 0.993 \\
+\textbf{Greenland Shark} & Fishes & 400 & 225.1 & 46.9\% & 0.507 & 25.8\% & 0.0132 & 2.59\% & -12.5 & 0.985 \\
+\textbf{Rougheye Rockfish} & Fishes & 205 & 43.4 & 40.7\% & 0.520 & 33.1\% & 0.0208 & 3.15\% & -6.7 & 0.985 \\
+\textbf{Aldabra Tortoise} & Non-Avian & 190 & 380.6 & 43.2\% & 0.245 & 19.4\% & 0.0084 & 3.05\% & -12.1 & 0.994 \\
+\textbf{Galapagos Tortoise} & Non-Avian & 175 & 356.9 & 42.8\% & 0.252 & 19.7\% & 0.0081 & 3.15\% & -12.0 & 0.995 \\
+\textbf{Human T2T} & Mammalia & 122.5 & 227.2 & 41.8\% & 0.234 & 39.4\% & 0.0262 & 1.58\% & +3.1 & 0.994 \\
+\textbf{Chimpanzee} & Mammalia & 60 & 225.8 & 41.8\% & 0.233 & 39.3\% & 0.0260 & 1.59\% & +2.8 & 0.993 \\
+\textbf{Blue Whale} & Mammalia & 110 & 183.0 & 41.5\% & 0.269 & 28.7\% & 0.0185 & 2.23\% & +8.5 & 0.991 \\
+\textbf{American Lobster} & Invertebrata & 100 & 42.4 & 41.5\% & 0.533 & 42.4\% & 0.0453 & 1.96\% & +43.5 & 0.929 \\
+\textbf{Tuatara} & Non-Avian & 100 & 27.3 & 47.2\% & 0.390 & 23.4\% & 0.0148 & 2.84\% & +1.8 & 0.983 \\
+\textbf{Coelacanth} & Amphibia & 100 & 398.0 & 42.3\% & 0.330 & 26.2\% & 0.0181 & 4.54\% & -3.4 & 0.997 \\
+\textbf{Kakapo} & Aves & 90 & 153.9 & 40.0\% & 0.209 & 23.0\% & 0.0094 & 2.26\% & -20.9 & 0.995 \\
+\textbf{Australian Lungfish} & Amphibia & 90 & 369.6 & 44.6\% & 0.246 & 17.8\% & 0.0094 & 2.45\% & -12.2 & 0.992 \\
+\textbf{American Alligator} & Non-Avian & 75 & 393.5 & 43.6\% & 0.190 & 20.1\% & 0.0108 & 2.90\% & -5.4 & 0.997 \\
+\textbf{African Elephant} & Mammalia & 70 & 238.4 & 40.1\% & 0.243 & 28.8\% & 0.0133 & 1.66\% & -0.4 & 0.981 \\
+\textbf{Ostrich} & Aves & 50 & 212.0 & 40.1\% & 0.273 & 23.0\% & 0.0092 & 2.67\% & -18.6 & 0.994 \\
+\textbf{Short Beaked Echidna} & Mammalia & 50 & 175.5 & 43.9\% & 0.294 & 68.4\% & 0.0917 & 2.62\% & -2.6 & 0.994 \\
+\textbf{Naked Mole Rat} & Mammalia & 37 & 42.6 & 40.4\% & 0.200 & 27.0\% & 0.0139 & 1.92\% & +0.2 & 0.982 \\
+\textbf{Greater Mouse Eared Bat} & Mammalia & 37 & 222.0 & 41.7\% & 0.267 & 30.3\% & 0.0210 & 3.24\% & +18.0 & 0.991 \\
+\textbf{Axolotl} & Amphibia & 25 & 285.0 & 46.2\% & 0.474 & 17.7\% & 0.0063 & 2.84\% & -8.9 & 0.991 \\
+\textbf{Platypus} & Mammalia & 22 & 185.5 & 44.9\% & 0.341 & 61.8\% & 0.0586 & 2.17\% & -4.3 & 0.994 \\
+\textbf{Gray Opossum} & Mammalia & 5.1 & 393.9 & 37.8\% & 0.124 & 35.3\% & 0.0154 & 2.27\% & +14.0 & 0.987 \\
+\textbf{Common Shrew} & Mammalia & 3.2 & 394.4 & 40.7\% & 0.283 & 37.2\% & 0.0236 & 1.99\% & +9.2 & 0.995 \\
+\textbf{Tardigrade} & Invertebrata & 1.0 & 39.6 & 45.6\% & 0.978 & 66.5\% & 0.0467 & 0.31\% & -6.5 & 0.992 \\
+\textbf{Turquoise Killifish} & Fishes & 0.6 & 84.8 & 42.6\% & 0.511 & 28.5\% & 0.0270 & 4.08\% & -5.4 & 0.985 \\
+\textbf{Fruit Fly} & Invertebrata & 0.25 & 56.2 & 42.2\% & 0.925 & 32.8\% & 0.0149 & 3.74\% & +4.5 & 0.991 \\
+\textbf{Roundworm Celegans} & Invertebrata & 0.06 & 20.4 & 35.4\% & 0.971 & 40.0\% & 0.0131 & 4.83\% & -28.3 & 0.901 \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{theorem}[Atlas-100 Global 28-Sauropsid Lifespan Law and Absence of a Single Universal Vertebrate Ruler]
+\label{thm:L7}
+Across the expanded 100-species metazoan panel (Table~\ref{tab:l7_corr100}, Figure~\ref{fig:L11}B):
+\begin{enumerate}
+  \item \textbf{Global BH-FDR \#1 Hit Across All 28 Sauropsids (Surviving GC \& Body-Mass Control):} Expanding Sauropsida from 8 to 28 species (16 non-avian reptiles including Pleurodira, Tuatara, Komodo Dragon, Garter Snake, and Saltwater Crocodile, plus 12 Aves spanning $6\text{-yr}$ Quail to $90\text{-yr}$ Kakapo) establishes euchromatin $3600\text{-D}$ non-envelope share as the \#1 discovery across all $m=88$ global Atlas-100 tests ($\rho_S = -0.790$, $p = 5.71 \times 10^{-7}$, global $q_{\mathrm{BH}} = 0.0001$; $6$ tests significant at $q_{\mathrm{BH}} \le 0.05$). Crucially, this scaling is not an artifact of GC content or body mass: it survives joint $\mathrm{FWL}(\mathrm{GC+Mass})$ partial regression across all 28 sauropsids ($\rho_S = -0.550$, $p = 2.42 \times 10^{-3}$) and independently across the 16 non-avian reptiles (raw $\rho_S = -0.839$, $p = 4.89 \times 10^{-5}$, $q_{\mathrm{BH}} = 0.0022$; $\mathrm{FWL}(\mathrm{GC+Mass})$ $\rho_S = -0.626$, $p = 9.41 \times 10^{-3}$), alongside lower repeat memory $I_{\mathrm{nonbr}}$ across all 28 sauropsids (raw $\rho_S = -0.493$, $p = 7.66 \times 10^{-3}$; $\mathrm{FWL}(\mathrm{GC+Mass})$ $\rho_S = -0.386$, $p = 0.043$).
+  \item \textbf{Global BH-FDR \#3 Hit --- The Quiet-Arrow Law ($\|W_{-+}\|^2$) Across Birds and Reptiles:} Inside Aves ($n=12$), total unbiased time-arrow amplitude \texttt{euch\_W\_mp\_unb} is the \#3 global BH-FDR hit across all 88 tests ($\rho_S = -0.876$, $p = 1.89 \times 10^{-4}$, $q_{\mathrm{BH}} = 0.0056$) and remains strongly negative after joint $\mathrm{FWL}(\mathrm{GC+Mass})$ control ($\rho_S = -0.790$, $p = 2.22 \times 10^{-3}$). Remarkably, once body mass and GC\% are controlled, the exact same quiet-arrow scaling emerges across the 16 non-avian reptiles ($\mathrm{FWL}(\mathrm{GC+Mass})$ $\rho_S = -0.662$, $p = 5.23 \times 10^{-3}$ vs.\ raw $-0.196$), whereas mammals show zero scaling ($\rho_S = +0.006$, $p = 0.977$).
+  \item \textbf{No Single Universal Vertebrate Ruler ($n=76$) and Tripolar Immortality:} Pooled vertebrate $3600\text{-D}$ ($\rho_S = -0.394$, $p = 4.30 \times 10^{-4}$; $\mathrm{FWL}(\mathrm{GC+Mass})$ $\rho_S = -0.351$, $p = 1.87 \times 10^{-3}$) is driven predominantly by Sauropsida, while Mammalia exhibit strictly zero $3600\text{-D}$ correlation ($\rho_S = +0.001$, $p = 0.995$) and pooled vertebrate $\mathrm{CpG}$ O/E vanishes ($\rho_S = +0.009$, $p = 0.941$). Adding the planarian \textit{Schmidtea mediterranea} ($\infty$, $\mathrm{CpG}$ O/E $= 1.037$, $3600\text{-D} = 44.1\%$, $I_{\mathrm{nonbr}} = 0.0165$) confirms tripolar biological immortality in $(I_{\mathrm{nonbr}}, \mathrm{3600\text{-}D})$ space, while egg-laying monotremes (Echidna $68.4\%$, Platypus $61.8\%$) and the unmasked $(\mathrm{GACA})_n$-rich Tardigrade WGS pool ($66.5\%$; Theorem~\ref{thm:L8b100}) occupy the upper ceiling (Figure~\ref{fig:L7a}A).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Atlas-100 Lifespan Scaling Across Clades, Joint $\mathrm{FWL}(\mathrm{GC+Mass})$ Control, and Global BH-FDR ($m=88$ Tests, Zero-RNG).} Mortal vertebrates ($n=76$) strictly exclude immortals and invertebrates. Within-clade $\mathrm{FWL}(\mathrm{GC+Mass})$ confirms \texttt{3600-D} in 16 Reptiles ($\rho_S=-0.626$, $p=9.41\times 10^{-3}$) and \texttt{W\_mp} in both 12 Aves ($\rho_S=-0.790$, $p=2.22\times 10^{-3}$) and 16 Reptiles ($\rho_S=-0.662$, $p=5.23\times 10^{-3}$).}
+\label{tab:l7_corr100}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Euchromatin Metric} & \textbf{Verts Raw} & \textbf{Verts FWL(GC+M)} & \textbf{All-28 Saur.\ Raw} & \textbf{All-28 FWL(GC+M)} & \textbf{$q_{\mathrm{BH}}$(28)} & \textbf{16 Reptiles} & \textbf{12 Aves} & \textbf{24 Mammals} \\
+\midrule
+\texttt{euch\_nonenv\_3600\_unb} & $-0.394$ ($4.30 \times 10^{-4}$) & $-0.351$ ($1.87 \times 10^{-3}$) & $-0.790$ ($5.71 \times 10^{-7}$) & $\mathbf{-0.550}$ ($2.42 \times 10^{-3}$) & \textbf{0.0001} & $-0.839$ ($4.89 \times 10^{-5}$) & $-0.574$ ($0.051$) & $+0.001$ ($0.995$) \\
+\texttt{euch\_I\_nonbr\_MM} & $-0.268$ ($0.019$) & $-0.323$ ($4.40 \times 10^{-3}$) & $-0.493$ ($7.66 \times 10^{-3}$) & $-0.386$ ($0.043$) & 0.082 & $-0.521$ ($0.039$) & $-0.165$ ($0.609$) & $+0.146$ ($0.497$) \\
+\texttt{cpg\_oe\_euch} & $+0.009$ ($0.941$) & $-0.135$ ($0.245$) & $+0.082$ ($0.679$) & $-0.013$ ($0.949$) & 0.781 & $-0.291$ ($0.274$) & $+0.683$ ($0.014$) & $+0.454$ ($0.026$) \\
+\texttt{tcw\_oe\_euch} & $-0.125$ ($0.283$) & $-0.228$ ($0.048$) & $-0.193$ ($0.325$) & $+0.359$ ($0.061$) & 0.560 & $+0.331$ ($0.210$) & $-0.497$ ($0.100$) & $-0.406$ ($0.049$) \\
+\texttt{sbs2\_dn\_chi\_euch} & $-0.123$ ($0.291$) & $-0.103$ ($0.376$) & $-0.396$ ($0.037$) & $+0.063$ ($0.748$) & 0.147 & $-0.152$ ($0.575$) & $-0.680$ ($0.015$) & $-0.282$ ($0.181$) \\
+\texttt{euch\_W\_mp\_unb} & $-0.101$ ($0.385$) & $-0.062$ ($0.592$) & $-0.431$ ($0.022$) & $-0.200$ ($0.307$) & 0.115 & $-0.196$ ($0.468$) & $\mathbf{-0.876}$ ($1.89 \times 10^{-4}$) & $+0.006$ ($0.977$) \\
+\texttt{euch\_PR2\_ok\_unb} & $+0.083$ ($0.475$) & $+0.128$ ($0.272$) & $+0.096$ ($0.628$) & $-0.048$ ($0.810$) & 0.747 & $-0.259$ ($0.332$) & $+0.175$ ($0.586$) & $-0.331$ ($0.115$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{theorem}[Atlas-100 Metazoan Coherence, Amniote Hurst Bifurcation ($n=95$), and Whole-Euchromatin COSMIC Mutagenesis]
+\label{thm:L5cd}
+Across the 100-species metazoan atlas:
+\begin{enumerate}
+  \item \textbf{Universal 1-Mb Coherence (Theorem~L5c):} Across all $95$ chromosomal species, $100\%$ of $1\text{-Mb}$ euchromatin blocks project positively onto the chromosome $W_{-+}$ axis ($t_{\mathrm{HAC}} \in [8.4, 538.2]$), with $>99.99\%$ of $W_{-+}$ energy strictly irreducible to $1\text{-kb}$ compositional drift currents (minimum residual $0.99993$).
+  \item \textbf{Amniote Hurst Bifurcation (Theorem~L5d):} Across all $n=95$ chromosomal species with measurable megabase scaling ($51$ amniotes and $44$ non-amniotes; Figure~\ref{fig:L10a}B), full-length amniotes ($L>100\text{ Mb}$, $n_1=47$, excluding four shorter $<100\text{-Mb}$ scaffolds; median $H = 0.821$) separate strongly from non-amniotes ($n_2=44$, median $H = 0.669$; $r_{\mathrm{rb}} = +0.673$, exact DP $p = 5.21 \times 10^{-9}$; all $51$ vs.\ $44$ pooled: $r_{\mathrm{rb}} = +0.623$, exact DP $p = 4.85 \times 10^{-8}$), with Amphibia \& Sarcopterygii ($n=7$, median $0.776$) forming an intermediate tetrapod bridge and holocentric \textit{C.\ elegans} ($0.913$) remaining the sole invertebrate outlier.
+  \item \textbf{Whole-Euchromatin COSMIC Bifurcations (Theorem~L5e):} Across all 100 species (Figure~\ref{fig:L10b}B), amniotes ($n=52$) strongly exceed non-amniotes ($n=48$) in UV \texttt{SBS7a} de novo chiral susceptibility ($r_{\mathrm{rb}} = +0.796$, exact DP $p = 6.51 \times 10^{-14}$) and show lower \texttt{SBS13} chiral share ($r_{\mathrm{rb}} = -0.764$, exact DP $p = 1.01 \times 10^{-12}$), while mammals strongly exceed non-avian reptiles in APOBEC3 \texttt{SBS2} ($r_{\mathrm{rb}} = +0.927$, exact DP $p = 1.62 \times 10^{-8}$) and \texttt{TCW} O/E (zero overlap $U=384/384$, exact DP $p = 3.18 \times 10^{-11}$). Beyond \textit{Homo sapiens} (the highest-UV placental mammal), egg-laying monotremes (Echidna, Platypus) and the $(\mathrm{GACA})_n/(\mathrm{TGTC})_n$-rich Tardigrade WGS pool (whose reverse-complement strand is enriched in \texttt{TCT} and dipyrimidines; \texttt{SBS2} $0.293\times 10^{-4}$, \texttt{SBS7a} $0.330\times 10^{-4}$) occupy the upper right corner.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L7a_toric_architecture_and_matrix.png}
+\caption{\textbf{Theorem~L7a --- 100-Species Metazoan Toric Architecture Space (Log-$I_{\mathrm{nonbr}}$) and $100\times 100$ Beyond-Markov-2 Crystal.} (A) Log-scale repeat texture $I_{\mathrm{nonbr}}$ vs.\ $3600\text{-D}$ non-envelope share separating the Sauropsid/Sarcopterygian quiet corridor ($17\text{--}27\%$) from the Monotreme/Tardigrade ceiling ($61\text{--}68\%$) and three dispersed biological immortals ($\star$). (B) Full $100\times 100$ Beyond-Markov-2 euchromatin $W_{-+}$ cosine matrix grouped by six superclades, demonstrating pure blind phylogenetic crystallization without sequence alignment (Aves intra-clade median $0.95$, Reptiles $0.82$, Mammalia $0.76$).}
+\label{fig:L7a}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L7b_cpg_and_repeat_distributions.png}
+\caption{\textbf{Theorem~L7b --- CpG Aging-Clock Fuel, Repeat Quietness, and Universal PR2 Symmetry Across Six Metazoan Superclades ($n=100$, Zero-RNG Beeswarm).} (A) Euchromatin $\mathrm{CpG}$ O/E showing marsupial hyper-depletion ($0.124\text{--}0.129$), amniote methylation ($0.16\text{--}0.39$), and Hymenopteran hyper-enrichment ($1.46\text{--}1.68$). (B) Log-scale $I_{\mathrm{nonbr}}$ repeat quietness and universal PR2 compliance ($99/100 \ge 96.0\%$, median $100.00\%$).}
+\label{fig:L7b}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L8_extremes_ideogram.png}
+\caption{\textbf{Theorem~L8 --- True Physical Mb-Scale Whole-Chromosome Toric Ideogram Across Five Extreme Archetypes} (\textit{Hydra vulgaris}, Greenland Shark, Aldabra Giant Tortoise, Human T2T, and Turquoise Killifish).}
+\label{fig:L8}
+\end{figure}
+
+% =====================================================================
+\section{Track D: Multi-Lag Memory, Triplet Convergent Endothermy, Three Linearly Separable Amniote Islands, and the 42-Pair Toric Clock (Theorems L8--L9a)}
+Running the offline Track~D physics suite across all 100 euchromatin assemblies resolves both deep evolutionary stasis and a sharp, zero-overlap topological signature of warm-blooded endothermy.
+
+\begin{theorem}[L9a --- Triplet Convergent Endothermy and Three Linearly Separable Amniote Islands ($n=52$ Amniotes)]
+\label{thm:L9a}
+Across all 52 amniotes in Atlas-100 (24 Mammalia, 12 Aves, 16 Non-Avian Sauropsida; Figures~\ref{fig:L10b}A and~\ref{fig:L11}A):
+\begin{enumerate}
+  \item \textbf{Triplet Convergent Endothermy:} Despite diverging from a common ectothermic ancestor $>310\text{ Myr}$ ago, warm-blooded Aves ($n=12$) and Mammalia ($n=24$) independently converged on three genomic invariants separating all 36 endotherms from all 16 ectothermic reptiles: (i) \textbf{64-palindrome $W_{-+}$ depletion} below the exact $1/32 = 3.125\%$ quantum (Aves median $2.16\%$, Mammalia $2.20\%$, Aves vs.\ Mammalia exact DP $p = 0.70$; vs.\ Reptiles $3.12\%$: Aves vs.\ Reptiles \textbf{100\% zero overlap} $U = 0/192$, exact DP $p = 6.57 \times 10^{-8}$; Mammals vs.\ Reptiles $U = 37/384$, exact DP $p = 3.47 \times 10^{-6}$; all 36 endotherms vs.\ 16 reptiles $U = 37/576$, exact DP $p = 2.12 \times 10^{-8}$); (ii) \textbf{APOBEC3 \texttt{TCW} O/E enrichment} (Aves median $1.179$, Mammalia $1.187$, Aves vs.\ Mammalia $p = 0.177$; vs.\ Reptiles $1.124$: Mammals vs.\ Reptiles \textbf{100\% zero overlap} $U = 384/384$, exact DP $p = 3.18 \times 10^{-11}$; Aves vs.\ Reptiles $U = 190/192$, exact DP $p = 2.63 \times 10^{-7}$; all 36 endotherms vs.\ 16 reptiles $U = 574/576$, $r_{\mathrm{rb}} = +0.993$, exact DP $p = 7.72 \times 10^{-13}$); and (iii) \textbf{de novo \texttt{SBS2} chirality} (Aves median $0.125\times 10^{-4}$, Mammalia $0.116\times 10^{-4}$ vs.\ Reptiles $0.100\times 10^{-4}$: Aves vs.\ Reptiles \textbf{100\% zero overlap} $U = 192/192$, exact DP $p = 6.57 \times 10^{-8}$; Mammals vs.\ Reptiles $U = 370/384$, exact DP $p = 1.62 \times 10^{-8}$; all endotherms vs.\ reptiles $U = 562/576$, exact DP $p = 9.80 \times 10^{-11}$).
+  \item \textbf{Three Linearly Separable Amniote Islands (52/52 Exact):} Markov-2 overshoot $\Delta E = E_{\mathrm{M2}} - E_{\mathrm{M1}}$ separates all 12 Aves (median $-18.9\text{ pp}$, range $[-23.3, -8.2]$) from all 24 Mammalia (median $+4.2\text{ pp}$, range $[-4.3, +22.1]$) with \textbf{100\% zero overlap} ($U = 0/288$, $r_{\mathrm{rb}} = -1.000$, exact DP $p = 1.60 \times 10^{-9}$, with egg-laying Monotremes at $-2.6$ to $-4.3\text{ pp}$). In $(\mathrm{Pal}\%, \Delta E)$ space (Figure~\ref{fig:L11}A), Aves are strictly disjoint from both clades while Mammalia vs.\ Reptiles achieve $39/40$ ($97.5\%$) linear separation (the lone boundary overlap being the living-fossil Rhynchocephalian Tuatara at $\mathrm{Pal}=2.84\%, \Delta E=+1.8\text{ pp}$). Replacing $\mathrm{Pal}\%$ with either convergent endotherm axis \texttt{TCW} O/E or \texttt{SBS2}---or lifting to 3D $(\mathrm{Pal}\%, \Delta E, \mathrm{TCW})$---achieves \textbf{100\% (52/52) pairwise linear separability} across all three amniote islands (verified by exact linear programming).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Asymptotic $447/512$ Isotropy Relaxation Across 100 Metazoans and Exact Mod-4 Tetranucleotide Annihilation]
+\label{thm:L8b100}
+Across all 100 species, breaking the adjacent junction at $d=30\text{ bp}$ relaxes \textbf{92/100 genomes to $\ge 70\%$} toward the exact $447/512 = 87.30\%$ isotropy limit (Figure~\ref{fig:L10a}A). Alongside the compact-Diptera $10.2\text{-bp}$ nucleosome screen lock (\textit{Drosophila} $29.9\%$ at $d=10$), the unmasked \textit{Hypsibius exemplaris} (Tardigrade) WGS pool ($75.3\%$ of $W_{-+}$ flux concentrated in the four phases of the tetranucleotide repeat $(\mathrm{GACA})_n/(\mathrm{TGTC})_n$; Table~\ref{tab:top5_motifs}) empirically realizes an exact algebraic $\bmod\text{-}4$ annihilation law: for any ideal period-4 repeat duplex, lags $d \equiv 1,3 \pmod 4$ ($d = 3, 9, 15\text{ bp}$) yield $3600\text{-D} = 7/8 = 87.50\%$ (Tardigrade peaks: $66.5\%, 75.4\%, 76.8\%$), whereas half-period lags $d \equiv 2 \pmod 4$ ($d = 6, 10, 30, 90\text{ bp}$) render $M$ strictly symmetric ($TM = M$) and annihilate its $W_{-+}$ contribution identically to zero (driving a $30\text{--}390\times$ collapse in Tardigrade $\|W_{-+}\|^2$ and sharp $3600\text{-D}$ dips to $39.2\%$ at $d=6$ and $46.7\%$ at $d=10$).
+\end{theorem}
+
+\subsection{The 42-Pair Toric Evolutionary Slowdown Clock}
+Table~\ref{tab:clock42} and Figure~\ref{fig:L9a}B report exact Beyond-Markov-2 structural drift rates $(1 - \cos_{\mathrm{Beyond\text{-}M2}})/100\text{ Myr}$ across all \textbf{42 TimeTree-calibrated clade pairs}. Archelosaurian stasis holds across both birds (Condor $\times$ Golden Eagle $0.0112$, Kakapo $\times$ Budgerigar $0.0168$, Chicken $\times$ Quail $0.0221$) and turtles (including the $210\text{-Myr}$ Cryptodira--Pleurodira split at $0.0154$ and $255\text{-Myr}$ Aldabra $\times$ Alligator at $0.0431$), whereas deep inter-ordinal placental mammals ($0.326\text{--}0.450$) and transposon-expanded Culicidae (\textit{Anopheles} $\times$ \textit{Aedes}, $0.4881$) remodel $10\text{--}60\times$ faster. Extending this calibration to living sister Proboscidea from Track~P3 (\textit{Elephas maximus} $\times$ \textit{Loxodonta africana}, $\sim 6.6\text{ Myr}$ split) yields $\cos_{\mathrm{Beyond\text{-}M2}} = 0.999938$ ($61.7\text{ ppm}$, drift rate $0.00093 / 100\text{ Myr}$), establishing an even slower intra-familial stasis floor than Human $\times$ Chimpanzee ($0.0022 / 100\text{ Myr}$).
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.78}
+\caption{\textbf{The 42-Pair Toric Evolutionary Slowdown Clock (Atlas-100, Zero-RNG).} Ordered from slowest structural drift (Human $\times$ Chimp, Giant Tortoises, Raptors, Crocodilians) to fastest transposon-driven remodeling (Placental Mammals and Culicidae).}
+\label{tab:clock42}
+\resizebox{0.94\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Calibrated Species Pair} & \textbf{Clade} & \textbf{Div.\ (Myr)} & \textbf{$\cos_{\mathrm{M2}}$} & \textbf{Dist.\ $(1-\cos)$} & \textbf{Drift / 100 Myr} \\
+\midrule
+Human T2T $\times$ Chimpanzee & Hominini (Human--Chimp) & 6.4 & 0.9999 & 0.0001 & \textbf{0.0022} \\
+Aldabra Tortoise $\times$ Galapagos Tortoise & Testudinoidea (Giant Tortoises) & 38.0 & 0.9972 & 0.0028 & \textbf{0.0075} \\
+California Condor $\times$ Golden Eagle & Aves Accipitriformes (Condor--Eagle) & 60.0 & 0.9933 & 0.0067 & \textbf{0.0112} \\
+American Alligator $\times$ Saltwater Crocodile & Crocodylia (Alligator--Crocodile) & 85.0 & 0.9904 & 0.0096 & \textbf{0.0113} \\
+Aldabra Tortoise $\times$ Desert Tortoise & Testudinoidea (Tortoises) & 55.0 & 0.9926 & 0.0074 & \textbf{0.0135} \\
+Aldabra Tortoise $\times$ Red Bellied Shortneck & Testudines (Cryptodira--Pleurodira) & 210.0 & 0.9677 & 0.0323 & \textbf{0.0154} \\
+Kakapo $\times$ Budgerigar & Aves Psittaciformes (Kakapo--Budgie) & 52.0 & 0.9913 & 0.0087 & \textbf{0.0168} \\
+Chicken $\times$ Japanese Quail & Aves Galliformes (Chicken--Quail) & 42.0 & 0.9907 & 0.0093 & \textbf{0.0221} \\
+Aldabra Tortoise $\times$ Painted Turtle & Testudinoidea (Aldabra--Painted) & 82.0 & 0.9805 & 0.0195 & \textbf{0.0238} \\
+Aldabra Tortoise $\times$ Box Turtle & Testudinoidea (Aldabra--Box) & 72.0 & 0.9808 & 0.0192 & 0.0266 \\
+Aldabra Tortoise $\times$ Green Sea Turtle & Cryptodira (Aldabra--Sea Turtle) & 110.0 & 0.9629 & 0.0371 & 0.0337 \\
+Aldabra Tortoise $\times$ American Alligator & Archelosauria (Turtle--Alligator) & 255.0 & 0.8901 & 0.1099 & 0.0431 \\
+Chicken $\times$ Mallard Duck & Aves Galloanserae (Chicken--Duck) & 72.0 & 0.9659 & 0.0341 & 0.0473 \\
+Common Carp $\times$ Zebrafish & Teleostei (Cypriniformes) & 125.0 & 0.9323 & 0.0677 & 0.0541 \\
+Ostrich $\times$ Chicken & Aves Crown (Ostrich--Chicken) & 105.0 & 0.9360 & 0.0640 & 0.0609 \\
+Stony Coral $\times$ Starlet Sea Anemone & Anthozoa (Coral--Anemone) & 500.0 & 0.6927 & 0.3073 & 0.0615 \\
+Ocean Quahog $\times$ Pacific Oyster & Bivalvia (507y vs.\ 20y) & 460.0 & 0.7008 & 0.2992 & 0.0650 \\
+Naked Mole Rat $\times$ Damaraland Mole Rat & Bathyergidae (African Mole-Rats) & 31.0 & 0.9775 & 0.0225 & 0.0726 \\
+American Alligator $\times$ Chicken & Archosauria (Alligator--Bird) & 240.0 & 0.8242 & 0.1758 & 0.0733 \\
+Honeybee $\times$ Black Garden Ant & Aculeata (Bee--Ant) & 160.0 & 0.8776 & 0.1224 & 0.0765 \\
+Komodo Dragon $\times$ Garter Snake & Squamata (Toxicofera) & 165.0 & 0.8659 & 0.1341 & 0.0813 \\
+Black Garden Ant $\times$ Fire Ant & Formicidae (\textit{Lasius}--Fire Ant) & 100.0 & 0.9031 & 0.0969 & 0.0969 \\
+Elephant Shark $\times$ Small Spotted Catshark & Chondrichthyes (Chimera--Shark) & 400.0 & 0.5934 & 0.4066 & 0.1016 \\
+Great White Shark $\times$ Whale Shark & Chondrichthyes (Lamnid--Whale Shark) & 180.0 & 0.8078 & 0.1922 & 0.1068 \\
+Blue Whale $\times$ Orca & Cetacea (Baleen--Toothed) & 36.0 & 0.9606 & 0.0394 & 0.1094 \\
+Koala $\times$ Tasmanian Devil & Marsupialia (Australian) & 60.0 & 0.9303 & 0.0697 & 0.1161 \\
+Aldabra Tortoise $\times$ Softshell Turtle & Cryptodira (Aldabra--Softshell) & 160.0 & 0.8112 & 0.1888 & 0.1180 \\
+Wall Lizard $\times$ Green Anole & Squamata (Lizards) & 165.0 & 0.8034 & 0.1966 & 0.1192 \\
+Rougheye Rockfish $\times$ Turquoise Killifish & Teleostei (205y vs.\ 0.6y) & 115.0 & 0.8591 & 0.1409 & 0.1226 \\
+Ocean Quahog $\times$ California Octopus & Mollusca (Quahog--Octopus) & 530.0 & 0.3025 & 0.6975 & 0.1316 \\
+Platypus $\times$ Short Beaked Echidna & Monotremata (Platypus--Echidna) & 55.0 & 0.9266 & 0.0734 & 0.1335 \\
+Tuatara $\times$ Green Anole & Lepidosauria (Tuatara--Anole) & 250.0 & 0.6623 & 0.3377 & 0.1351 \\
+Fruit Fly $\times$ Malaria Mosquito & Diptera (Fly--\textit{Anopheles}) & 260.0 & 0.6225 & 0.3775 & 0.1452 \\
+Common Toad $\times$ Axolotl & Amphibia (Anura--Urodela) & 290.0 & 0.3999 & 0.6001 & 0.2069 \\
+Naked Mole Rat $\times$ House Mouse & Rodentia (Mole-Rat--Mouse) & 70.0 & 0.8510 & 0.1490 & 0.2129 \\
+Greater Mouse Eared Bat $\times$ Greater Horseshoe Bat & Chiroptera (\textit{Myotis}--Horseshoe) & 63.0 & 0.7947 & 0.2053 & 0.3259 \\
+Human T2T $\times$ Blue Whale & Boreoeutheria (Human--Whale) & 94.0 & 0.6935 & 0.3065 & 0.3261 \\
+Human T2T $\times$ House Mouse & Euarchontoglires & 87.0 & 0.7113 & 0.2887 & 0.3318 \\
+Human T2T $\times$ Greater Mouse Eared Bat & Boreoeutheria (Human--Bat) & 94.0 & 0.6626 & 0.3374 & 0.3589 \\
+African Clawed Frog $\times$ Western Clawed Frog & Amphibia Pipidae (\textit{Xenopus}) & 48.0 & 0.8167 & 0.1833 & 0.3818 \\
+Human T2T $\times$ African Elephant & Placentalia (Human--Elephant) & 99.0 & 0.5546 & 0.4454 & \textbf{0.4499} \\
+Malaria Mosquito $\times$ Yellow Fever Mosquito & Culicidae (\textit{Anopheles}--\textit{Aedes}) & 150.0 & 0.2679 & 0.7321 & \textbf{0.4881} \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L9a_memory_decay_and_clock.png}
+\caption{\textbf{Theorem~L8a --- 7-Lag Euchromatin Repeat-Memory Decay Across All 100 Species and the 42-Pair Toric Evolutionary Slowdown Clock.} (A) Log--log decay of $I_{\mathrm{nonbr}}(d)$ ($d=3\text{--}90\text{ bp}$) for all 100 species (gray) with 10 archetypes highlighted. (B) All 42 calibrated TimeTree clade pairs ranked by Beyond-Markov-2 drift per $100\text{ Myr}$.}
+\label{fig:L9a}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L9b_null_tower_and_reliability.png}
+\caption{\textbf{Theorem~L8b --- Log-Scale Irreducible Beyond-Markov-2 Syntax and Zero-RNG Split-Half Reliability Profile ($n=100$).} (A) $R_{\mathrm{mem}}(30/3)$ vs.\ Beyond-Markov-2 energy share on a log-Y scale, revealing \textit{Octopus} ($312\%$), \textit{Atlantic Cod} ($197\%$), and \textit{Lobster} ($122\%$) without compressing the $11\text{--}99\%$ bulk. (B) Ranked left-vs-right chromosome split-half cosines across all 100 species ($92/100 \ge 0.95$, median $0.9920$).}
+\label{fig:L9b}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L10a_isotropy_and_hurst.png}
+\caption{\textbf{Theorems~L8b \& L5d --- Asymptotic $447/512$ Isotropy Relaxation and Amniote Hurst Bifurcation ($n=100$).} (A) $3600\text{-D}$ relaxation across $d=3\text{--}90\text{ bp}$ ($92/100 \ge 70\%$ at $d=30$), with \textit{Drosophila} $10.2\text{-bp}$ resonance and Tardigrade $\bmod\text{-}4$ $(\mathrm{GACA})_n$ annihilation ($d=6,10$ dips vs.\ $d=3,9,15$ peaks) highlighted. (B) Six-superclade Zero-RNG beeswarm of megabase Hurst $H(W_{-+}^{\mathrm{unb}})$ ($n_1=47$ amniotes $>100\text{ Mb}$ vs.\ $n_2=44$ non-amniotes; $r_{\mathrm{rb}}=+0.673$, exact DP $p=5.21\times 10^{-9}$).}
+\label{fig:L10a}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L10b_palindromes_and_cosmic.png}
+\caption{\textbf{Theorems~L8c, L9a \& L5e --- Convergent Endotherm Palindromic Depletion ($1/32$ Quantum) and Whole-Euchromatin COSMIC Mutagenesis ($n=100$).} (A) Six-superclade beeswarm of 64-palindrome $W_{-+}$ share showing Aves ($2.16\%$) and Mammalia ($2.20\%$) converging identically below $1/32 = 3.125\%$ ($U=0/192$ vs.\ Reptiles, $p=6.57\times 10^{-8}$). (B) Log-X \texttt{SBS2} APOBEC3 vs.\ \texttt{SBS7a} UV susceptibility across all 100 species including Tardigrade and Monotremes.}
+\label{fig:L10b}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_L11_endothermy_and_sauropsid_law.png}
+\caption{\textbf{Atlas-100 Headline Discoveries --- Three Amniote Regimes and the 28-Sauropsid Lifespan Law.} (A) All 52 amniotes in $(\mathrm{Pal}\%, \Delta E)$ space showing 100\% zero-overlap separation between Aves and Mammalia ($U=0/288$, $r_{\mathrm{rb}}=-1.000$, exact DP $p=1.60\times 10^{-9}$) and between Aves and Reptiles ($U=0/192$, exact DP $p=6.57\times 10^{-8}$), with $39/40$ ($97.5\%$) linear separation between Mammals and Reptiles (upgrading to $52/52$ exact pairwise linear separability when paired with convergent endotherm \texttt{TCW} O/E or \texttt{SBS2}; Theorem~\ref{thm:L9a}). (B) Global Atlas-100 BH-FDR \#1 hit: euchromatin $3600\text{-D}$ share vs.\ $\log_{10}(\mathrm{Lifespan})$ across all 28 sauropsids (16 reptiles + 12 birds; raw $\rho_S=-0.790$, $p=5.71\times 10^{-7}$, $q_{\mathrm{BH}}=0.0001$; $\mathrm{FWL}(\mathrm{GC+Mass})$ $\rho_S=-0.550$, $p=2.42\times 10^{-3}$).}
+\label{fig:L11}
+\end{figure}
+
+% =====================================================================
+\section{Track P: Paleogenomic Validation Across 122,000 Years of Ancient DNA (Theorems P1--P3)}
+% =====================================================================
+To test whether Klein $V_4$ toric invariants survive tens of thousands of years of post-mortem chemical decay, fragmentation, and ancient-DNA mapping constraints---and to directly test whether Paleolithic humans ($45{,}000\text{--}122{,}000\text{ BP}$) carried a distinct macro-genomic longevity architecture---we built a standalone Zero-RNG paleogenomic module (\texttt{paleo\_torus\_v1\_0.py}, v1.0.3, passing 14/14 dedicated algebraic and VCF-integrity self-tests) executing three sequential tracks: exact taphonomic calibration (Theorem~P1), an 8-genome ancient hominin time-series from the Max Planck Institute for Evolutionary Anthropology archive \cite{Meyer2012,Prufer2014,Fu2014,Lazaridis2014,Prufer2017,Mafessoni2020} (Theorem~P2), and four extinct Ice-Age/historical megafauna paired against living sisters (Theorem~P3).
+
+\subsection{Theorem P1: Exact Degree-6 Taphonomic Decay Calibration and 45-bp Fragmentation Firewall}
+\begin{theorem}[Taphonomic Fragmentation Immunity and Algebraic PR2 Separation of Post-Mortem Deamination]
+\label{thm:P1}
+Evaluating exact degree-6 finite-dose substitution polynomials ($E_\varepsilon[B] = \sum_{m=0}^6 \varepsilon^m C_m$, zero RNG) and deterministic $N$-barrier fragmentation ladders on intact GRCh37 Chromosome~21 (\texttt{NC\_000021.8}, $21.50\text{ Mb}$ baseline; Table~\ref{tab:paleo_p1}, Figure~\ref{fig:P1}):
+\begin{enumerate}
+  \item \textbf{Fragmentation Immunity Down to $45\text{ bp}$:} Shattering an intact chromosome into uniform $45\text{-bp}$ ancient-DNA fragments leaves all macro-toric observables invariant to four decimal places: $\cos_{\mathrm{Beyond\text{-}M2}} = 0.999851$, $\mathrm{CpG}$ O/E $= 0.2194 \to 0.2195$, $3600\text{-D} = 36.61\% \to 36.55\%$, palindromic share $= 2.605\% \to 2.601\%$, and $\mathrm{PR2\text{-}ok} = 99.04\% \to 99.05\%$.
+  \item \textbf{Algebraic Separation of Symmetric dsDNA vs.\ Asymmetric ssDNA Deamination:} Because double-stranded post-mortem deamination ($\mathrm{5mC}$ CpG $\mathrm{C}\to\mathrm{T}/\mathrm{G}\to\mathrm{A}$ and global dsDNA $\mathrm{C}\to\mathrm{T}+\mathrm{G}\to\mathrm{A}$) commutes with reverse complementation $R$, it strictly preserves Chargaff PR2 symmetry across the entire dose range $\varepsilon \in [0, 25\%]$ ($\chi_{--}^{\mathrm{dn}} < 10^{-24}$; raw $\mathrm{PR2\text{-}ok} = 98.94\% \to 99.02\%$ and $99.45\%$) and retains $\cos_{\mathrm{Beyond\text{-}M2}} = 0.9967$ even at extreme $25\%$ CpG deamination. By contrast, uncompensated single-strand $5'$-end $\mathrm{C}\to\mathrm{T}$ decay breaks $R$-equivariance, injecting chiral $W_{--}$ energy and driving $\mathrm{PR2\text{-}ok}$ down to $94.37\%$ at $\varepsilon = 25\%$ (Figure~\ref{fig:P1}B).
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.86}
+\caption{\textbf{Theorem~P1 --- Exact Zero-RNG Taphonomic Calibration on GRCh37 Chr21 ($21.50\text{ Mb}$).} Top: deterministic fragmentation ladder ($10{,}000\to 45\text{ bp}$). Bottom: exact degree-6 post-mortem deamination trajectories ($\cos_{\mathrm{Beyond\text{-}M2}}$ / raw PR2-ok\%) across three chemical channels.}
+\label{tab:paleo_p1}
+\resizebox{0.96\textwidth}{!}{%
+\begin{tabular}{rrrrrrr}
+\toprule
+\textbf{Fragment Len} & \textbf{CpG O/E} & \textbf{3600-D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal Share\%} & \textbf{PR2-ok\%} & \textbf{$\cos_{\mathrm{M2}}$ vs.\ Intact} \\
+\midrule
+10,000~bp & 0.2194 & 36.61\% & 0.01809 & 2.601\% & 99.04\% & 0.999999 \\
+1,000~bp & 0.2194 & 36.59\% & 0.01808 & 2.605\% & 99.04\% & 0.999994 \\
+300~bp & 0.2194 & 36.60\% & 0.01809 & 2.601\% & 99.05\% & 0.999979 \\
+100~bp & 0.2194 & 36.54\% & 0.01808 & 2.615\% & 99.04\% & 0.999938 \\
+60~bp & 0.2196 & 36.59\% & 0.01808 & 2.595\% & 99.04\% & 0.999885 \\
+45~bp & 0.2195 & 36.55\% & 0.01810 & 2.601\% & 99.05\% & 0.999851 \\
+\midrule
+\textbf{Deam.\ Dose $\varepsilon$} & \multicolumn{2}{c}{\textbf{5mC CpG dsDNA ($\cos_{\mathrm{M2}}$ / PR2)}} & \multicolumn{2}{c}{\textbf{Global dsDNA ($\cos_{\mathrm{M2}}$ / PR2)}} & \multicolumn{2}{c}{\textbf{Asym.\ ssDNA C$>$T ($\cos_{\mathrm{M2}}$ / PR2)}} \\
+\midrule
+1\% & \multicolumn{2}{c}{0.99999 / 98.94\%} & \multicolumn{2}{c}{0.99974 / 98.95\%} & \multicolumn{2}{c}{0.99994 / \textbf{98.94\%}} \\
+5\% & \multicolumn{2}{c}{0.99983 / 98.96\%} & \multicolumn{2}{c}{0.99364 / 99.03\%} & \multicolumn{2}{c}{0.99841 / \textbf{98.78\%}} \\
+10\% & \multicolumn{2}{c}{0.99937 / 98.98\%} & \multicolumn{2}{c}{0.97545 / 99.13\%} & \multicolumn{2}{c}{0.99382 / \textbf{98.19\%}} \\
+25\% & \multicolumn{2}{c}{0.99672 / 99.02\%} & \multicolumn{2}{c}{0.87041 / 99.45\%} & \multicolumn{2}{c}{0.96415 / \textbf{94.37\%}} \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_P1_taphonomic_decay_physics.png}
+\caption{\textbf{Theorem~P1 --- Exact Zero-RNG Post-Mortem aDNA Degradation and Fragmentation Firewall (GRCh37 Chr21).} (A) Exact degree-6 Beyond-Markov-2 stability under three post-mortem deamination operators plus inset proving fragmentation invariance down to $45\text{ bp}$ ($\cos_{\mathrm{M2}}=0.999851$). (B) Exact algebraic separation of PR2 symmetry: double-stranded deamination preserves PR2 ($>98.9\%$), whereas asymmetric single-strand $\mathrm{C}>\mathrm{T}$ decay breaks PR2 down to $94.37\%$.}
+\label{fig:P1}
+\end{figure}
+
+\subsection{Theorem P2: 122,000-Year Hominin Time-Series and Zero-Reference-Bias Verification}
+To eliminate reference-ascertainment and mappability artifacts completely, every ancient MPI-EVA all-sites VCF (Chromosomes~21 and~22, GRCh37 coordinates, $0.00\%$ reference-base mismatch across $>300\text{ million}$ streamed VCF lines) was evaluated under a strict \textbf{Zero Reference Bias matched-mask protocol}: (i) sites failing \texttt{FILTER}$\in\{\text{PASS},\text{'.'}\}$, depth (\texttt{DP}$\ge 10$ for high-coverage UDG libraries; $\ge 3$ for $\sim 2\times$ control Mezmaiskaya~1), genotype quality (\texttt{GQ}/\texttt{RGQ}$\ge 30$; $\ge 20$ for Mezmaiskaya~1), or heterozygous/missing calls are masked identically to \texttt{N} in \emph{both} the ancient sequence and the modern GRCh37 control; and (ii) a secondary \textbf{Transition-Shielded Firewall} masks every $\mathrm{C}\leftrightarrow\mathrm{T}$ and $\mathrm{G}\leftrightarrow\mathrm{A}$ polymorphism identically in both arrays, removing all potential residual deamination.
+
+\begin{theorem}[122,000-Year Hominin Toric Stasis and Falsification of Lost Paleolithic Super-Longevity Architecture]
+\label{thm:P2}
+Across eight real ancient human and archaic hominin genomes spanning $122{,}000\text{ BP}$ to $7{,}000\text{ BP}$ on GRCh37 Chr21+22 (Table~\ref{tab:paleo_p2}, Figure~\ref{fig:P2}):
+\begin{enumerate}
+  \item \textbf{Upper Paleolithic \textit{Homo sapiens} Identity ($45{,}000\text{ BP}$):} On $66.97\text{ Mb}$ of strictly matched homozygous calls ($42\times$ UDG), the $45{,}000\text{-yr}$-old Ust'-Ishim human matches modern GRCh37 to $\cos_{\mathrm{Beyond\text{-}M2}} = 0.999999$ (toric distance $1.18\text{ ppm}$; transition-shielded $1.000000$, $0.39\text{ ppm}$), with matched-mask shifts $\Delta\mathrm{CpG} = +0.00013$ (shielded $-0.00008$), $\Delta\mathrm{3600\text{-}D} = +0.0194\text{ pp}$ (shielded $+0.0057\text{ pp}$), and $\Delta\mathrm{Pal} = -0.0013\text{ pp}$. Whole-chromosome COSMIC susceptibility is invariant to four significant digits (\texttt{SBS2} $0.10922$ vs.\ $0.10923\times 10^{-4}$; \texttt{SBS7a} UV $0.24516$ vs.\ $0.24505\times 10^{-4}$). Mesolithic Loschbour ($8\text{ kyr}$, $5.0\text{ ppm}$) and Neolithic LBK Stuttgart ($7\text{ kyr}$, $4.2\text{ ppm}$) confirm identical stasis ($\cos = 0.999995\text{--}0.999996$; shielded $0.999999$).
+  \item \textbf{Archaic Hominin Stasis ($122\text{--}50\text{ kyr}$) and Universal SNP Shot-Noise Invariance Law ($K_0$):} All four high-coverage UDG-treated archaics---Altai Neanderthal ($122\text{ kyr}$, $52\times$), Chagyrskaya Neanderthal ($80\text{ kyr}$, $27\times$), Denisova~3 ($72\text{ kyr}$, $30\times$), and Vindija~33.19 ($50\text{ kyr}$, $30\times$)---cluster with six-decimal reproducibility at $1.50\text{--}1.55\text{ SNPs/kb}$, $\mathrm{CTGA/TCAG} = 0.99\text{--}1.01$, $\cos_{\mathrm{Beyond\text{-}M2}} = 0.999989\text{--}0.999990$ ($9.7\text{--}11.0\text{ ppm}$; transition-shielded $0.999997$, $3.1\text{--}3.2\text{ ppm}$), and $\Delta\mathrm{3600\text{-}D} = -0.0203\text{ to }-0.0280\text{ pp}$. Remarkably, across all eight genomes spanning a $21\times$ range in raw distance ($1.18\text{--}24.80\text{ ppm}$), a $6.6\times$ range in callable span ($10.06\text{--}65.94\text{ Mb}$), and a $3\times$ range in SNP density, the normalized Poisson SNP shot-noise invariant
+  \[
+  K \equiv \frac{(1 - \cos_{\mathrm{Beyond\text{-}M2}}) \cdot N_{d3}\;(\mathrm{Mb}) \cdot \|W_{-+}^{\perp\mathrm{M2}}\|_F^2}{\mathrm{Div/kb}}
+  \]
+  is constant to within $\sim 5\%$ across both homozygous calls ($K_{\mathrm{hom}} \in [1.32, 1.53]\times 10^{-3}$) and transition-shielded transversions ($K_{\mathrm{TV}} \in [1.30, 1.55]\times 10^{-3}$; Table~\ref{tab:paleo_p2}). This law quantitatively explains both why low-coverage Mezmaiskaya~1 ($\sim 2\times$, $N_{d3}=10.06\text{ Mb}$, $\mathrm{CTGA/TCAG}=1.06$) shows $2.45\times$ larger ppm ($24.8\text{ / }7.6\text{ ppm}$, $K_{\mathrm{TV}} = 1.43\times 10^{-3}$, ratio $1.04\times$ vs.\ Altai) and why unmasked Ust'-Ishim ($N_{d3}=65.94\text{ Mb}$, $2.27\times$ higher $\|W_{-+}^{\perp\mathrm{M2}}\|_F^2$ from \textit{Alu}-rich sequence) achieves $1.18\text{ / }0.39\text{ ppm}$ ($K_{\mathrm{TV}}=1.55\times 10^{-3}$).
+  \item \textbf{Zero Coherent Drift Over $122{,}000$ Years vs.\ $15.9\times$ Coherent Excess in Human $\times$ Chimpanzee:} Because all eight ancient hominins sit directly on the neutral SNP shot-noise floor ($K/K_0 \approx 1.0$), coherent macro-architectural toric drift over $122{,}000\text{ BP}$ (and $\sim 600\text{ kyr}$ of \textit{Homo} divergence) is strictly zero within sampling resolution. By stark contrast, $6.4\text{-Myr}$ Human $\times$ Chimpanzee divergence on Chr1 ($138.0\text{ ppm}$ at $12.3\text{ SNPs/kb}$, $227.4\text{ Mb}$) yields $K = 2.15\times 10^{-2}$---a \textbf{$15.9\times$ excess above pure SNP shot noise} ($8.7\text{ ppm}$ expected), cleanly separating neutral point diffusion ($K/K_0 \approx 1$) from genuine coherent structural remodeling ($K/K_0 \gg 1$). Every clean hominin $3600\text{-D}$ shift ($\le 0.028\text{ pp}$) is $\sim 1{,}000\times$ smaller than the Human vs.\ Giant Tortoise gap ($\sim 20\text{ pp}$), strictly falsifying lost Paleolithic super-longevity genome hypotheses.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.88}
+\caption{\textbf{Theorem~P2 --- 122,000-Year Ancient Human and Archaic Hominin Toric Time-Series (GRCh37 Chr21+22, Zero Reference Bias).} Parentheses report Beyond-Markov-2 toric distance $(1-\cos)\times 10^6$ (ppm) vs.\ identically masked modern GRCh37; $K_{\mathrm{TV}}$ reports the transition-shielded SNP shot-noise invariant $(1-\cos_{\mathrm{TV}})N_{d3}\|W_{-+}^{\perp\mathrm{M2}}\|_F^2 / (\mathrm{Tv/kb}) \times 10^3$ (constant at $1.30\text{--}1.55$ across all 8 hominins vs.\ $21.5$ for Human $\times$ Chimpanzee).}
+\label{tab:paleo_p2}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+\textbf{Sample} & \textbf{Age (BP)} & \textbf{Call.\ Mb} & \textbf{Div/kb} & \textbf{Ti/Tv} & \textbf{$\frac{\mathrm{CTGA}}{\mathrm{TCAG}}$} & \textbf{$\cos_{\mathrm{M2}}$ Hom (ppm)} & \textbf{$\cos_{\mathrm{M2}}$ TV-Sh.\ (ppm)} & \textbf{$K_{\mathrm{TV}}$ ($\times 10^3$)} & \textbf{$\Delta$CpG} & \textbf{$\Delta$3600D} & \textbf{$\Delta$Pal} \\
+\midrule
+\textbf{Altai Neanderthal} & 122,000 & 43.92 & 1.53 & 2.24 & 1.00 & 0.999990 (9.7) & 0.999997 (3.1) & 1.37 & -0.00019 & -0.0222 & +0.0007 \\
+\textbf{Chagyrskaya Neanderthal} & 80,000 & 43.45 & 1.53 & 2.27 & 1.01 & 0.999990 (10.2) & 0.999997 (3.2) & 1.36 & -0.00025 & -0.0221 & -0.0001 \\
+\textbf{Denisovan (Denisova 3)} & 72,000 & 43.51 & 1.55 & 2.25 & 0.99 & 0.999989 (11.0) & 0.999997 (3.1) & 1.30 & -0.00024 & -0.0280 & +0.0019 \\
+\textbf{Mezmaiskaya 1 Neanderthal} & 65,000 & 12.56 & 1.40 & 2.26 & 1.06 & 0.999975 (24.8) & 0.999992 (7.6) & 1.43 & +0.00055 & -0.0515 & -0.0126 \\
+\textbf{Vindija 33.19 Neanderthal} & 50,000 & 43.57 & 1.50 & 2.25 & 1.00 & 0.999990 (10.1) & 0.999997 (3.1) & 1.36 & -0.00018 & -0.0203 & +0.0006 \\
+\textbf{Ust'-Ishim (45 kyr \textit{H.\ sapiens})} & 45,000 & 66.97 & 0.54 & 2.06 & 0.85 & 0.999999 (1.2) & 1.000000 (0.4) & 1.55 & +0.00013 & +0.0194 & -0.0013 \\
+\textbf{Loschbour WHG (8 kyr)} & 8,000 & 42.12 & 0.63 & 2.16 & 0.92 & 0.999995 (5.0) & 0.999999 (1.5) & 1.35 & +0.00005 & -0.0080 & +0.0010 \\
+\textbf{LBK Stuttgart (7 kyr)} & 7,000 & 42.54 & 0.54 & 2.20 & 0.86 & 0.999996 (4.2) & 0.999999 (1.2) & 1.33 & +0.00005 & -0.0046 & -0.0001 \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_P2_ancient_hominins_timeline.png}
+\caption{\textbf{Theorem~P2 --- 122,000-Year Hominin Toric Time-Series on GRCh37 Chr21+22 (Zero Reference Bias).} (A) Higher-order toric distance $(1-\cos_{\mathrm{Beyond\text{-}M2}})\times 10^6$ (ppm) contrasting raw homozygous calls against transition-shielded ($\mathrm{C}\leftrightarrow\mathrm{T}$, $\mathrm{G}\leftrightarrow\mathrm{A}$ masked) controls, cleanly resolving Ust'-Ishim ($1.2\text{ / }0.4\text{ ppm}$), the monolithic four-archaic plateau ($9.7\text{--}11.0\text{ / }3.1\text{ ppm}$), and low-coverage damage control Mezmaiskaya~1 ($24.8\text{ / }7.6\text{ ppm}$). (B) Matched-mask $\Delta\mathrm{CpG}$ O/E vs.\ $\Delta\mathrm{3600\text{-}D}$ shifts ($\le 0.03\text{ pp}$, $\sim 1{,}000\times$ smaller than Human vs.\ Giant Tortoise).}
+\label{fig:P2}
+\end{figure}
+
+\subsection{Theorem P3: Extinct Ice-Age Megafauna vs.\ Living Sisters and Blind Genomic Forensics}
+\begin{theorem}[Paleogenomic Placement of Extinct Megafauna on Atlas-100 Islands and Alignment-Free Assembly Forensics]
+\label{thm:P3}
+Auditing four extinct Pleistocene/historical vertebrates alongside two living sister assemblies and five Atlas-100 references (Table~\ref{tab:paleo_p3}, Figure~\ref{fig:P3}) yields both evolutionary validation and two blind forensic detections:
+\begin{enumerate}
+  \item \textbf{52,000-Year Woolly Mammoth Preservation, Living Elephant Record Stasis \& Blind Scaffold Decomposition:} Between the two living sister elephants (Asian \textit{Elephas maximus} vs.\ African \textit{Loxodonta africana}, $\sim 6.6\text{ Myr}$ split), euchromatin Chr1 achieves $\cos_{\mathrm{Beyond\text{-}M2}} = +0.999938$ ($61.7\text{ ppm}$, drift rate $0.00093 / 100\text{ Myr}$---$2.3\times$ slower than Human $\times$ Chimpanzee). On $228.5\text{ Mb}$ of Chr1 from the $52{,}000\text{-yr}$ permafrost Woolly Mammoth (\textit{Mammuthus primigenius}, DNA Zoo PaleoHi-C), every toric invariant is preserved intact ($\mathrm{PR2\text{-}ok} = 100.00\%$, $\mathrm{GC} = 40.04\%$, $\mathrm{CpG}$ O/E $= 0.242$, $3600\text{-D} = 29.0\%$, $\mathrm{Pal} = 1.70\%$, $\Delta E = -0.6\text{ pp}$), matching Asian Elephant to $\cos = +0.99948$ ($521.9\text{ ppm}$) and African Elephant to $\cos = +0.99961$ ($391.4\text{ ppm}$). Comparing all three distances quantitatively decomposes the Mammoth assembly into $\sim 391\text{ ppm}$ of paleogenomic/draft noise plus a $130\text{ ppm}$ directional shift toward \textit{Loxodonta}, blindly exposing that \texttt{MamPri\_Loxafr3.0\_assisted\_HiC} was scaffolded on the African elephant \texttt{Loxafr3.0} reference \cite{SandovalVelasco2024}. Meanwhile, living Dugong matches African Elephant at $\cos = +0.9575$, blindly recovering the $\sim 65\text{-Myr}$ Afrotheria/Paenungulata superorder.
+  \item \textbf{Thylacine Record CpG Depletion, Little Bush Moa Avian Island \& Extinct Endothermy Validation:} The extinct Tasmanian Tiger (\textit{Thylacinus cynocephalus}, $\dagger 1936$, $361.2\text{ Mb}$ Chr1) aligns to Tasmanian Devil at $\cos = +0.9838$ inside the Therian Mammal island ($\Delta E = +13.2\text{ pp}$, $\mathrm{Pal} = 2.89\%$) and sets the global minimum euchromatin $\mathrm{CpG}$ O/E across all 106 audited metazoan genomes ($0.107$). The extinct Little Bush Moa (\textit{Anomalopteryx didiformis}, $\dagger\sim 600\text{ BP}$) lands squarely inside the Atlas-100 Aves island ($\mathrm{Pal} = 2.50\%$, $\Delta E = -21.3\text{ pp}$, $3600\text{-D} = 21.9\%$, $\cos = +0.9691$ vs.\ Ostrich). Confirming Theorem~\ref{thm:L9a} on extinct DNA, all three clean extinct endotherms exceed the global reptile \texttt{SBS2} ceiling ($0.113\times 10^{-4}$): Woolly Mammoth ($0.119$), Little Bush Moa ($0.122$), and Thylacine ($0.134$).
+  \item \textbf{Blind Detection of Fragmented GC/Microbial Contamination in Steller's Sea Cow:} Whereas its living sister Dugong exhibits a canonical Afrotherian genome ($\mathrm{GC} = 39.99\%$, $\mathrm{CpG}$ O/E $= 0.226$, $d=90$ relaxation $81.3\%$), the heavily fragmented bone assembly of Steller's Sea Cow (\textit{Hydrodamalis gigas}, \texttt{GCA\_013391785.1}, N50 $= 1.4\text{ kb}$, $5{,}426$-scaffold $40\text{-Mb}$ pool) jumps anomalously to $\mathrm{GC} = 57.06\%$, $\mathrm{CpG}$ O/E $= 0.693$, disrupted $d=90$ relaxation ($51.9\%$), and $\cos = +0.4923$ vs.\ Dugong (Figure~\ref{fig:P3}B). Without sequence alignment or BLAST, Klein $V_4$ toric auditing immediately flags the top-length scaffold tail of \texttt{GCA\_013391785.1} as strongly shifted toward high-GC endogenous/exogenous microbial or CpG-island fragments.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.88}
+\caption{\textbf{Theorem~P3 --- Extinct Ice-Age and Historical Megafauna ($\dagger$) vs.\ Living Sisters on Atlas-100 Invariants (Zero-RNG).} $\cos_{\mathrm{M2}}$(Sis) compares each species to its phylogenetic sister (Asian Elephant, Dugong, Tasmanian Devil, or Ostrich); $\cos_{\mathrm{M2}}$(AfrEl) compares against Atlas-100 African Elephant.}
+\label{tab:paleo_p3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrrrrrrrr}
+\toprule
+\textbf{Species} & \textbf{Status} & \textbf{Age} & \textbf{Mode} & \textbf{GC\%} & \textbf{CpG} & \textbf{3600D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal\%} & \textbf{$\Delta E$} & \textbf{PR2\%} & \textbf{$\cos_{\mathrm{M2}}$(Sis)} & \textbf{$\cos_{\mathrm{M2}}$(AfrEl)} \\
+\midrule
+\textbf{Woolly Mammoth} $\dagger$ & \texttt{extinct} & $\sim$4,000 BP (specimen 52,000 BP) & \texttt{whole\_chr1\_400mb\_cap} & 40.04\% & 0.242 & 29.0\% & 0.0133 & 1.70\% & -0.6 & 100.00\% & +0.9995 & +0.9996 \\
+\textbf{Asian Elephant} & \texttt{living} & Living (0 BP) & \texttt{whole\_chr1} & 40.06\% & 0.241 & 28.8\% & 0.0133 & 1.66\% & -0.3 & 100.00\% & +0.9995 & +0.9999 \\
+\textbf{Steller's Sea Cow} $\dagger$ & \texttt{extinct} & Extinct 1768 ($\sim$258 BP) & \texttt{wgs\_pool\_5426} & 57.06\% & 0.693 & 29.6\% & 0.0287 & 1.85\% & -6.5 & 100.00\% & +0.4923 & +0.4869 \\
+\textbf{Dugong} & \texttt{living} & Living (0 BP) & \texttt{whole\_chr1} & 39.99\% & 0.226 & 28.0\% & 0.0129 & 1.79\% & +1.3 & 99.99\% & +0.4923 & +0.9575 \\
+\textbf{Thylacine} $\dagger$ & \texttt{extinct} & Extinct 1936 ($\sim$90 BP) & \texttt{whole\_chr1\_400mb\_cap} & 35.59\% & 0.107 & 33.5\% & 0.0151 & 2.89\% & +13.2 & 100.00\% & +0.9838 & +0.6882 \\
+\textbf{Little Bush Moa} $\dagger$ & \texttt{extinct} & Extinct $\sim$600 BP & \texttt{wgs\_pool\_4} & 41.83\% & 0.426 & 21.9\% & 0.0086 & 2.50\% & -21.3 & 99.99\% & +0.9691 & +0.6278 \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_P3_extinct_megafauna_vs_sisters.png}
+\caption{\textbf{Theorem~P3 --- Extinct Megafauna ($\dagger$) vs.\ Living Sisters on Atlas-100 Invariants (Zero-RNG).} (A) Placement on the Three Amniote Islands: Woolly Mammoth ($\dagger$) fuses with Asian and African Elephants, Thylacine ($\dagger$) sits inside Therian Mammals beside Tasmanian Devil, and Little Bush Moa ($\dagger$) lands deep inside the Aves island beside Ostrich. (B) $\mathrm{CpG}$ O/E vs.\ $3600\text{-D}$ highlighting Thylacine's 106-species minimum ($0.107$), Mammoth/Elephant fidelity ($+0.9995/+0.9996$), and Steller's Sea Cow's anomalous fragmented GC/microbial shift ($57.1\%$ GC, $\mathrm{CpG}=0.693$).}
+\label{fig:P3}
+\end{figure}
+
+
+% =====================================================================
+\section{Discussion: Evolutionary Genomic Regimes Across 100 Metazoans and 122,000 Years of Ancient DNA}
+% =====================================================================
+Expanding our falsification-driven Klein $V_4$ audit from giant tortoises to \textbf{100 living metazoan species}, \textbf{8 ancient hominins ($122{,}000\text{--}7{,}000\text{ BP}$)}, and \textbf{4 extinct Ice-Age/historical megafauna} synthesizes seven overarching conclusions:
+\begin{enumerate}
+  \item \textbf{Global 28-Sauropsid Silence and Archelosaurian Stasis:} Across 16 non-avian reptiles (Testudines including Pleurodira, Crocodylia, Tuatara, lizards, snakes) and 12 birds ($6\text{-yr}$ Quail to $90\text{-yr}$ Kakapo), euchromatin $3600\text{-D}$ non-envelope share decreases systematically with maximum lifespan ($\rho_S = -0.790$, $q_{\mathrm{BH}} = 0.0001$, global \#1 hit across all $m=88$ Atlas-100 tests). Simultaneously, the 42-pair Toric Evolutionary Slowdown Clock confirms that Archelosaurian euchromatin (both turtles and birds, $0.0075\text{--}0.0431$ per $100\text{ Myr}$, including $210\text{-Myr}$ Cryptodira--Pleurodira at $0.0154$) evolves $10\text{--}60\times$ more slowly than placental mammals ($0.326\text{--}0.450$).
+  \item \textbf{Triplet Convergent Endothermy and Three Linearly Separable Amniote Islands (Theorem~L9a):} The most striking macro-evolutionary discovery of Atlas-100 is that warm-blooded birds and mammals independently converged on three distinct axes relative to ectothermic reptiles: 64-palindrome depletion below $1/32 = 3.125\%$ ($2.16\%$ and $2.20\%$ vs.\ $3.12\%$; Aves vs.\ Reptiles $U = 0/192$, exact DP $p = 6.57\times 10^{-8}$), APOBEC3 \texttt{TCW} O/E enrichment ($1.179$ and $1.187$ vs.\ $1.124$; Endotherms vs.\ Reptiles $r_{\mathrm{rb}}=+0.993$, exact DP $p = 7.72\times 10^{-13}$), and \texttt{SBS2} de novo chirality (exact DP $p = 9.80\times 10^{-11}$). Paired with diametrically opposite Markov-2 overshoot ($\Delta E = -18.9\text{ pp}$ in Aves vs.\ $+4.2\text{ pp}$ in Mammalia, $U = 0/288$, exact DP $p = 1.60\times 10^{-9}$), all 52 living amniotes---plus extinct Woolly Mammoth, Thylacine, and Little Bush Moa---partition into three $100\%$ pairwise linearly separable islands in $(\mathrm{TCW\;O/E}, \Delta E)$ and $(\mathrm{SBS2}, \Delta E)$ space. Biochemically, this convergent depletion of 6-bp palindromes below the $1/32$ quantum alongside intact genome-wide PR2 symmetry ($99/100 \ge 96.0\%$) aligns with Forsdyke's selective-conflict model between DNA-level stem-loop potential and RNA-level innate immune sensing (dsRNA activation of PKR and ADAR1 A-to-I editing) \cite{Forsdyke2024}, while our closed-form $496+3600$ projection and Markov-2 null tower separate base composition from higher-order $k$-mer order analytically without the sequence-shuffling Monte Carlo step of classical FORS-D assays.
+  \item \textbf{Active High-Turnover Mammalian, Monotreme, and Mod-4 Microsatellite Regimes:} Unlike sauropsids (where both $3600\text{-D}$ and arrow amplitude $\|W_{-+}\|^2$ decline with lifespan after $\mathrm{FWL}(\mathrm{GC+Mass})$ control), mammals exhibit zero $3600\text{-D}$ or $\|W_{-+}\|^2$ lifespan correlation ($\rho_S = +0.001, +0.006$), relying on active cellular tumor suppression rather than static genomic silence. Egg-laying monotremes (Echidna $68.4\%$, Platypus $61.8\%$) occupy an isolated high-non-envelope regime, while the unmasked \textit{Hypsibius exemplaris} WGS pool demonstrates exact algebraic $\bmod\text{-}4$ annihilation of $(\mathrm{GACA})_n/(\mathrm{TGTC})_n$ microsatellites ($75.3\%$ of $W_{-+}$ flux) on $d \equiv 2 \pmod 4$ lags and marsupials (Opossum $0.124$, Tasmanian Devil $0.125$, extinct Thylacine $0.107$) push vertebrate $\mathrm{CpG}$ depletion to its global extreme.
+  \item \textbf{Tripolar Biological Immortality and Refutation of the CpG Trap:} Across three phylogenetically independent biological immortals, \textit{Turritopsis dohrnii} ($I_{\mathrm{nonbr}}=0.0060$, $3600\text{-D}=26.5\%$), \textit{Hydra vulgaris} ($0.0332$, $32.0\%$), and \textit{Schmidtea mediterranea} ($0.0165$, $44.1\%$, $\mathrm{CpG}=1.037$) span three separate regions of toric space, proving that biological non-senescence is not tied to one static repeat density or unmethylated $\mathrm{CpG}$ retention.
+  \item \textbf{Marine Extremes and Ecdysozoa Mechanics:} Long-lived marine ectotherms---$507\text{-yr}$ Ocean Quahog ($I_{\mathrm{nonbr}}=0.0105$), $400\text{-yr}$ Greenland Shark ($43.7\%$ interspersed satellite firmware), $100\text{-yr}$ American Lobster ($I_{\mathrm{nonbr}}=0.0453$, Beyond-M2 $= 121.8\%$), and $100\text{-yr}$ Coelacanth---demonstrate diverse tolerance of repeat load, while compact Diptera (\textit{Drosophila}, \textit{Anopheles}) lock $W_{-+}$ energy inside the $130\text{-D}$ screen at $d=10\text{--}90\text{ bp}$ until transposable-element expansion in \textit{Aedes} releases the lock and drives the fastest drift in the atlas ($0.4881 / 100\text{ Myr}$).
+  \item \textbf{122,000-Year Hominin Stasis, Universal Shot-Noise Floor $K_0$, and Falsification of Lost Paleolithic Super-Longevity Genomes:} Direct Zero-Reference-Bias auditing of 8 MPI-EVA ancient human and archaic hominin genomes proves that all eight distances ($1.18\text{--}24.80\text{ ppm}$) collapse onto one universal neutral SNP shot-noise invariant $K_{\mathrm{TV}} \in [1.30, 1.55]\times 10^{-3}$, proving zero coherent macro-architectural drift over $122{,}000\text{ BP}$ (versus a $15.9\times$ coherent excess in $6.4\text{-Myr}$ Human $\times$ Chimpanzee). Every clean hominin $3600\text{-D}$ shift ($\le 0.028\text{ pp}$) is $\sim 1{,}000\times$ smaller than the Human vs.\ Giant Tortoise separation, decisively closing hypotheses of a lost Paleolithic macro-genomic longevity architecture.
+  \item \textbf{Alignment-Free Paleogenomic Forensics:} Beyond validating macro-toric preservation in $52{,}000\text{-yr}$ permafrost DNA (Woolly Mammoth $\cos = +0.99948$ vs.\ Asian Elephant) and historical specimens (Thylacine, Moa), our exact Klein $V_4$ algebra operates as a blind forensic detector---simultaneously flagging the African-elephant scaffolding imprint (\texttt{Loxafr3.0}) in the DNA Zoo Mammoth draft ($+0.99961$ vs.\ $+0.99948$) and high-GC fragmented contamination/bias in Steller's Sea Cow (\texttt{GCA\_013391785.1}, GC $= 57.1\%$, $\cos = +0.492$ vs.\ Dugong) without a single sequence alignment or database lookup.
+\end{enumerate}
+
+% =====================================================================
+\section{Limitations, Falsifiability, and Open-Science Reproducibility}
+% =====================================================================
+Four explicit limitations define the boundary of our conclusions and guide follow-up work: (i) giant chromosomes exceeding $400\text{ Mb}$ (e.g.\ Greenland Shark, Alligator, Australian Lungfish, Axolotl, Koala, Opossum, Shrew, \textit{Aedes}, and Thylacine) were audited on their deterministic $[1\text{ bp}, 400\text{ Mb}]$ prefixes to guarantee $<8\text{ GB}$ RAM reproducibility on consumer laptops, though split-half cosines $>0.984$ verify spatial stationarity within every audited prefix; (ii) five fragmented living WGS assemblies (\textit{T.\ dohrnii}, \textit{Z.\ nevadensis}, \textit{N.\ galili}, \textit{C.\ intestinalis}, \textit{H.\ exemplaris}) and two extinct scaffold assemblies (Little Bush Moa and Steller's Sea Cow) lack full T2T chromosomes and were audited via exact $100\text{-bp}$ $N$-barrier $40\text{-Mb}$ pools (where Steller's Sea Cow N50 $= 1.4\text{ kb}$ demonstrated why fragmented aDNA scaffold tails must always be screened for GC/microbial bias); (iii) Track~P2 ancient hominins were evaluated on GRCh37 Chromosomes~21 and~22 ($42.1\text{--}67.0\text{ Mb}$ matched callable sites per high-coverage genome) rather than all 22 autosomes, and the DNA Zoo Woolly Mammoth draft carries a faint $+0.00013$ reference-assisted scaffolding imprint from \texttt{Loxafr3.0}; and (iv) single-chromosome audits should next be generalized to complete multi-chromosome karyotypes (specifically comparing avian and reptilian microchromosomes against macrochromosomes) and formal phylogenetic generalized least squares (PGLS) across dense TimeTree phylogenies.
+
+All numbers, JSON checkpoints (\texttt{chr\_audit\_cache}, \texttt{ckpt\_paleo}, \texttt{gene\_cache}), Markdown reports, and 300-DPI figures are archived at \href{https://github.com/Dr-Logvinovich/longevity-codon-torus}{\nolinkurl{github.com/Dr-Logvinovich/longevity-codon-torus}} and reproduce deterministically with zero randomness via:
+{\small
+\begin{verbatim}
+git clone https://github.com/Dr-Logvinovich/longevity-codon-torus.git
+cd longevity-codon-torus
+# 1. Atlas-100 (100 Living Metazoans, 72/72 Zero-RNG Self-Tests, Exact DP n<=105)
+python3 tortoise_longevity_torus_v1_0_7.py --self-test
+python3 tortoise_longevity_torus_v1_0_7.py --atlas100-audit --panel 100 \
+    --purge-fasta --out-dir results_atlas100_v2_1
+# 2. Paleogenomics Extension (122 kyr Hominins + Extinct Megafauna, 14/14 Self-Tests)
+python3 paleo_torus_v1_0.py --self-test --preflight --chroms 21,22
+python3 paleo_torus_v1_0.py --all --chroms 21,22 --purge-raw \
+    --out-dir results_paleo_v1_0
+# 3. Compile Manuscript
+pdflatex -interaction=nonstopmode longevity_torus_v2_1.tex
+\end{verbatim}
+}
+
+\section*{Acknowledgements}
+We thank Christophe Chauprade (Paris) for initiating this investigation on giant tortoise and extreme-longevity genomes, and Robert Friedman, MD (USA) and James Occhialini, PhD (USA) for stimulating discussions. We acknowledge the Max Planck Institute for Evolutionary Anthropology (\texttt{cdna.eva.mpg.de}), NCBI RefSeq/GenBank, and the DNA Zoo Consortium for open paleogenomic and comparative genomic archives.
+
+\appendix
+\section{Complete 100-Species Atlas-100 Ledger, Flagship Directed 6-Mer Orbits, and Zero-RNG Verification Certificates}
+\label{app:motifs}
+Tables~\ref{tab:master100_p1} and~\ref{tab:master100_p2} report the complete euchromatin toric parameters for all 100 living metazoan species audited in Atlas-100. Table~\ref{tab:top5_motifs} lists the five highest-flux $V_4$-canonical directed 6-mer orbits in euchromatin $W_{-+}$ across 32 flagship archetypes (ranked by single-entry amplitude $|W_{-+}(u,v)|$). Whereas most metazoans are dominated by AT-rich poly-tract orbits (\texttt{TTT-AAA}, \texttt{TTT-TAA}, \texttt{AAA-ATT}, \texttt{AAT-TTT}), \textit{Homo sapiens} T2T and \textit{Pan troglodytes} stand apart with GC-rich \textit{Alu}-characteristic purine/pyrimidine orbits (\texttt{GGG-AGG}, \texttt{GCC-TCC}, \texttt{TCC-CAG}, \texttt{CCC-AGC}, \texttt{CCC-AGG}), directly explaining primate \texttt{SBS7a} UV susceptibility (Theorem~\ref{thm:L5cd}).
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.76}
+\caption{\textbf{Complete Atlas-100 Living Metazoan Euchromatin Ledger --- Part 1 (Species 1--50) (Zero-RNG, $p=0$).} Ordered from biologically immortal species ($\infty$) by descending maximum lifespan.}
+\label{tab:master100_p1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rllrrrrrrrrrr}
+\toprule
+\textbf{\#} & \textbf{Species} & \textbf{Clade} & \textbf{Life} & \textbf{Mb} & \textbf{GC\%} & \textbf{CpG} & \textbf{3600D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal\%} & \textbf{$\Delta E$} & \textbf{PR2\%} & \textbf{Split} \\
+\midrule
+1 & \textbf{Planarian Immortal} & Inverts & $\infty$ & 298.4 & 29.9\% & 1.037 & 44.1\% & 0.0165 & 3.82\% & +0.9 & 100.00\% & 0.999 \\
+2 & \textbf{Immortal Jellyfish} & Inverts & $\infty$ & 40.0 & 34.4\% & 0.840 & 26.5\% & 0.0060 & 3.97\% & -13.2 & 99.99\% & 0.990 \\
+3 & \textbf{Hydra Immortal} & Inverts & $\infty$ & 82.8 & 27.8\% & 0.672 & 32.0\% & 0.0332 & 4.67\% & +16.5 & 100.00\% & 0.999 \\
+4 & \textbf{Ocean Quahog} & Inverts & 507 & 122.4 & 35.7\% & 0.744 & 41.8\% & 0.0105 & 3.29\% & -17.6 & 99.87\% & 0.993 \\
+5 & \textbf{Greenland Shark} & Fishes & 400 & 225.1 & 46.9\% & 0.507 & 25.8\% & 0.0132 & 2.59\% & -12.5 & 99.99\% & 0.985 \\
+6 & \textbf{Rougheye Rockfish} & Fishes & 205 & 43.4 & 40.7\% & 0.520 & 33.1\% & 0.0208 & 3.15\% & -6.7 & 99.89\% & 0.985 \\
+7 & \textbf{Aldabra Tortoise} & Reptiles & 190 & 380.6 & 43.2\% & 0.245 & 19.4\% & 0.0084 & 3.05\% & -12.1 & 100.00\% & 0.994 \\
+8 & \textbf{Galapagos Tortoise} & Reptiles & 175 & 356.9 & 42.8\% & 0.252 & 19.7\% & 0.0081 & 3.15\% & -12.0 & 100.00\% & 0.995 \\
+9 & \textbf{Human T2T} & Mammalia & 122.5 & 227.2 & 41.8\% & 0.234 & 39.4\% & 0.0262 & 1.58\% & +3.1 & 100.00\% & 0.994 \\
+10 & \textbf{Blue Whale} & Mammalia & 110 & 183.0 & 41.5\% & 0.269 & 28.7\% & 0.0185 & 2.23\% & +8.5 & 100.00\% & 0.991 \\
+11 & \textbf{Whale Shark} & Fishes & 100 & 164.6 & 41.2\% & 0.245 & 24.8\% & 0.0091 & 2.50\% & -11.7 & 100.00\% & 0.984 \\
+12 & \textbf{Tuatara} & Reptiles & 100 & 27.3 & 47.2\% & 0.390 & 23.4\% & 0.0148 & 2.84\% & +1.8 & 99.99\% & 0.983 \\
+13 & \textbf{Stony Coral} & Inverts & 100 & 37.6 & 39.0\% & 0.798 & 26.6\% & 0.0063 & 3.34\% & -0.7 & 99.94\% & 0.978 \\
+14 & \textbf{Purple Sea Urchin} & Inverts & 100 & 60.8 & 36.9\% & 0.619 & 36.3\% & 0.0199 & 4.03\% & +13.2 & 99.94\% & 0.995 \\
+15 & \textbf{Coelacanth} & Amph/Sarc & 100 & 398.0 & 42.3\% & 0.330 & 26.2\% & 0.0181 & 4.54\% & -3.4 & 99.99\% & 0.997 \\
+16 & \textbf{American Lobster} & Inverts & 100 & 42.4 & 41.5\% & 0.533 & 42.4\% & 0.0453 & 1.96\% & +43.5 & 99.11\% & 0.929 \\
+17 & \textbf{Orca} & Mammalia & 90 & 199.4 & 42.1\% & 0.298 & 28.4\% & 0.0178 & 2.30\% & +2.4 & 99.74\% & 0.884 \\
+18 & \textbf{Kakapo} & Aves & 90 & 153.9 & 40.0\% & 0.209 & 23.0\% & 0.0094 & 2.26\% & -20.9 & 100.00\% & 0.995 \\
+19 & \textbf{Australian Lungfish} & Amph/Sarc & 90 & 369.6 & 44.6\% & 0.246 & 17.8\% & 0.0094 & 2.45\% & -12.2 & 100.00\% & 0.992 \\
+20 & \textbf{European Eel} & Fishes & 85 & 87.4 & 43.0\% & 0.500 & 24.3\% & 0.0223 & 3.38\% & -3.0 & 99.96\% & 0.987 \\
+21 & \textbf{Desert Tortoise} & Reptiles & 80 & 364.9 & 43.0\% & 0.248 & 19.8\% & 0.0087 & 3.06\% & -11.6 & 100.00\% & 0.994 \\
+22 & \textbf{Green Sea Turtle} & Reptiles & 75 & 343.5 & 42.8\% & 0.238 & 20.4\% & 0.0084 & 3.12\% & -11.3 & 100.00\% & 0.996 \\
+23 & \textbf{American Alligator} & Reptiles & 75 & 393.5 & 43.6\% & 0.190 & 20.1\% & 0.0108 & 2.90\% & -5.4 & 100.00\% & 0.997 \\
+24 & \textbf{Sperm Whale} & Mammalia & 70 & 176.9 & 41.1\% & 0.295 & 29.0\% & 0.0189 & 2.50\% & +5.5 & 100.00\% & 0.998 \\
+25 & \textbf{Saltwater Crocodile} & Reptiles & 70 & 258.4 & 43.1\% & 0.180 & 20.0\% & 0.0096 & 3.11\% & -8.1 & 100.00\% & 0.999 \\
+26 & \textbf{Great White Shark} & Fishes & 70 & 200.4 & 43.7\% & 0.275 & 20.8\% & 0.0114 & 2.26\% & -7.7 & 100.00\% & 0.983 \\
+27 & \textbf{African Elephant} & Mammalia & 70 & 238.4 & 40.1\% & 0.243 & 28.8\% & 0.0133 & 1.66\% & -0.4 & 100.00\% & 0.981 \\
+28 & \textbf{Starlet Sea Anemone} & Inverts & 60 & 21.0 & 41.0\% & 0.765 & 32.8\% & 0.0107 & 3.97\% & -3.0 & 96.01\% & 0.854 \\
+29 & \textbf{Chimpanzee} & Mammalia & 60 & 225.8 & 41.8\% & 0.233 & 39.3\% & 0.0260 & 1.59\% & +2.8 & 100.00\% & 0.993 \\
+30 & \textbf{California Condor} & Aves & 60 & 219.0 & 40.8\% & 0.255 & 22.3\% & 0.0109 & 2.27\% & -18.3 & 100.00\% & 0.997 \\
+31 & \textbf{Box Turtle} & Reptiles & 60 & 108.4 & 42.5\% & 0.262 & 21.4\% & 0.0096 & 3.39\% & -10.6 & 100.00\% & 0.989 \\
+32 & \textbf{Horse} & Mammalia & 57 & 186.0 & 41.7\% & 0.270 & 24.4\% & 0.0130 & 2.01\% & -2.0 & 100.00\% & 0.998 \\
+33 & \textbf{Short Beaked Echidna} & Mammalia & 50 & 175.5 & 43.9\% & 0.294 & 68.4\% & 0.0917 & 2.62\% & -2.6 & 100.00\% & 0.994 \\
+34 & \textbf{Ostrich} & Aves & 50 & 212.0 & 40.1\% & 0.273 & 23.0\% & 0.0092 & 2.67\% & -18.6 & 100.00\% & 0.994 \\
+35 & \textbf{Leatherback Turtle} & Reptiles & 50 & 352.9 & 42.4\% & 0.226 & 22.9\% & 0.0096 & 3.01\% & -8.8 & 100.00\% & 0.996 \\
+36 & \textbf{Golden Eagle} & Aves & 50 & 87.0 & 40.6\% & 0.234 & 21.9\% & 0.0111 & 2.07\% & -19.7 & 100.00\% & 0.993 \\
+37 & \textbf{Freshwater Sponge} & Inverts & 50 & 25.0 & 42.7\% & 0.537 & 34.7\% & 0.0246 & 4.01\% & +11.7 & 99.61\% & 0.975 \\
+38 & \textbf{Common Carp} & Fishes & 50 & 44.4 & 37.8\% & 0.500 & 32.1\% & 0.0163 & 4.73\% & -1.5 & 99.98\% & 0.988 \\
+39 & \textbf{Atlantic Halibut} & Fishes & 50 & 27.3 & 41.3\% & 0.439 & 29.3\% & 0.0224 & 3.59\% & -2.6 & 100.00\% & 0.981 \\
+40 & \textbf{Painted Turtle} & Reptiles & 42 & 360.0 & 43.3\% & 0.271 & 20.6\% & 0.0099 & 3.08\% & -9.7 & 100.00\% & 0.996 \\
+41 & \textbf{Emperor Penguin} & Aves & 40 & 27.0 & 41.7\% & 0.271 & 22.0\% & 0.0106 & 2.44\% & -19.2 & 100.00\% & 0.975 \\
+42 & \textbf{Naked Mole Rat} & Mammalia & 37 & 42.6 & 40.4\% & 0.200 & 27.0\% & 0.0139 & 1.92\% & +0.2 & 99.96\% & 0.982 \\
+43 & \textbf{Greater Mouse Eared Bat} & Mammalia & 37 & 222.0 & 41.7\% & 0.267 & 30.3\% & 0.0210 & 3.24\% & +18.0 & 100.00\% & 0.991 \\
+44 & \textbf{Common Toad} & Amph/Sarc & 36 & 341.0 & 44.6\% & 0.494 & 28.6\% & 0.0142 & 2.36\% & -32.2 & 99.99\% & 0.990 \\
+45 & \textbf{Rock Pigeon} & Aves & 35 & 209.2 & 40.2\% & 0.213 & 24.6\% & 0.0106 & 2.11\% & -16.5 & 100.00\% & 0.997 \\
+46 & \textbf{Red Bellied Shortneck} & Reptiles & 35 & 309.6 & 42.0\% & 0.233 & 20.4\% & 0.0081 & 3.34\% & -11.6 & 100.00\% & 0.996 \\
+47 & \textbf{Greater Horseshoe Bat} & Mammalia & 30.5 & 123.2 & 39.4\% & 0.258 & 29.7\% & 0.0137 & 2.12\% & +6.8 & 100.00\% & 0.989 \\
+48 & \textbf{Komodo Dragon} & Reptiles & 30 & 134.8 & 41.8\% & 0.213 & 23.5\% & 0.0094 & 3.40\% & -11.5 & 100.00\% & 0.998 \\
+49 & \textbf{Chicken} & Aves & 30 & 189.4 & 40.2\% & 0.217 & 24.5\% & 0.0116 & 2.14\% & -17.0 & 99.99\% & 0.994 \\
+50 & \textbf{African Clawed Frog} & Amph/Sarc & 30 & 230.4 & 38.9\% & 0.399 & 28.9\% & 0.0130 & 2.88\% & -15.6 & 99.99\% & 0.995 \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.76}
+\caption{\textbf{Complete Atlas-100 Living Metazoan Euchromatin Ledger --- Part 2 (Species 51--100) (Zero-RNG, $p=0$).} Ordered from biologically immortal species ($\infty$) by descending maximum lifespan.}
+\label{tab:master100_p2}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rllrrrrrrrrrr}
+\toprule
+\textbf{\#} & \textbf{Species} & \textbf{Clade} & \textbf{Life} & \textbf{Mb} & \textbf{GC\%} & \textbf{CpG} & \textbf{3600D\%} & \textbf{$I_{\mathrm{nonbr}}$} & \textbf{Pal\%} & \textbf{$\Delta E$} & \textbf{PR2\%} & \textbf{Split} \\
+\midrule
+51 & \textbf{Mallard Duck} & Aves & 29 & 205.6 & 40.0\% & 0.232 & 26.1\% & 0.0142 & 2.19\% & -8.2 & 99.99\% & 0.995 \\
+52 & \textbf{Black Garden Ant} & Inverts & 28.8 & 24.8 & 36.6\% & 1.567 & 32.4\% & 0.0218 & 5.03\% & +3.3 & 99.98\% & 0.968 \\
+53 & \textbf{Thorny Skate} & Fishes & 28 & 185.4 & 43.8\% & 0.452 & 39.5\% & 0.0212 & 3.32\% & +2.3 & 100.00\% & 0.986 \\
+54 & \textbf{Sterlet Sturgeon} & Fishes & 27 & 119.2 & 38.9\% & 0.430 & 38.7\% & 0.0200 & 7.22\% & +3.8 & 99.95\% & 0.978 \\
+55 & \textbf{Softshell Turtle} & Reptiles & 25 & 347.8 & 43.4\% & 0.286 & 25.2\% & 0.0134 & 3.14\% & -9.5 & 100.00\% & 0.994 \\
+56 & \textbf{Horseshoe Crab} & Inverts & 25 & 142.7 & 33.7\% & 0.607 & 43.5\% & 0.0098 & 3.97\% & -10.2 & 99.96\% & 0.997 \\
+57 & \textbf{Axolotl} & Amph/Sarc & 25 & 285.0 & 46.2\% & 0.474 & 17.7\% & 0.0063 & 2.84\% & -8.9 & 99.99\% & 0.991 \\
+58 & \textbf{Atlantic Cod} & Fishes & 25 & 40.2 & 45.4\% & 0.624 & 38.6\% & 0.0654 & 3.74\% & +130.3 & 99.67\% & 0.977 \\
+59 & \textbf{Dog} & Mammalia & 24 & 125.4 & 40.4\% & 0.247 & 39.0\% & 0.0253 & 3.36\% & +22.1 & 99.98\% & 0.994 \\
+60 & \textbf{Gray Squirrel} & Mammalia & 23.6 & 208.8 & 40.3\% & 0.213 & 28.1\% & 0.0164 & 2.06\% & +6.8 & 99.99\% & 0.982 \\
+61 & \textbf{Egyptian Fruit Bat} & Mammalia & 23 & 183.7 & 39.2\% & 0.304 & 27.2\% & 0.0146 & 2.91\% & +4.7 & 100.00\% & 0.973 \\
+62 & \textbf{Platypus} & Mammalia & 22 & 185.5 & 44.9\% & 0.341 & 61.8\% & 0.0586 & 2.17\% & -4.3 & 100.00\% & 0.994 \\
+63 & \textbf{Budgerigar} & Aves & 21 & 150.0 & 39.7\% & 0.162 & 23.8\% & 0.0087 & 2.27\% & -22.4 & 100.00\% & 0.994 \\
+64 & \textbf{Blind Mole Rat} & Mammalia & 21 & 44.7 & 40.3\% & 0.148 & 28.7\% & 0.0161 & 2.46\% & +3.4 & 99.98\% & 0.960 \\
+65 & \textbf{Pacific Oyster} & Inverts & 20 & 74.8 & 33.4\% & 0.777 & 38.7\% & 0.0133 & 4.61\% & -11.9 & 99.92\% & 0.987 \\
+66 & \textbf{Hooded Crow} & Aves & 20 & 150.8 & 39.7\% & 0.180 & 22.9\% & 0.0098 & 1.95\% & -23.3 & 100.00\% & 0.998 \\
+67 & \textbf{Elephant Shark} & Fishes & 20 & 138.6 & 41.7\% & 0.380 & 39.9\% & 0.0241 & 2.32\% & -3.4 & 99.99\% & 0.996 \\
+68 & \textbf{Damaraland Mole Rat} & Mammalia & 20 & 133.3 & 40.2\% & 0.188 & 26.7\% & 0.0137 & 2.19\% & +1.8 & 100.00\% & 0.996 \\
+69 & \textbf{Chambered Nautilus} & Inverts & 20 & 49.8 & 35.9\% & 0.666 & 36.6\% & 0.0306 & 4.37\% & +16.6 & 99.81\% & 0.990 \\
+70 & \textbf{Vampire Bat} & Mammalia & 19.5 & 207.0 & 41.6\% & 0.259 & 25.7\% & 0.0141 & 2.44\% & +3.7 & 100.00\% & 0.989 \\
+71 & \textbf{Spotted Gar} & Fishes & 18 & 70.0 & 38.8\% & 0.378 & 31.7\% & 0.0096 & 5.26\% & -21.8 & 100.00\% & 0.975 \\
+72 & \textbf{Koala} & Mammalia & 18 & 400.0 & 38.6\% & 0.129 & 33.2\% & 0.0158 & 2.20\% & +10.4 & 100.00\% & 0.993 \\
+73 & \textbf{Garter Snake} & Reptiles & 18 & 183.1 & 40.0\% & 0.318 & 27.5\% & 0.0161 & 3.45\% & +2.4 & 99.99\% & 0.992 \\
+74 & \textbf{Common Marmoset} & Mammalia & 16.5 & 216.0 & 41.3\% & 0.232 & 35.9\% & 0.0218 & 1.85\% & -0.6 & 100.00\% & 0.946 \\
+75 & \textbf{Two Lined Caecilian} & Amph/Sarc & 15 & 396.9 & 44.0\% & 0.419 & 25.6\% & 0.0146 & 3.46\% & -2.9 & 100.00\% & 0.998 \\
+76 & \textbf{Small Spotted Catshark} & Fishes & 15 & 226.6 & 47.4\% & 0.476 & 27.1\% & 0.0156 & 2.08\% & -7.4 & 99.99\% & 0.998 \\
+77 & \textbf{Dampwood Termite} & Inverts & 15 & 40.4 & 37.8\% & 0.795 & 41.7\% & 0.0100 & 1.88\% & -33.0 & 99.93\% & 0.994 \\
+78 & \textbf{Crown of Thorns Starfish} & Inverts & 15 & 35.2 & 41.2\% & 0.586 & 23.3\% & 0.0084 & 3.00\% & -11.3 & 99.96\% & 0.980 \\
+79 & \textbf{Zebra Finch} & Aves & 12 & 146.8 & 39.0\% & 0.159 & 24.2\% & 0.0104 & 1.95\% & -22.6 & 100.00\% & 0.998 \\
+80 & \textbf{Western Clawed Frog} & Amph/Sarc & 12 & 210.2 & 39.6\% & 0.334 & 33.0\% & 0.0121 & 3.37\% & -13.2 & 99.97\% & 0.992 \\
+81 & \textbf{Sea Lamprey} & Fishes & 10 & 37.6 & 47.1\% & 0.749 & 54.4\% & 0.0407 & 2.58\% & +13.9 & 90.36\% & 0.656 \\
+82 & \textbf{Pufferfish Fugu} & Fishes & 10 & 27.7 & 44.5\% & 0.536 & 27.0\% & 0.0223 & 3.49\% & -14.0 & 99.93\% & 0.979 \\
+83 & \textbf{Wall Lizard} & Reptiles & 8.0 & 134.6 & 43.4\% & 0.325 & 25.9\% & 0.0150 & 3.51\% & -7.9 & 100.00\% & 0.994 \\
+84 & \textbf{Tasmanian Devil} & Mammalia & 8.0 & 399.4 & 35.6\% & 0.125 & 34.0\% & 0.0138 & 3.27\% & +9.4 & 100.00\% & 0.991 \\
+85 & \textbf{Honeybee} & Inverts & 8.0 & 27.5 & 34.1\% & 1.682 & 36.7\% & 0.0358 & 7.28\% & +13.6 & 99.95\% & 0.982 \\
+86 & \textbf{Green Anole} & Reptiles & 7.2 & 365.2 & 40.3\% & 0.286 & 29.1\% & 0.0131 & 2.83\% & -14.2 & 100.00\% & 0.996 \\
+87 & \textbf{Fire Ant} & Inverts & 7.0 & 32.9 & 34.4\% & 1.463 & 33.1\% & 0.0159 & 6.30\% & +3.3 & 99.84\% & 0.926 \\
+88 & \textbf{Japanese Quail} & Aves & 6.0 & 174.2 & 39.6\% & 0.199 & 26.4\% & 0.0116 & 2.11\% & -15.8 & 99.99\% & 0.993 \\
+89 & \textbf{Zebrafish} & Fishes & 5.5 & 74.8 & 37.7\% & 0.544 & 38.1\% & 0.0221 & 5.15\% & +6.8 & 99.85\% & 0.919 \\
+90 & \textbf{Gray Opossum} & Mammalia & 5.1 & 393.9 & 37.8\% & 0.124 & 35.3\% & 0.0154 & 2.27\% & +14.0 & 100.00\% & 0.987 \\
+91 & \textbf{House Mouse} & Mammalia & 4.0 & 194.6 & 41.2\% & 0.181 & 27.6\% & 0.0176 & 2.19\% & +10.9 & 100.00\% & 0.997 \\
+92 & \textbf{Common Shrew} & Mammalia & 3.2 & 394.4 & 40.7\% & 0.283 & 37.2\% & 0.0236 & 1.99\% & +9.2 & 100.00\% & 0.995 \\
+93 & \textbf{California Octopus} & Inverts & 2.0 & 201.8 & 35.6\% & 0.630 & 50.5\% & 0.0710 & 4.32\% & +226.1 & 99.99\% & 0.997 \\
+94 & \textbf{Tardigrade} & Inverts & 1.0 & 39.6 & 45.6\% & 0.978 & 66.5\% & 0.0467 & 0.31\% & -6.5 & 99.99\% & 0.992 \\
+95 & \textbf{Sea Squirt} & Inverts & 1.0 & 40.9 & 35.7\% & 0.890 & 48.0\% & 0.0146 & 6.82\% & -13.2 & 99.22\% & 0.964 \\
+96 & \textbf{Turquoise Killifish} & Fishes & 0.6 & 84.8 & 42.6\% & 0.511 & 28.5\% & 0.0270 & 4.08\% & -5.4 & 99.94\% & 0.985 \\
+97 & \textbf{Fruit Fly} & Inverts & 0.25 & 56.2 & 42.2\% & 0.925 & 32.8\% & 0.0149 & 3.74\% & +4.5 & 99.99\% & 0.991 \\
+98 & \textbf{Yellow Fever Mosquito} & Inverts & 0.15 & 309.4 & 37.9\% & 0.984 & 32.5\% & 0.0068 & 6.25\% & -22.2 & 100.00\% & 0.995 \\
+99 & \textbf{Malaria Mosquito} & Inverts & 0.15 & 113.2 & 44.8\% & 1.073 & 23.0\% & 0.0227 & 4.23\% & +16.6 & 99.99\% & 0.992 \\
+100 & \textbf{Roundworm Celegans} & Inverts & 0.06 & 20.4 & 35.4\% & 0.971 & 40.0\% & 0.0131 & 4.83\% & -28.3 & 99.87\% & 0.901 \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\begin{table}[H]
+\centering
+{\renewcommand{\arraystretch}{0.84}
+\caption{\textbf{Top-5 Dominant Directed 6-Mer Orbits in Euchromatin $W_{-+}$ Across 32 Flagship Atlas-100 Archetypes (Flux Share \%).}}
+\label{tab:top5_motifs}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllll}
+\toprule
+\textbf{Species} & \textbf{Top-1} & \textbf{Top-2} & \textbf{Top-3} & \textbf{Top-4} & \textbf{Top-5} \\
+\midrule
+\textbf{Immortal Jellyfish} & \texttt{AAA-ATT} (9.4\%) & \texttt{ATT-TTT} (5.8\%) & \texttt{AAC-ATT} (3.3\%) & \texttt{TTT-TCA} (3.0\%) & \texttt{AAA-TTT} (1.4\%) \\
+\textbf{Hydra Immortal} & \texttt{TTT-TAA} (13.7\%) & \texttt{TTT-TTA} (9.0\%) & \texttt{AAA-AAT} (8.5\%) & \texttt{AAA-ATT} (6.8\%) & \texttt{AAT-ATT} (2.5\%) \\
+\textbf{Planarian Immortal} & \texttt{AAA-TAT} (9.6\%) & \texttt{AAA-ATT} (9.4\%) & \texttt{ATT-TAT} (8.2\%) & \texttt{AAT-TAT} (7.3\%) & \texttt{TAA-ATA} (5.5\%) \\
+\textbf{Ocean Quahog} & \texttt{ATA-TTT} (5.0\%) & \texttt{CAA-AAT} (4.9\%) & \texttt{AAT-ATT} (1.9\%) & \texttt{TAA-AAT} (3.6\%) & \texttt{AAC-ATT} (3.3\%) \\
+\textbf{Greenland Shark} & \texttt{TTT-TAA} (1.7\%) & \texttt{TTT-AAA} (0.8\%) & \texttt{TGC-AGT} (1.3\%) & \texttt{AGA-AAT} (1.1\%) & \texttt{CAT-TTT} (1.0\%) \\
+\textbf{Rougheye Rockfish} & \texttt{TTT-AAA} (2.1\%) & \texttt{TGT-TTT} (1.9\%) & \texttt{GTT-TTC} (1.8\%) & \texttt{TTT-TAA} (1.4\%) & \texttt{TTC-AGA} (1.4\%) \\
+\textbf{Aldabra Tortoise} & \texttt{TTT-AAA} (1.1\%) & \texttt{TTT-TAA} (1.9\%) & \texttt{GTT-TTC} (1.4\%) & \texttt{ATT-TCA} (1.1\%) & \texttt{GGC-AGC} (1.0\%) \\
+\textbf{Galapagos Tortoise} & \texttt{TTT-AAA} (1.2\%) & \texttt{TTT-TAA} (1.9\%) & \texttt{GAA-AAC} (1.4\%) & \texttt{ATT-TCA} (1.2\%) & \texttt{GCT-GCC} (1.0\%) \\
+\textbf{Human T2T} & \texttt{GGG-AGG} (2.5\%) & \texttt{GCC-TCC} (2.1\%) & \texttt{TCC-CAG} (2.0\%) & \texttt{CCC-AGC} (1.6\%) & \texttt{CCC-AGG} (1.5\%) \\
+\textbf{Chimpanzee} & \texttt{GGG-AGG} (2.5\%) & \texttt{GCC-TCC} (2.1\%) & \texttt{CTG-GGA} (2.0\%) & \texttt{CCT-GGG} (1.5\%) & \texttt{CCC-AGC} (1.5\%) \\
+\textbf{Blue Whale} & \texttt{TTT-TAA} (2.2\%) & \texttt{ATT-TCT} (1.5\%) & \texttt{GTT-TTC} (1.4\%) & \texttt{GGC-TTC} (1.1\%) & \texttt{TTT-AAA} (0.5\%) \\
+\textbf{American Lobster} & \texttt{ACT-GTA} (3.6\%) & \texttt{GGG-AGG} (2.6\%) & \texttt{ACA-GTA} (2.1\%) & \texttt{GGA-GGG} (1.6\%) & \texttt{TTA-TTT} (1.5\%) \\
+\textbf{Tuatara} & \texttt{TTT-AAA} (1.2\%) & \texttt{GCT-GCC} (2.2\%) & \texttt{TTA-AAA} (2.0\%) & \texttt{GGC-TGC} (1.7\%) & \texttt{ATA-AAT} (1.2\%) \\
+\textbf{Coelacanth} & \texttt{TTA-AAA} (7.0\%) & \texttt{TTT-AAA} (2.8\%) & \texttt{AAA-AAT} (3.3\%) & \texttt{TAA-AAA} (1.9\%) & \texttt{AAA-ATG} (1.4\%) \\
+\textbf{Kakapo} & \texttt{GTT-TTC} (2.0\%) & \texttt{ATT-TCT} (1.9\%) & \texttt{ATT-TCA} (1.7\%) & \texttt{TCT-GAA} (1.4\%) & \texttt{TTT-AAA} (0.7\%) \\
+\textbf{Australian Lungfish} & \texttt{AAA-ATG} (1.3\%) & \texttt{ACT-GCA} (1.1\%) & \texttt{GAA-AAC} (1.1\%) & \texttt{GGC-AGC} (1.0\%) & \texttt{CAA-AAT} (0.8\%) \\
+\textbf{American Alligator} & \texttt{GGC-AGC} (1.7\%) & \texttt{TTT-AAA} (0.8\%) & \texttt{GGC-TGC} (1.5\%) & \texttt{GTT-TTC} (1.2\%) & \texttt{GCC-TGC} (1.1\%) \\
+\textbf{African Elephant} & \texttt{GAA-AAC} (2.2\%) & \texttt{AGA-AAT} (1.5\%) & \texttt{GGA-AAC} (1.4\%) & \texttt{TTT-TAA} (1.3\%) & \texttt{AAT-TTT} (1.1\%) \\
+\textbf{Ostrich} & \texttt{ATT-TCA} (1.9\%) & \texttt{AGA-AAT} (1.8\%) & \texttt{GTT-TTC} (1.8\%) & \texttt{TTC-AGA} (1.6\%) & \texttt{TTT-TAA} (1.6\%) \\
+\textbf{Short Beaked Echidna} & \texttt{AGT-GCT} (6.6\%) & \texttt{AGC-GCT} (1.8\%) & \texttt{ATT-TAT} (2.7\%) & \texttt{TTT-ATT} (2.5\%) & \texttt{AAG-CGC} (2.3\%) \\
+\textbf{Naked Mole Rat} & \texttt{ATT-TCT} (2.0\%) & \texttt{GTT-TTC} (1.9\%) & \texttt{TTA-AAA} (1.6\%) & \texttt{TAA-AAT} (1.3\%) & \texttt{TGA-AAT} (1.1\%) \\
+\textbf{Greater Mouse Eared Bat} & \texttt{TTT-TAA} (3.1\%) & \texttt{TTT-AAA} (1.1\%) & \texttt{ATA-TTT} (1.9\%) & \texttt{GAA-AAC} (1.6\%) & \texttt{TAA-AAT} (1.3\%) \\
+\textbf{Axolotl} & \texttt{TTT-AAA} (0.9\%) & \texttt{AAT-GTT} (1.3\%) & \texttt{GTT-TTC} (1.2\%) & \texttt{TGC-AGA} (1.0\%) & \texttt{CAT-TTT} (1.0\%) \\
+\textbf{Platypus} & \texttt{AGC-ACT} (6.4\%) & \texttt{AGC-GCT} (1.5\%) & \texttt{ACA-GTG} (1.6\%) & \texttt{AAG-CAC} (1.6\%) & \texttt{AAG-CGC} (1.6\%) \\
+\textbf{Gray Opossum} & \texttt{AGG-AAG} (2.1\%) & \texttt{AAG-AAA} (2.1\%) & \texttt{AAG-GAA} (2.0\%) & \texttt{GTT-TTC} (2.0\%) & \texttt{TTA-AAA} (1.6\%) \\
+\textbf{Common Shrew} & \texttt{TTT-CTT} (1.9\%) & \texttt{AGA-AAT} (1.6\%) & \texttt{AAT-ATT} (0.8\%) & \texttt{GTT-TTC} (1.4\%) & \texttt{ATT-TTA} (1.3\%) \\
+\textbf{Tardigrade} & \texttt{CAG-ACA} (24.4\%) & \texttt{AGA-CAG} (18.1\%) & \texttt{GTC-TGT} (17.2\%) & \texttt{GAC-AGA} (15.6\%) & \texttt{CAG-GCA} (1.5\%) \\
+\textbf{Honeybee} & \texttt{AAA-ATT} (7.3\%) & \texttt{AAA-TAT} (5.5\%) & \texttt{AAA-TTT} (2.0\%) & \texttt{ATT-TTT} (4.0\%) & \texttt{ATC-GAT} (1.2\%) \\
+\textbf{Turquoise Killifish} & \texttt{TTT-AAA} (2.8\%) & \texttt{TTT-TAA} (3.4\%) & \texttt{GAA-AAC} (1.9\%) & \texttt{AAC-ATT} (1.6\%) & \texttt{TAT-TTA} (1.4\%) \\
+\textbf{Fruit Fly} & \texttt{TGG-CCA} (2.0\%) & \texttt{AAA-TAT} (3.8\%) & \texttt{AAA-AGT} (2.2\%) & \texttt{AAA-ATG} (2.0\%) & \texttt{ATT-TAT} (1.7\%) \\
+\textbf{Yellow Fever Mosquito} & \texttt{AAT-TTT} (11.0\%) & \texttt{AAA-AAT} (10.2\%) & \texttt{AAA-TTT} (3.9\%) & \texttt{TTT-TTC} (4.2\%) & \texttt{AAT-ATT} (1.7\%) \\
+\textbf{Roundworm Celegans} & \texttt{AAT-TTT} (19.0\%) & \texttt{ATT-TTT} (16.6\%) & \texttt{AAA-TTT} (4.0\%) & \texttt{GAA-AAA} (6.3\%) & \texttt{TTT-TTG} (4.1\%) \\
+\bottomrule
+\end{tabular}}}
+\end{table}
+
+\subsection{Zero-RNG Algebraic Verification Certificates (72/72 Atlas-100 + 14/14 Paleogenomics Checks)}
+\label{app:selftest}
+Both execution engines enforce static AST prohibition of stochastic/RNG modules and pass all closed-form algebraic self-tests prior to any biological output:
+\begin{itemize}
+  \item \textbf{Atlas-100 Core Engine (\texttt{tortoise\_longevity\_torus\_v1\_0\_7.py}, v2.0.0-alpha2 / v2.1 Exact-DP, 72/72 Passed):} SHA-256 \texttt{c2f0510e\allowbreak 022e3d67\allowbreak 3c993218\allowbreak e0d8eef8\allowbreak 3e981e3a\allowbreak 715298f5\allowbreak fc5fc853\allowbreak 0d884233}. Verifies Klein $V_4$ equivariance and exact PR2 annihilation (\#01--\#05; revcomp error $=0.0$, $E_{\mathrm{het}}$ error $=1.93\times 10^{-36}$), screen envelope $[g, \Pi_{\mathrm{env}}] = 0$, unbiased $496+3600$ Pythagorean split, and screen-MI/KL chain-rule \& phase-lock checks (\#06--\#10; error $\le 2.22\times 10^{-16}$), Markov-1/2 null-tower vanishing and COSMIC Jacobians/Hessians/705/256 wobble quantum (\#11--\#21), exact DP Mann--Whitney and multi-FASTA/FTP-WGS $N$-barrier additivity (\#22--\#56; error $=0.0$), $447/512$ and $1/32$ isotropy quanta and radial--angular identity (\#57--\#64; error $=2.22\times 10^{-16}$), and Atlas-100 taxonomy partition, allometric LQ zero-mean identity, 42-pair clock integrity, and Aves/Mammalia endothermy DP invariants (\#65--\#72).
+  \item \textbf{Paleogenomics Extension (\texttt{paleo\_torus\_v1\_0.py}, v1.0.3, 14/14 Passed):} SHA-256 \texttt{e8813fe6\allowbreak b25b100a\allowbreak abdc2e1b\allowbreak 693dc502\allowbreak e9b30478\allowbreak 97873614\allowbreak 83e83f28\allowbreak 54f36a73}. Verifies exact rate-table row-stochasticity and $R$-equivariance for all three post-mortem aDNA deamination channels (\#01--\#05), exact de novo chiral annihilation ($\chi_{--}^{\mathrm{dn}} < 10^{-24}$) for dsDNA deamination vs.\ strict PR2 breaking ($>10^{-4}$) for ssDNA $\mathrm{C}>\mathrm{T}$ decay (\#06--\#08), streaming byte-level VCF filter integrity (\texttt{LowQual} and \texttt{INFO/DP} rejection, transition-shielded exact masking, and hard reference-coordinate mismatch abort; \#09--\#13), and exact degree-6 finite-dose mass conservation ($|\sum C_m| < 10^{-8}$ for $m=1\dots 6$; \#14).
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{Perez1991} J.-C.~Perez, ``Chaos DNA and neuro-computers: A golden link,'' \textit{Speculations in Science and Technology} \textbf{14}(4), 336--346 (1991).
+\bibitem{Perez1997} J.-C.~Perez, \textit{L'ADN d\'ecrypt\'e: la d\'ecouverte des preuves math\'ematiques de l'intelligence du vivant}, \'Editions Marco Pietteur (Collection R\'esurgence), Li\`ege (1997).
+\bibitem{Perez2009} J.-C.~Perez, \textit{Codex Biogenesis: Les 13 codes de l'ADN}, \'Editions Marco Pietteur (Collection R\'esurgence), Li\`ege (2009).
+\bibitem{Perez2010} J.-C.~Perez, ``Codon populations in single-stranded whole human genome DNA are fractal and fine-tuned by the Golden Ratio 1.618,'' \textit{Interdisciplinary Sciences: Computational Life Sciences} \textbf{2}(3), 228--240 (2010), doi:\href{https://doi.org/10.1007/s12539-010-0022-0}{10.1007/s12539-010-0022-0}; Erratum: \textbf{2}(4), 373 (2010); PMID:~20658335.
+\bibitem{Perez2015} J.-C.~Perez, ``Deciphering Hidden DNA Meta-Codes --- The Great Unification \& Master Code of Biology,'' \textit{Journal of Glycomics \& Lipidomics} \textbf{5}(2), 131 (2015).
+\bibitem{Perez2017} J.-C.~Perez, ``Sapiens mitochondrial DNA genome circular long range numerical meta structures are highly correlated with cancers and age-associated diseases,'' \textit{Journal of Cancer Therapy} \textbf{8}(5), 512--538 (2017).
+\bibitem{Perez2018} J.-C.~Perez, ``Six fractal codes of biological life: Perspectives in exobiology, cancers and artificial intelligence,'' \textit{Biomedical Journal of Scientific \& Technical Research} \textbf{9}(2), 6954--6969 (2018).
+\bibitem{Perez2021} J.-C.~Perez, ``Creation of synthetic genomes: Numerical resonances and Master Code audits,'' \textit{International Journal of Research --- Granthaalayah} \textbf{9}(6), 1--28 (2021).
+\bibitem{PerezMontagnier2021} J.-C.~Perez and L.~Montagnier, ``Six fractal codes of life from bioatoms atomic mass to chromosomes numerical standing waves: Three breakthroughs in astrobiology, cancers and artificial intelligence,'' \textit{International Journal of Research --- Granthaalayah} \textbf{9}(9), 133--191 (2021), doi:\href{https://doi.org/10.29121/granthaalayah.v9.i9.2021.4191}{10.29121/granthaalayah.v9.i9.2021.4191}.
+\bibitem{Perez2022} J.-C.~Perez, ``Epigenetics theoretical limits of synthetic genomes,'' \textit{Global Journal of Science Frontier Research G} \textbf{22}(2), 35--47 (2022).
+\bibitem{LogvinovichPerez2026a} V.~Logvinovich and J.-C.~Perez, \textit{The Double-Stranded Codon Torus: Exact Klein $V_4$ Spectral Algebra and Zero-RNG Genomic Forensics}, Zenodo Record 23695321 (2026).
+\bibitem{LogvinovichPerez2026b} V.~Logvinovich and J.-C.~Perez, \textit{The Codon Memory Spectrum on the Double-Stranded Torus: Exact Zero-RNG Null Towers, Klein Four-Group Symmetry Breaking, and the Two-Sided $16\times 16$ Dinucleotide Screen}, ResearchGate Publication 417926819 (2026).
+\bibitem{Quesada2019} V.~Quesada \textit{et al.}, ``Giant tortoise genomes provide insights into longevity and age-related disease,'' \textit{Nature Ecology \& Evolution} \textbf{3}, 87--95 (2019).
+\bibitem{Cilingir2022} F.~G.~\c{C}ilingir \textit{et al.}, ``Chromosome-level genome assembly for the Aldabra giant tortoise enables insights into the genetic basis of longevity,'' \textit{GigaScience} \textbf{11}, giac090 (2022).
+\bibitem{Kolora2021} S.~R.~R.~Kolora \textit{et al.}, ``Origins and evolution of extreme life span in Pacific Ocean rockfishes,'' \textit{Science} \textbf{374}, 842--847 (2021).
+\bibitem{PascualTorner2022} M.~Pascual-Torner \textit{et al.}, ``Comparative genomics of mortal and immortal cnidarians unveils novel keys behind rejuvenation,'' \textit{Proceedings of the National Academy of Sciences} \textbf{119}, e2118763119 (2022).
+\bibitem{Kittler1986} J.~Kittler and J.~Illingworth, ``Minimum error thresholding,'' \textit{Pattern Recognition} \textbf{19}, 41--47 (1986).
+\bibitem{Killick2012} R.~Killick, P.~Fearnhead, and I.~A.~Eckley, ``Optimal detection of changepoints with a linear computational cost,'' \textit{Journal of the American Statistical Association} \textbf{107}, 1590--1598 (2012).
+\bibitem{Meyer2012} M.~Meyer \textit{et al.}, ``A high-coverage genome sequence from an archaic Denisovan individual,'' \textit{Science} \textbf{338}, 222--226 (2012).
+\bibitem{Prufer2014} K.~Pr\"ufer \textit{et al.}, ``The complete genome sequence of a Neanderthal from the Altai Mountains,'' \textit{Nature} \textbf{505}, 43--49 (2014).
+\bibitem{Fu2014} Q.~Fu \textit{et al.}, ``Genome sequence of a 45,000-year-old modern human from western Siberia,'' \textit{Nature} \textbf{514}, 445--449 (2014).
+\bibitem{Lazaridis2014} I.~Lazaridis \textit{et al.}, ``Ancient human genomes suggest three ancestral populations for present-day Europeans,'' \textit{Nature} \textbf{513}, 409--413 (2014).
+\bibitem{Prufer2017} K.~Pr\"ufer \textit{et al.}, ``A high-coverage Neandertal genome from Vindija Cave in Croatia,'' \textit{Science} \textbf{358}, 655--658 (2017).
+\bibitem{Mafessoni2020} F.~Mafessoni \textit{et al.}, ``A high-coverage Neandertal genome from Chagyrskaya Cave,'' \textit{Proceedings of the National Academy of Sciences} \textbf{117}, 15132--15136 (2020).
+\bibitem{SandovalVelasco2024} M.~Sandoval-Velasco \textit{et al.}, ``Three-dimensional genome architecture persists in a 52,000-year-old woolly mammoth skin sample,'' \textit{Cell} \textbf{187}, 3541--3562 (2024).
+\bibitem{Forsdyke2024} D.~R.~Forsdyke, ``Genomic compliance with Chargaff's second parity rule may have originated non-adaptively, but stem-loops now function adaptively,'' \textit{Journal of Theoretical Biology}, 111943 (2024), doi:\href{https://doi.org/10.1016/j.jtbi.2024.111943}{10.1016/j.jtbi.2024.111943}.
+\end{thebibliography}
+
+\end{document}
