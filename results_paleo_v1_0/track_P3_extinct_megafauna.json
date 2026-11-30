@@ -1,0 +1,701 @@
+{
+  "version": "1.0.3",
+  "atlas_ckpt_dir_used": "chr_audit_cache",
+  "megafauna_records": [
+    {
+      "species": "Woolly_Mammoth",
+      "scientific_name": "Mammuthus primigenius",
+      "status": "extinct",
+      "extinction_age": "~4,000 BP (specimen 52,000 BP)",
+      "est_lifespan_yr": 60.0,
+      "clade": "Proboscidea",
+      "sister_key": "Asian_Elephant",
+      "acc": "DNAZoo_Mammuthus_PaleoHiC",
+      "mode": "whole_chr1_400mb_cap",
+      "euch_fraction": 1.0,
+      "kittler_bic_delta": 105.97584532952669,
+      "metrics": {
+        "N_d3": 228440850,
+        "gc": 0.4003597108229864,
+        "cpg_oe": 0.24197259005413485,
+        "I_nonbr_MM": 0.013265730831312633,
+        "nonenv_3600_unb": 0.2900440729327525,
+        "cpg_free_share": 0.848330630120117,
+        "PR2_ok_unb": 0.9999913213835473,
+        "PR2_ok_raw": 0.9998782519558866,
+        "W_mp_unb": 9.26761880901498e-06,
+        "W_mm_unb": 8.043080710186477e-11,
+        "pal_Wmp_share": 0.01695296418827841,
+        "beyond_M1_ratio": 0.4176422992475572,
+        "beyond_M2_ratio": 0.4114145590039638,
+        "delta_E_M2_minus_M1_pp": -0.6227740243593405,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 228542160,
+        "total_bp": 234105659,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 228400331,
+            "eligible_site_frac": 0.019380631574770647,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 3.629932348441748e-06,
+            "chi_mp_x1e4": 0.017512583132163625,
+            "chi_mm_denovo_x1e4": 9.078615027790325e-36,
+            "chi_mm_sub_x1e4": 3.629932348441746e-06,
+            "J_chiral_share_of_directed": 0.00020723271263444542
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 228400331,
+            "eligible_site_frac": 0.042743369900516186,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.11916741305735429,
+            "chi_mp_x1e4": 0.12615254432213002,
+            "chi_mm_denovo_x1e4": 0.11932714274331067,
+            "chi_mm_sub_x1e4": 3.3849421582267806e-06,
+            "J_chiral_share_of_directed": 0.4857632225698408
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 228400331,
+            "eligible_site_frac": 0.042743369900516186,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.12189798514146367,
+            "chi_mp_x1e4": 0.06955655597058673,
+            "chi_mm_denovo_x1e4": 0.12216673779104138,
+            "chi_mm_sub_x1e4": 3.2201892956800213e-06,
+            "J_chiral_share_of_directed": 0.6366941438600918
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 228400331,
+            "eligible_site_frac": 0.1092952283564481,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.13314132703455533,
+            "chi_mp_x1e4": 0.16140626218786228,
+            "chi_mm_denovo_x1e4": 0.1331256645442681,
+            "chi_mm_sub_x1e4": 1.1983988315696235e-05,
+            "J_chiral_share_of_directed": 0.45201974793288213
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.013265730831312633,
+          "nonenv_3600_unb": 0.2900440729327525
+        },
+        "6": {
+          "I_nonbr_MM": 0.011918792952536917,
+          "nonenv_3600_unb": 0.7441394293730167
+        },
+        "9": {
+          "I_nonbr_MM": 0.0090212064954709,
+          "nonenv_3600_unb": 0.7921057536749636
+        },
+        "10": {
+          "I_nonbr_MM": 0.009220878208771975,
+          "nonenv_3600_unb": 0.7967253570134017
+        },
+        "15": {
+          "I_nonbr_MM": 0.007314105543949506,
+          "nonenv_3600_unb": 0.781086118122528
+        },
+        "30": {
+          "I_nonbr_MM": 0.004867426921148084,
+          "nonenv_3600_unb": 0.7769430153322637
+        },
+        "90": {
+          "I_nonbr_MM": 0.00245121488872717,
+          "nonenv_3600_unb": 0.8106508267285675
+        }
+      },
+      "runtime_s": 713.1724870204926,
+      "cos_beyond_M2_vs_sister": 0.9994780855375546,
+      "cos_beyond_M2_vs_African_Elephant": 0.9996086200108502,
+      "cos_beyond_M2_vs_Human_T2T": 0.5517977484373829
+    },
+    {
+      "species": "Asian_Elephant",
+      "scientific_name": "Elephas maximus",
+      "status": "living_sister",
+      "extinction_age": "Living (0 BP)",
+      "est_lifespan_yr": 86.0,
+      "clade": "Proboscidea",
+      "sister_key": "Woolly_Mammoth",
+      "acc": "GCF_024166365.1/NC_064819.1",
+      "mode": "whole_chr1",
+      "euch_fraction": 0.9721082854799016,
+      "kittler_bic_delta": 2598.258137711241,
+      "metrics": {
+        "N_d3": 237025918,
+        "gc": 0.4005647650706996,
+        "cpg_oe": 0.24149024055936535,
+        "I_nonbr_MM": 0.013319543172882482,
+        "nonenv_3600_unb": 0.28788075816919984,
+        "cpg_free_share": 0.8474889898876627,
+        "PR2_ok_unb": 0.9999618786915817,
+        "PR2_ok_raw": 0.999852484061014,
+        "W_mp_unb": 9.230727157304996e-06,
+        "W_mm_unb": 3.51900811807848e-10,
+        "pal_Wmp_share": 0.016590915686894636,
+        "beyond_M1_ratio": 0.41538869615018614,
+        "beyond_M2_ratio": 0.41281708831565594,
+        "delta_E_M2_minus_M1_pp": -0.25716078345301985,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 237026008,
+        "total_bp": 243826021,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 237025882,
+            "eligible_site_frac": 0.019373811815763364,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 4.1983377253453815e-06,
+            "chi_mp_x1e4": 0.017263519666317072,
+            "chi_mm_denovo_x1e4": 8.916803205776638e-36,
+            "chi_mm_sub_x1e4": 4.1983377253453815e-06,
+            "J_chiral_share_of_directed": 0.0002431321686144365
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 237025882,
+            "eligible_site_frac": 0.04279276274703762,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.11922481607867307,
+            "chi_mp_x1e4": 0.12618596222303427,
+            "chi_mm_denovo_x1e4": 0.119319745642584,
+            "chi_mm_sub_x1e4": 3.934258049266489e-06,
+            "J_chiral_share_of_directed": 0.4858173585680838
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 237025882,
+            "eligible_site_frac": 0.04279276274703762,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.12187034664235527,
+            "chi_mp_x1e4": 0.06973076125791093,
+            "chi_mm_denovo_x1e4": 0.12209377423411749,
+            "chi_mm_sub_x1e4": 4.064557972434023e-06,
+            "J_chiral_share_of_directed": 0.6360628494162582
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 237025882,
+            "eligible_site_frac": 0.10952068095247083,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.1334719623216138,
+            "chi_mp_x1e4": 0.16150778509688446,
+            "chi_mm_denovo_x1e4": 0.13343200046427792,
+            "chi_mm_sub_x1e4": 1.4305863311843003e-05,
+            "J_chiral_share_of_directed": 0.45247839382088956
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.013319543172882482,
+          "nonenv_3600_unb": 0.28788075816919984
+        },
+        "6": {
+          "I_nonbr_MM": 0.012024394328783826,
+          "nonenv_3600_unb": 0.7453764129664663
+        },
+        "9": {
+          "I_nonbr_MM": 0.009122794918803231,
+          "nonenv_3600_unb": 0.7940303085539832
+        },
+        "10": {
+          "I_nonbr_MM": 0.009333693345896522,
+          "nonenv_3600_unb": 0.797646889705142
+        },
+        "15": {
+          "I_nonbr_MM": 0.007430997181328411,
+          "nonenv_3600_unb": 0.7824141824747967
+        },
+        "30": {
+          "I_nonbr_MM": 0.004982231580392029,
+          "nonenv_3600_unb": 0.7790275358287663
+        },
+        "90": {
+          "I_nonbr_MM": 0.0026259437676823118,
+          "nonenv_3600_unb": 0.8145121106249253
+        }
+      },
+      "runtime_s": 684.8754198551178,
+      "cos_beyond_M2_vs_sister": 0.9994780855375546,
+      "cos_beyond_M2_vs_African_Elephant": 0.9999383013024348,
+      "cos_beyond_M2_vs_Human_T2T": 0.5538659360479997
+    },
+    {
+      "species": "Stellers_Sea_Cow",
+      "scientific_name": "Hydrodamalis gigas",
+      "status": "extinct",
+      "extinction_age": "Extinct 1768 (~258 BP)",
+      "est_lifespan_yr": 90.0,
+      "clade": "Sirenia",
+      "sister_key": "Dugong",
+      "acc": "GCA_013391785.1/GCA_013391785.1",
+      "mode": "wgs_pool_5426",
+      "euch_fraction": 1.0,
+      "kittler_bic_delta": null,
+      "metrics": {
+        "N_d3": 39944069,
+        "gc": 0.570649043439,
+        "cpg_oe": 0.6928727784868196,
+        "I_nonbr_MM": 0.028665181626433542,
+        "nonenv_3600_unb": 0.2957205920368039,
+        "cpg_free_share": 0.7691614297347581,
+        "PR2_ok_unb": 1.0,
+        "PR2_ok_raw": 0.9993952069669851,
+        "W_mp_unb": 8.608453624252415e-06,
+        "W_mm_unb": -7.719717425117576e-10,
+        "pal_Wmp_share": 0.01851473448412259,
+        "beyond_M1_ratio": 0.5220604570829157,
+        "beyond_M2_ratio": 0.4574221609599935,
+        "delta_E_M2_minus_M1_pp": -6.463829612292221,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 39980804,
+        "total_bp": 40546636,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 39929375,
+            "eligible_site_frac": 0.1128432638878019,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.00012529547310181858,
+            "chi_mp_x1e4": 0.4178594646628367,
+            "chi_mm_denovo_x1e4": 1.4393570567883754e-34,
+            "chi_mm_sub_x1e4": 0.00012529547310181853,
+            "J_chiral_share_of_directed": 0.00029976086463312567
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 39929375,
+            "eligible_site_frac": 0.032227656122007085,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.08171213556233266,
+            "chi_mp_x1e4": 0.0854502070867207,
+            "chi_mm_denovo_x1e4": 0.081550778613078,
+            "chi_mm_sub_x1e4": 1.299596280776426e-05,
+            "J_chiral_share_of_directed": 0.4888190382320859
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 39929375,
+            "eligible_site_frac": 0.032227656122007085,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.09764971563577562,
+            "chi_mp_x1e4": 0.04658807883071996,
+            "chi_mm_denovo_x1e4": 0.09738845998260325,
+            "chi_mm_sub_x1e4": 1.3665106839741402e-05,
+            "J_chiral_share_of_directed": 0.6770050526421373
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 39929375,
+            "eligible_site_frac": 0.15174722035260174,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.20880281465606565,
+            "chi_mp_x1e4": 0.25845861264101927,
+            "chi_mm_denovo_x1e4": 0.2076972527637094,
+            "chi_mm_sub_x1e4": 8.643184613629689e-05,
+            "J_chiral_share_of_directed": 0.4468650790712686
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.028665181626433542,
+          "nonenv_3600_unb": 0.2957205920368039
+        },
+        "6": {
+          "I_nonbr_MM": 0.02565218558770405,
+          "nonenv_3600_unb": 0.5022214478732158
+        },
+        "9": {
+          "I_nonbr_MM": 0.022208991985282676,
+          "nonenv_3600_unb": 0.4975478952140672
+        },
+        "10": {
+          "I_nonbr_MM": 0.017734006556396252,
+          "nonenv_3600_unb": 0.30729287891638235
+        },
+        "15": {
+          "I_nonbr_MM": 0.020610346207572627,
+          "nonenv_3600_unb": 0.6720035233388949
+        },
+        "30": {
+          "I_nonbr_MM": 0.018790706652715816,
+          "nonenv_3600_unb": 0.5840195596972986
+        },
+        "90": {
+          "I_nonbr_MM": 0.015872746154902483,
+          "nonenv_3600_unb": 0.5191752239593437
+        }
+      },
+      "runtime_s": 180.4968979358673,
+      "cos_beyond_M2_vs_sister": 0.49227221394652676,
+      "cos_beyond_M2_vs_African_Elephant": 0.4868703418298133,
+      "cos_beyond_M2_vs_Human_T2T": 0.5475424880608215
+    },
+    {
+      "species": "Dugong",
+      "scientific_name": "Dugong dugon",
+      "status": "living_sister",
+      "extinction_age": "Living (0 BP)",
+      "est_lifespan_yr": 73.0,
+      "clade": "Sirenia",
+      "sister_key": "Stellers_Sea_Cow",
+      "acc": "GCA_030035585.1/CM057460.1",
+      "mode": "whole_chr1",
+      "euch_fraction": 1.0,
+      "kittler_bic_delta": 1060.2913981122315,
+      "metrics": {
+        "N_d3": 230922499,
+        "gc": 0.39988602498038617,
+        "cpg_oe": 0.22554903107144514,
+        "I_nonbr_MM": 0.012895347911734863,
+        "nonenv_3600_unb": 0.2802199256066044,
+        "cpg_free_share": 0.8436699888329705,
+        "PR2_ok_unb": 0.9999369604861987,
+        "PR2_ok_raw": 0.9998220188122772,
+        "W_mp_unb": 9.019761353955754e-06,
+        "W_mm_unb": 5.686372169709736e-10,
+        "pal_Wmp_share": 0.017862372418667366,
+        "beyond_M1_ratio": 0.4088599791844276,
+        "beyond_M2_ratio": 0.42226542080258933,
+        "delta_E_M2_minus_M1_pp": 1.3405441618161706,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 230922539,
+        "total_bp": 230923939,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 230922483,
+            "eligible_site_frac": 0.0180336345450896,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 8.320437325211121e-06,
+            "chi_mp_x1e4": 0.014428828228013854,
+            "chi_mm_denovo_x1e4": 7.205683832987467e-36,
+            "chi_mm_sub_x1e4": 8.32043732521112e-06,
+            "J_chiral_share_of_directed": 0.0005763213719054483
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 230922483,
+            "eligible_site_frac": 0.04317982902224957,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.11995293762923756,
+            "chi_mp_x1e4": 0.12596535556176647,
+            "chi_mm_denovo_x1e4": 0.12047728715240824,
+            "chi_mm_sub_x1e4": 6.612240301237376e-06,
+            "J_chiral_share_of_directed": 0.4877755781106958
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 230922483,
+            "eligible_site_frac": 0.04317982902224957,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.12172056270095967,
+            "chi_mp_x1e4": 0.07109891725601113,
+            "chi_mm_denovo_x1e4": 0.12208790215451737,
+            "chi_mm_sub_x1e4": 6.253097028762507e-06,
+            "J_chiral_share_of_directed": 0.6312669380091813
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 230922483,
+            "eligible_site_frac": 0.10916149583696737,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.13090627353016884,
+            "chi_mp_x1e4": 0.15745697158938987,
+            "chi_mm_denovo_x1e4": 0.13095849759291223,
+            "chi_mm_sub_x1e4": 2.3227047383166004e-05,
+            "J_chiral_share_of_directed": 0.45396310294640224
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.012895347911734863,
+          "nonenv_3600_unb": 0.2802199256066044
+        },
+        "6": {
+          "I_nonbr_MM": 0.011716461714261885,
+          "nonenv_3600_unb": 0.7802243099197762
+        },
+        "9": {
+          "I_nonbr_MM": 0.009335699427592426,
+          "nonenv_3600_unb": 0.7947899662185678
+        },
+        "10": {
+          "I_nonbr_MM": 0.009449543832811554,
+          "nonenv_3600_unb": 0.7850574208684444
+        },
+        "15": {
+          "I_nonbr_MM": 0.007974120677941883,
+          "nonenv_3600_unb": 0.7987248567714192
+        },
+        "30": {
+          "I_nonbr_MM": 0.0055505330150274175,
+          "nonenv_3600_unb": 0.7978364896841185
+        },
+        "90": {
+          "I_nonbr_MM": 0.0031489491140598526,
+          "nonenv_3600_unb": 0.8132340961925872
+        }
+      },
+      "runtime_s": 653.7207069396973,
+      "cos_beyond_M2_vs_sister": 0.49227221394652676,
+      "cos_beyond_M2_vs_African_Elephant": 0.9575068684758373,
+      "cos_beyond_M2_vs_Human_T2T": 0.5889675348366445
+    },
+    {
+      "species": "Thylacine",
+      "scientific_name": "Thylacinus cynocephalus",
+      "status": "extinct",
+      "extinction_age": "Extinct 1936 (~90 BP)",
+      "est_lifespan_yr": 14.0,
+      "clade": "Dasyuromorphia",
+      "sister_key": "Tasmanian_Devil",
+      "acc": "GCA_007646695.3/CM040574.1",
+      "mode": "whole_chr1_400mb_cap",
+      "euch_fraction": 1.0,
+      "kittler_bic_delta": 200.37627224086464,
+      "metrics": {
+        "N_d3": 361022276,
+        "gc": 0.3558619224117111,
+        "cpg_oe": 0.10729305095986277,
+        "I_nonbr_MM": 0.01505131890774288,
+        "nonenv_3600_unb": 0.33476782748443545,
+        "cpg_free_share": 0.8765496812314358,
+        "PR2_ok_unb": 1.0,
+        "PR2_ok_raw": 0.9999344445216501,
+        "W_mp_unb": 8.873555823968402e-06,
+        "W_mm_unb": -7.674066151422063e-11,
+        "pal_Wmp_share": 0.0289445230436021,
+        "beyond_M1_ratio": 0.44578053035866366,
+        "beyond_M2_ratio": 0.5780723372850506,
+        "delta_E_M2_minus_M1_pp": 13.229180692638693,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 361196909,
+        "total_bp": 400000000,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 360952450,
+            "eligible_site_frac": 0.006786220271765252,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 9.406264962327328e-07,
+            "chi_mp_x1e4": 0.002060864091639856,
+            "chi_mm_denovo_x1e4": 8.318536831886814e-37,
+            "chi_mm_sub_x1e4": 9.406264962327327e-07,
+            "J_chiral_share_of_directed": 0.00045621512452599167
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 360952450,
+            "eligible_site_frac": 0.04609790061451769,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.13365574635513627,
+            "chi_mp_x1e4": 0.13864326717545103,
+            "chi_mm_denovo_x1e4": 0.1336375837499065,
+            "chi_mm_sub_x1e4": 1.8732859649042401e-06,
+            "J_chiral_share_of_directed": 0.49084183090557815
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 360952450,
+            "eligible_site_frac": 0.04609790061451769,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.1302316762151546,
+            "chi_mp_x1e4": 0.08235869007997024,
+            "chi_mm_denovo_x1e4": 0.13019174996708838,
+            "chi_mm_sub_x1e4": 1.8653464727767474e-06,
+            "J_chiral_share_of_directed": 0.6125944391777508
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 360952450,
+            "eligible_site_frac": 0.10347978706521223,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.1189077720762629,
+            "chi_mp_x1e4": 0.1381856167414798,
+            "chi_mm_denovo_x1e4": 0.1188591081603832,
+            "chi_mm_sub_x1e4": 5.4350024877061365e-06,
+            "J_chiral_share_of_directed": 0.4625080894653358
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.01505131890774288,
+          "nonenv_3600_unb": 0.33476782748443545
+        },
+        "6": {
+          "I_nonbr_MM": 0.01375724334611289,
+          "nonenv_3600_unb": 0.7188161913681964
+        },
+        "9": {
+          "I_nonbr_MM": 0.009321811367727691,
+          "nonenv_3600_unb": 0.7609551281503368
+        },
+        "10": {
+          "I_nonbr_MM": 0.009622948113399653,
+          "nonenv_3600_unb": 0.7665671193431548
+        },
+        "15": {
+          "I_nonbr_MM": 0.006931298888988202,
+          "nonenv_3600_unb": 0.7981204279953251
+        },
+        "30": {
+          "I_nonbr_MM": 0.0036905891515615023,
+          "nonenv_3600_unb": 0.7293968742135044
+        },
+        "90": {
+          "I_nonbr_MM": 0.0014848179565314778,
+          "nonenv_3600_unb": 0.7950507645890138
+        }
+      },
+      "runtime_s": 1071.1068420410156,
+      "cos_beyond_M2_vs_sister": 0.9837923775492495,
+      "cos_beyond_M2_vs_African_Elephant": 0.6882413038034367,
+      "cos_beyond_M2_vs_Human_T2T": 0.6018565453986625
+    },
+    {
+      "species": "Little_Bush_Moa",
+      "scientific_name": "Anomalopteryx didiformis",
+      "status": "extinct",
+      "extinction_age": "Extinct ~600 BP",
+      "est_lifespan_yr": 50.0,
+      "clade": "Palaeognathae (Aves)",
+      "sister_key": "Ostrich",
+      "acc": "GCA_006937325.1/GCA_006937325.1",
+      "mode": "wgs_pool_4",
+      "euch_fraction": 1.0,
+      "kittler_bic_delta": null,
+      "metrics": {
+        "N_d3": 32345253,
+        "gc": 0.4182943332585709,
+        "cpg_oe": 0.4262689221141944,
+        "I_nonbr_MM": 0.008554254501552108,
+        "nonenv_3600_unb": 0.21885460030800533,
+        "cpg_free_share": 0.8896730133524904,
+        "PR2_ok_unb": 0.9999434947892484,
+        "PR2_ok_raw": 0.9992546852068561,
+        "W_mp_unb": 1.0760299913923258e-05,
+        "W_mm_unb": 6.08047372231712e-10,
+        "pal_Wmp_share": 0.02498188372393676,
+        "beyond_M1_ratio": 0.5310740030057531,
+        "beyond_M2_ratio": 0.3176434855550207,
+        "delta_E_M2_minus_M1_pp": -21.343051745073243,
+        "cos_beyond_M2_vs_ref": null,
+        "valid_bp": 32819226,
+        "total_bp": 41981526,
+        "cosmic_L5": {
+          "SBS1_CpG_sym": {
+            "N_interior": 32160486,
+            "eligible_site_frac": 0.03729130523711613,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 5.205476744142021e-05,
+            "chi_mp_x1e4": 0.06198570597286002,
+            "chi_mm_denovo_x1e4": 2.989599683226857e-35,
+            "chi_mm_sub_x1e4": 5.205476744142021e-05,
+            "J_chiral_share_of_directed": 0.000839081985233616
+          },
+          "SBS2_APOBEC_plus": {
+            "N_interior": 32160486,
+            "eligible_site_frac": 0.04074276116349734,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.12182576199371002,
+            "chi_mp_x1e4": 0.12768737203130512,
+            "chi_mm_denovo_x1e4": 0.12187834779462098,
+            "chi_mm_sub_x1e4": 2.4603549271142954e-05,
+            "J_chiral_share_of_directed": 0.48825390482849806
+          },
+          "SBS13_APOBEC_plus": {
+            "N_interior": 32160486,
+            "eligible_site_frac": 0.04074276116349734,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.12377444664211464,
+            "chi_mp_x1e4": 0.07816512295518037,
+            "chi_mm_denovo_x1e4": 0.12398401819048624,
+            "chi_mm_sub_x1e4": 2.6913133412743348e-05,
+            "J_chiral_share_of_directed": 0.6129281491930674
+          },
+          "SBS7a_UV_plus": {
+            "N_interior": 32160486,
+            "eligible_site_frac": 0.10554411916121748,
+            "mass_err": 0.0,
+            "chi_mm_x1e4": 0.11816040891906796,
+            "chi_mp_x1e4": 0.14124357997367964,
+            "chi_mm_denovo_x1e4": 0.11816787479666117,
+            "chi_mm_sub_x1e4": 7.68745481531698e-05,
+            "J_chiral_share_of_directed": 0.4555072935594765
+          }
+        }
+      },
+      "lag_spectrum": {
+        "3": {
+          "I_nonbr_MM": 0.008554254501552108,
+          "nonenv_3600_unb": 0.21885460030800533
+        },
+        "6": {
+          "I_nonbr_MM": 0.003946281395953304,
+          "nonenv_3600_unb": 0.39125740026224515
+        },
+        "9": {
+          "I_nonbr_MM": 0.0028430656645838815,
+          "nonenv_3600_unb": 0.42229397351373604
+        },
+        "10": {
+          "I_nonbr_MM": 0.0028559675683823456,
+          "nonenv_3600_unb": 0.42992230885344285
+        },
+        "15": {
+          "I_nonbr_MM": 0.002419516113206148,
+          "nonenv_3600_unb": 0.40847966033458627
+        },
+        "30": {
+          "I_nonbr_MM": 0.0014663727800208683,
+          "nonenv_3600_unb": 0.5070569610300909
+        },
+        "90": {
+          "I_nonbr_MM": 0.0007529911401678859,
+          "nonenv_3600_unb": 0.2705433894776094
+        }
+      },
+      "runtime_s": 159.74391770362854,
+      "cos_beyond_M2_vs_sister": 0.9690636748877538,
+      "cos_beyond_M2_vs_African_Elephant": 0.6278379730100471,
+      "cos_beyond_M2_vs_Human_T2T": 0.6085978495117336
+    }
+  ],
+  "atlas100_living_sisters": {
+    "African_Elephant": {
+      "species": "African_Elephant",
+      "cpg_oe": 0.24258084690236298,
+      "I_nonbr_MM": 0.013252987131322324,
+      "nonenv_3600_unb": 0.2878339745811143,
+      "PR2_ok_unb": 0.9999577755541937,
+      "pal_Wmp_share": 0.01660519308557108,
+      "delta_E_M2_minus_M1_pp": -0.3528680186630453
+    },
+    "Tasmanian_Devil": {
+      "species": "Tasmanian_Devil",
+      "cpg_oe": 0.12468509296527162,
+      "I_nonbr_MM": 0.013831266327689771,
+      "nonenv_3600_unb": 0.3398075867176334,
+      "PR2_ok_unb": 0.999998413963507,
+      "pal_Wmp_share": 0.03270352373766067,
+      "delta_E_M2_minus_M1_pp": 9.41121929449671
+    },
+    "Ostrich": {
+      "species": "Ostrich",
+      "cpg_oe": 0.2730353435331046,
+      "I_nonbr_MM": 0.009218376004543314,
+      "nonenv_3600_unb": 0.22958219898781318,
+      "PR2_ok_unb": 0.9999525258541218,
+      "pal_Wmp_share": 0.026700330846547687,
+      "delta_E_M2_minus_M1_pp": -18.593803516058347
+    },
+    "Human_T2T": {
+      "species": "Human_T2T",
+      "cpg_oe": 0.23389952421794602,
+      "I_nonbr_MM": 0.02617629622261269,
+      "nonenv_3600_unb": 0.394460447997546,
+      "PR2_ok_unb": 0.9999897436164832,
+      "pal_Wmp_share": 0.015823872842597467,
+      "delta_E_M2_minus_M1_pp": 3.082927868779173
+    },
+    "Aldabra_Tortoise": {
+      "species": "Aldabra_Tortoise",
+      "cpg_oe": 0.24494372409552748,
+      "I_nonbr_MM": 0.00840999156165518,
+      "nonenv_3600_unb": 0.19381188380416595,
+      "PR2_ok_unb": 0.9999763812097754,
+      "pal_Wmp_share": 0.030495954132788904,
+      "delta_E_M2_minus_M1_pp": -12.073453249141245
+    }
+  }
+}
