@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "key": "Chagyrskaya_Neanderthal",
+    "label": "Chagyrskaya Neanderthal",
+    "taxon": "Homo neanderthalensis",
+    "age_bp": 80000,
+    "region": "Chagyrskaya Cave, Altai",
+    "coverage": "27x (UDG)",
+    "group": "neanderthal",
+    "candidate_dirs": [
+      "https://cdna.eva.mpg.de/neandertal/Chagyrskaya/VCF/"
+    ],
+    "min_dp": 10,
+    "min_gq": 30
+  },
+  "chroms": [
+    "21",
+    "22"
+  ],
+  "resolved_urls": {
+    "chr21": "https://cdna.eva.mpg.de/neandertal/Chagyrskaya/VCF/chr21.noRB.vcf.gz",
+    "chr22": "https://cdna.eva.mpg.de/neandertal/Chagyrskaya/VCF/chr22.noRB.vcf.gz"
+  },
+  "vcf_stats_by_chr": {
+    "chr21": {
+      "n_vcf_lines": 22798296,
+      "n_filter_skip": 0,
+      "n_callable_hom_bp": 22632473,
+      "n_het_masked": 3721,
+      "n_ref_mismatch": 0,
+      "ref_mismatch_frac": 0.0,
+      "n_hom_alt_snps": 36350,
+      "divergence_per_kb": 1.606099342303424,
+      "n_ti": 24863,
+      "n_tv": 11487,
+      "ti_tv_ratio": 2.1644467659092888,
+      "n_C_to_T": 6314,
+      "n_G_to_A": 6102,
+      "n_T_to_C": 6221,
+      "n_A_to_G": 6226,
+      "deam_CT_GA_share": 0.34156808803301236,
+      "deam_CTGA_over_TCAG_ratio": 0.997509440025709,
+      "deam_CT_vs_GA_PR2_skew": 0.017074742268041235,
+      "n_CpG_deam": 4349,
+      "n_nonCpG_deam": 8067,
+      "cpg_share_of_deam": 0.35027384020618557
+    },
+    "chr22": {
+      "n_vcf_lines": 21158047,
+      "n_filter_skip": 0,
+      "n_callable_hom_bp": 20815966,
+      "n_het_masked": 2689,
+      "n_ref_mismatch": 0,
+      "ref_mismatch_frac": 0.0,
+      "n_hom_alt_snps": 30160,
+      "divergence_per_kb": 1.448887839267224,
+      "n_ti": 21285,
+      "n_tv": 8875,
+      "ti_tv_ratio": 2.3983098591549297,
+      "n_C_to_T": 5354,
+      "n_G_to_A": 5411,
+      "n_T_to_C": 5167,
+      "n_A_to_G": 5353,
+      "deam_CT_GA_share": 0.35692970822281167,
+      "deam_CTGA_over_TCAG_ratio": 1.0232889733840305,
+      "deam_CT_vs_GA_PR2_skew": 0.00529493729679517,
+      "n_CpG_deam": 4556,
+      "n_nonCpG_deam": 6209,
+      "cpg_share_of_deam": 0.42322340919647006
+    }
+  },
+  "vcf_summary": {
+    "callable_hom_bp": 43448439,
+    "hom_alt_snps": 66510,
+    "divergence_per_kb": 1.5307799665714112,
+    "ti_tv_ratio": 2.266378548276201,
+    "deam_CTGA_over_TCAG_ratio": 1.0093177167239953,
+    "deam_CT_vs_GA_PR2_skew": 0.006686510504292308,
+    "cpg_share_of_deam": 0.3841508131659549
+  },
+  "ancient_hom": {
+    "N_d3": 42314199,
+    "gc": 0.44104588832018704,
+    "cpg_oe": 0.2519081374184747,
+    "I_nonbr_MM": 0.017878185595836326,
+    "nonenv_3600_unb": 0.2636363770291036,
+    "cpg_free_share": 0.8282161002974217,
+    "PR2_ok_unb": 0.9999176919164539,
+    "PR2_ok_raw": 0.9994350333381429,
+    "W_mp_unb": 1.1799072184633637e-05,
+    "W_mm_unb": 9.712389599574002e-10,
+    "pal_Wmp_share": 0.018509325006851873,
+    "beyond_M1_ratio": 0.45843156060884227,
+    "beyond_M2_ratio": 0.4008436307679476,
+    "delta_E_M2_minus_M1_pp": -5.758792984089467,
+    "cos_beyond_M2_vs_ref": 0.9999897833354876,
+    "valid_bp": 43448439,
+    "total_bp": 99434561,
+    "cosmic_L5": {
+      "SBS1_CpG_sym": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.024285213635544114,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 2.7328432881795886e-05,
+        "chi_mp_x1e4": 0.026895594282124666,
+        "chi_mm_denovo_x1e4": 1.6258679287828916e-35,
+        "chi_mm_sub_x1e4": 2.7328432881795893e-05,
+        "J_chiral_share_of_directed": 0.001015061892465464
+      },
+      "SBS2_APOBEC_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.04142146581914664,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.11546337703631336,
+        "chi_mp_x1e4": 0.11994400574355335,
+        "chi_mm_denovo_x1e4": 0.11599722664117368,
+        "chi_mm_sub_x1e4": 1.7006226635236087e-05,
+        "J_chiral_share_of_directed": 0.49048324514225217
+      },
+      "SBS13_APOBEC_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.04142146581914664,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.12236878514991302,
+        "chi_mp_x1e4": 0.07029256729125062,
+        "chi_mm_denovo_x1e4": 0.12273162403485632,
+        "chi_mm_sub_x1e4": 2.0103341164042943e-05,
+        "J_chiral_share_of_directed": 0.6351496218593343
+      },
+      "SBS7a_UV_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.12088645607348092,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.18264324809213558,
+        "chi_mp_x1e4": 0.22550070716967444,
+        "chi_mm_denovo_x1e4": 0.182151021134882,
+        "chi_mm_sub_x1e4": 7.223361690608306e-05,
+        "J_chiral_share_of_directed": 0.4474971287397271
+      }
+    }
+  },
+  "modern_ref_matched_hom": {
+    "N_d3": 42314199,
+    "gc": 0.4410532494403292,
+    "cpg_oe": 0.2521543796871038,
+    "I_nonbr_MM": 0.017993016382583694,
+    "nonenv_3600_unb": 0.2638576044424085,
+    "cpg_free_share": 0.8282961448314592,
+    "PR2_ok_unb": 0.9999260389791664,
+    "PR2_ok_raw": 0.9994432735158915,
+    "W_mp_unb": 1.1796959865350106e-05,
+    "W_mm_unb": 8.725797312621967e-10,
+    "pal_Wmp_share": 0.018510266477835158,
+    "beyond_M1_ratio": 0.4585963126100516,
+    "beyond_M2_ratio": 0.40111197862977693,
+    "delta_E_M2_minus_M1_pp": -5.748433398027469,
+    "cos_beyond_M2_vs_ref": null,
+    "valid_bp": 43448439,
+    "total_bp": 99434561,
+    "cosmic_L5": {
+      "SBS1_CpG_sym": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.02430817212906982,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 2.730820081949284e-05,
+        "chi_mp_x1e4": 0.02692357652003029,
+        "chi_mm_denovo_x1e4": 1.4015111236828781e-35,
+        "chi_mm_sub_x1e4": 2.7308200819492834e-05,
+        "J_chiral_share_of_directed": 0.0010132580470861735
+      },
+      "SBS2_APOBEC_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.04142570987884725,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.11546922171018266,
+        "chi_mp_x1e4": 0.1199456786541722,
+        "chi_mm_denovo_x1e4": 0.11600703765750446,
+        "chi_mm_sub_x1e4": 1.7073298648521322e-05,
+        "J_chiral_share_of_directed": 0.490492409492642
+      },
+      "SBS13_APOBEC_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.04142570987884725,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.12237604195309953,
+        "chi_mp_x1e4": 0.07029080924905737,
+        "chi_mm_denovo_x1e4": 0.12273610486852408,
+        "chi_mm_sub_x1e4": 2.0358686763084126e-05,
+        "J_chiral_share_of_directed": 0.635169159559761
+      },
+      "SBS7a_UV_plus": {
+        "N_interior": 41901704,
+        "eligible_site_frac": 0.12089065637998875,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.1826453144066555,
+        "chi_mp_x1e4": 0.22543325692689084,
+        "chi_mm_denovo_x1e4": 0.182126619256499,
+        "chi_mm_sub_x1e4": 7.255367263978713e-05,
+        "J_chiral_share_of_directed": 0.4475738919830928
+      }
+    }
+  },
+  "delta_hom_anc_minus_mod": {
+    "d_cpg_oe": -0.00024624226862912657,
+    "d_3600D_pp": -0.022122741330493634,
+    "d_I_nonbr": -0.00011483078674736844,
+    "d_pal_pp": -9.414709832844537e-05,
+    "d_deltaE_pp": -0.010359586061998272,
+    "d_PR2_pp": -0.0008347062712577014,
+    "cos_beyond_M2_anc_vs_mod": 0.9999897833354876
+  },
+  "delta_tv_shielded_anc_minus_mod": {
+    "d_cpg_oe": -7.359381416996436e-05,
+    "d_3600D_pp": -0.005691681863245757,
+    "d_I_nonbr": -6.299026484830189e-05,
+    "d_pal_pp": -0.0009842581338220108,
+    "cos_beyond_M2_tv_anc_vs_mod": 0.9999968222768049
+  },
+  "runtime_s": 519.6757569313049
+}

@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "key": "Ust_Ishim_ModernHuman",
+    "label": "Ust'-Ishim (45 kyr H. sapiens)",
+    "taxon": "Homo sapiens (Upper Paleolithic)",
+    "age_bp": 45000,
+    "region": "Western Siberia",
+    "coverage": "42x (UDG)",
+    "group": "ancient_sapiens",
+    "candidate_dirs": [
+      "https://cdna.eva.mpg.de/ust-ishim/VCF/",
+      "https://cdna.eva.mpg.de/neandertal/Vindija/VCF/Ust_Ishim/",
+      "https://cdna.eva.mpg.de/neandertal/Vindija/VCF/modern/Ust_Ishim/"
+    ],
+    "min_dp": 10,
+    "min_gq": 30
+  },
+  "chroms": [
+    "21",
+    "22"
+  ],
+  "resolved_urls": {
+    "chr21": "https://cdna.eva.mpg.de/ust-ishim/VCF/Ust_Ishim.hg19_1000g.21.mod.vcf.gz",
+    "chr22": "https://cdna.eva.mpg.de/ust-ishim/VCF/Ust_Ishim.hg19_1000g.22.mod.vcf.gz"
+  },
+  "vcf_stats_by_chr": {
+    "chr21": {
+      "n_vcf_lines": 35104888,
+      "n_filter_skip": 43732,
+      "n_callable_hom_bp": 33966313,
+      "n_het_masked": 56623,
+      "n_ref_mismatch": 0,
+      "ref_mismatch_frac": 0.0,
+      "n_hom_alt_snps": 19020,
+      "divergence_per_kb": 0.5599665762957552,
+      "n_ti": 12558,
+      "n_tv": 6462,
+      "ti_tv_ratio": 1.9433611884865367,
+      "n_C_to_T": 2930,
+      "n_G_to_A": 2857,
+      "n_T_to_C": 3375,
+      "n_A_to_G": 3396,
+      "deam_CT_GA_share": 0.30425867507886434,
+      "deam_CTGA_over_TCAG_ratio": 0.8546743464776252,
+      "deam_CT_vs_GA_PR2_skew": 0.01261448073267669,
+      "n_CpG_deam": 1971,
+      "n_nonCpG_deam": 3816,
+      "cpg_share_of_deam": 0.3405909797822706
+    },
+    "chr22": {
+      "n_vcf_lines": 34860050,
+      "n_filter_skip": 62030,
+      "n_callable_hom_bp": 32998999,
+      "n_het_masked": 39122,
+      "n_ref_mismatch": 0,
+      "ref_mismatch_frac": 0.0,
+      "n_hom_alt_snps": 16904,
+      "divergence_per_kb": 0.5122579627339605,
+      "n_ti": 11640,
+      "n_tv": 5264,
+      "ti_tv_ratio": 2.211246200607903,
+      "n_C_to_T": 2692,
+      "n_G_to_A": 2623,
+      "n_T_to_C": 3095,
+      "n_A_to_G": 3230,
+      "deam_CT_GA_share": 0.3144226218646474,
+      "deam_CTGA_over_TCAG_ratio": 0.8403162055335969,
+      "deam_CT_vs_GA_PR2_skew": 0.012982126058325494,
+      "n_CpG_deam": 2202,
+      "n_nonCpG_deam": 3113,
+      "cpg_share_of_deam": 0.4142991533396049
+    }
+  },
+  "vcf_summary": {
+    "callable_hom_bp": 66965312,
+    "hom_alt_snps": 35924,
+    "divergence_per_kb": 0.5364568450005878,
+    "ti_tv_ratio": 2.0636193075217464,
+    "deam_CTGA_over_TCAG_ratio": 0.8477397678680513,
+    "deam_CT_vs_GA_PR2_skew": 0.012790488200324267,
+    "cpg_share_of_deam": 0.3758782201405152
+  },
+  "ancient_hom": {
+    "N_d3": 65942109,
+    "gc": 0.44259366473456857,
+    "cpg_oe": 0.2616857901009303,
+    "I_nonbr_MM": 0.031487275363409034,
+    "nonenv_3600_unb": 0.40980128086198453,
+    "cpg_free_share": 0.858755047676331,
+    "PR2_ok_unb": 0.9994082868780576,
+    "PR2_ok_raw": 0.9991855602044584,
+    "W_mp_unb": 1.628473268639411e-05,
+    "W_mm_unb": 9.641595076186472e-09,
+    "pal_Wmp_share": 0.013214853226432377,
+    "beyond_M1_ratio": 0.6291138926572599,
+    "beyond_M2_ratio": 0.6495664367483888,
+    "delta_E_M2_minus_M1_pp": 2.0452544091128844,
+    "cos_beyond_M2_vs_ref": 0.9999988209807986,
+    "valid_bp": 66965054,
+    "total_bp": 99434561,
+    "cosmic_L5": {
+      "SBS1_CpG_sym": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.025473762265666406,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 2.9464266604926488e-05,
+        "chi_mp_x1e4": 0.042453706536424586,
+        "chi_mm_denovo_x1e4": 3.1195648609237424e-35,
+        "chi_mm_sub_x1e4": 2.9464266604926488e-05,
+        "J_chiral_share_of_directed": 0.0006935514945797163
+      },
+      "SBS2_APOBEC_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.04040885244601959,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.1086882283888184,
+        "chi_mp_x1e4": 0.11404795481907573,
+        "chi_mm_denovo_x1e4": 0.10922077982433546,
+        "chi_mm_sub_x1e4": 1.654848508112972e-05,
+        "J_chiral_share_of_directed": 0.48796844241230725
+      },
+      "SBS13_APOBEC_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.04040885244601959,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.1198573591995679,
+        "chi_mp_x1e4": 0.06808577443244389,
+        "chi_mm_denovo_x1e4": 0.1201615913758593,
+        "chi_mm_sub_x1e4": 1.619225895973941e-05,
+        "J_chiral_share_of_directed": 0.6377320463020786
+      },
+      "SBS7a_UV_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.12072427549204466,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.2456275674196781,
+        "chi_mp_x1e4": 0.30959375585946186,
+        "chi_mm_denovo_x1e4": 0.24515742317786787,
+        "chi_mm_sub_x1e4": 0.0001975465738841558,
+        "J_chiral_share_of_directed": 0.4423957746597347
+      }
+    }
+  },
+  "modern_ref_matched_hom": {
+    "N_d3": 65942109,
+    "gc": 0.4425620640303388,
+    "cpg_oe": 0.26155148321763744,
+    "I_nonbr_MM": 0.03144871398466645,
+    "nonenv_3600_unb": 0.40960688135912476,
+    "cpg_free_share": 0.8587744036057691,
+    "PR2_ok_unb": 0.9994144475328984,
+    "PR2_ok_raw": 0.9991916537999226,
+    "W_mp_unb": 1.6280312892355946e-05,
+    "W_mm_unb": 9.538562708230071e-09,
+    "pal_Wmp_share": 0.013227370997365248,
+    "beyond_M1_ratio": 0.6288805085137585,
+    "beyond_M2_ratio": 0.6490599607123135,
+    "delta_E_M2_minus_M1_pp": 2.0179452198554992,
+    "cos_beyond_M2_vs_ref": null,
+    "valid_bp": 66965054,
+    "total_bp": 99434561,
+    "cosmic_L5": {
+      "SBS1_CpG_sym": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.02545618645505706,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 2.9195509959328587e-05,
+        "chi_mp_x1e4": 0.04236351217582784,
+        "chi_mm_denovo_x1e4": 2.4504919847647937e-35,
+        "chi_mm_sub_x1e4": 2.9195509959328598e-05,
+        "J_chiral_share_of_directed": 0.0006886917951956356
+      },
+      "SBS2_APOBEC_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.040411488182187615,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.10870519376523036,
+        "chi_mp_x1e4": 0.11406938527002244,
+        "chi_mm_denovo_x1e4": 0.10923025206434965,
+        "chi_mm_sub_x1e4": 1.6629973940567144e-05,
+        "J_chiral_share_of_directed": 0.48796049457702434
+      },
+      "SBS13_APOBEC_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.040411488182187615,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.11989190841716636,
+        "chi_mp_x1e4": 0.0680908068045969,
+        "chi_mm_denovo_x1e4": 0.12018578013096604,
+        "chi_mm_sub_x1e4": 1.6220916497668326e-05,
+        "J_chiral_share_of_directed": 0.6377815549463143
+      },
+      "SBS7a_UV_plus": {
+        "N_interior": 65573078,
+        "eligible_site_frac": 0.12071418751051054,
+        "mass_err": 0.0,
+        "chi_mm_x1e4": 0.24545141596975073,
+        "chi_mp_x1e4": 0.30938840261153383,
+        "chi_mm_denovo_x1e4": 0.2450451467890378,
+        "chi_mm_sub_x1e4": 0.00019613033820352335,
+        "J_chiral_share_of_directed": 0.442382481843797
+      }
+    }
+  },
+  "delta_hom_anc_minus_mod": {
+    "d_cpg_oe": 0.00013430688329285623,
+    "d_3600D_pp": 0.01943995028597656,
+    "d_I_nonbr": 3.856137874258536e-05,
+    "d_pal_pp": -0.0012517770932871444,
+    "d_deltaE_pp": 0.027309189257385125,
+    "d_PR2_pp": -0.0006160654840825508,
+    "cos_beyond_M2_anc_vs_mod": 0.9999988209807986
+  },
+  "delta_tv_shielded_anc_minus_mod": {
+    "d_cpg_oe": -8.398224221384254e-05,
+    "d_3600D_pp": 0.00572822953611718,
+    "d_I_nonbr": 1.33059610398778e-05,
+    "d_pal_pp": -0.00028094550582041106,
+    "cos_beyond_M2_tv_anc_vs_mod": 0.9999996145306519
+  },
+  "runtime_s": 872.919331073761
+}
