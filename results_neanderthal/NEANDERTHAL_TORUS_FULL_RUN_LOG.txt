@@ -1,0 +1,220 @@
+============================================================================================================================
+NEANDERTHAL-TORUS FORENSIC EXTINCTION AUDIT ENGINE v1.1.0 (Zero-RNG, p = 0)
+============================================================================================================================
+[NEANDERTHAL SELF-TEST v1.1.0] Running 20 exact Zero-RNG algebraic & mitochondrial code checks...
+[PASS] 20/20 exact Zero-RNG Neanderthal-Torus self-tests passed!
+       [THM-N0] mtDNA Table 2: 0/64 Pos-3 Ti exceptions (vs 4/64 Nuclear); I(AA;RY)=2.3278 b > 2.2612 b!
+       [THM-N1] Kimura-Ohta Ratchet (s=-5e-4): u(Ne=1,500)/u(Ne=15,000) = 5.6e+11x!
+
+============================================================================================================================
+[TRACK N1] 29-GENOME LIVE NCBI HOMININ & GREAT APE mtDNA KLEIN V_4 ATLAS
+============================================================================================================================
+  [OK]   Neand_Vindija33_16   (NC_011137.1, Neanderthal    ) | 16,565 bp | Vindija 33.16 RefSeq (Croatia, ~38 ka)
+  [OK]   Neand_Feldhofer1     (FM865407.1 , Neanderthal    ) | 16,565 bp | Feldhofer 1 type-specimen (Germany, ~40 ka)
+  [OK]   Neand_Feldhofer2     (FM865408.1 , Neanderthal    ) | 16,565 bp | Feldhofer 2 (Germany, ~40 ka)
+  [OK]   Neand_ElSidron1253   (FM865409.1 , Neanderthal    ) | 16,565 bp | El Sidron 1253 (Spain, ~49 ka)
+  [OK]   Neand_Vindija33_25   (FM865410.1 , Neanderthal    ) | 16,565 bp | Vindija 33.25 (Croatia)
+  [OK]   Neand_Mezmaiskaya1   (FM865411.1 , Neanderthal    ) | 16,565 bp | Mezmaiskaya 1 (Caucasus, ~65 ka)
+  [OK]   Neand_Altai          (KC879692.1 , Neanderthal    ) | 16,567 bp | Altai Neanderthal (Siberia, ~120 ka)
+  [OK]   Neand_Denisova11     (KU131206.2 , Neanderthal    ) | 16,565 bp | Denisova 11 'Denny' (F1 hybrid, Neand mtDNA)
+  [OK]   Neand_GoyetQ56_1     (KX198085.1 , Neanderthal    ) | 16,565 bp | Late European Goyet Q56-1 (Belgium, ~43 ka)
+  [OK]   Neand_Chagyrskaya    (MK033602.1 , Neanderthal    ) | 16,566 bp | Chagyrskaya (Siberia, ~80 ka)
+  [OK]   Denisova_3           (NC_013993.1, Denisovan      ) | 16,570 bp | Denisova 3 RefSeq (~65 ka)
+  [OK]   Denisova_4           (FR695060.1 , Denisovan      ) | 16,570 bp | Denisova 4 molar
+  [OK]   Denisova_8           (KT780370.1 , Denisovan      ) | 16,573 bp | Denisova 8 molar (~110 ka)
+  [OK]   Denisova_2           (KX663333.1 , Denisovan      ) | 16,570 bp | Denisova 2 deciduous molar (~150 ka)
+  [OK]   Sima_Huesos_430ka    (NC_023100.1, Sima_Archaic   ) | 16,568 bp | Sima de los Huesos (~430 ka)
+  [OK]   AncSap_CroMagnon1    (KC521456.1 , Ancient_Sapiens) | 16,570 bp | Cro-Magnon 1 Paleolithic (~28 ka)
+  [OK]   AncSap_DolniVest14   (KC521458.1 , Ancient_Sapiens) | 16,569 bp | Dolni Vestonice 14 (~31 ka)
+  [OK]   AncSap_DolniVest13   (KC521459.1 , Ancient_Sapiens) | 16,570 bp | Dolni Vestonice 13 (~31 ka)
+  [OK]   AncSap_Oberkassel    (KC521457.1 , Ancient_Sapiens) | 16,570 bp | Oberkassel 998 (~14 ka)
+  [OK]   AncSap_Loschbour     (KC521455.1 , Ancient_Sapiens) | 16,568 bp | Loschbour Mesolithic (~8 ka)
+  [OK]   AncSap_Boshan11      (KC521454.1 , Ancient_Sapiens) | 16,559 bp | Boshan 11 Early Neolithic (~8 ka)
+  [OK]   ModSap_rCRS_H2a      (NC_012920.1, Modern_Sapiens ) | 16,569 bp | Modern Human rCRS RefSeq (H2a2a1)
+  [OK]   ModSap_L0_Africa     (AF346968.1 , Modern_Sapiens ) | 16,567 bp | Modern Human Sub-Saharan L0
+  [OK]   ModSap_L1_Africa     (AF346977.1 , Modern_Sapiens ) | 16,569 bp | Modern Human Sub-Saharan L1
+  [OK]   ModSap_L2_Africa     (AF346999.1 , Modern_Sapiens ) | 16,562 bp | Modern Human Sub-Saharan L2
+  [OK]   ModSap_L3_EAfrica    (AF346967.1 , Modern_Sapiens ) | 16,567 bp | Modern Human East African L3
+  [OK]   Outgroup_Chimp       (NC_001643.1, Great_Ape      ) | 16,554 bp | Pan troglodytes Chimpanzee RefSeq
+  [OK]   Outgroup_Bonobo      (NC_001644.1, Great_Ape      ) | 16,563 bp | Pan paniscus Bonobo RefSeq
+  [OK]   Outgroup_Gorilla     (NC_001645.1, Great_Ape      ) | 16,364 bp | Gorilla gorilla Western Gorilla RefSeq
+
+Group             n | Med GC% Med CpG  PR2ok% | cosWmm rCRS cosWmm Vind cosWmm Den cosWmm Chmp
+----------------------------------------------------------------------------------------------------
+Neanderthal      10 |  44.37%   0.634   77.4% |     +0.9387     +0.9968    +0.8810     +0.6347
+Denisovan         4 |  44.30%   0.633   95.9% |     +0.8717     +0.8816    +0.9867     +0.6280
+Sima_Archaic      1 |  44.14%   0.638   84.0% |     +0.8906     +0.8916    +0.9189     +0.6236
+Ancient_Sapiens   6 |  44.41%   0.642   79.1% |     +0.9927     +0.9390    +0.8678     +0.6221
+Modern_Sapiens    5 |  44.41%   0.642   76.4% |     +0.9821     +0.9376    +0.8668     +0.6252
+Great_Ape         3 |  43.69%   0.648   82.8% |     +0.6238     +0.6271    +0.6303     +0.7907
+
+============================================================================================================================
+[TRACK N2A & N2B] APE-POLARIZED & POST-SPLIT (~550 ka) DERIVED OXPHOS LOAD (13 PROTEINS + aDNA CONTROL)
+============================================================================================================================
+  Polarized 3,708 codons (Great Ape consensus) & 3,789 codons (Post-Split ~550 ka Denisova+Sima+Chimp).
+
+  Genome               Group           |  Syn Mis    N/S |  CumGran Cum|KD| |  Syn dSW C>T/T>C
+  --------------------------------------------------------------------------------------------------
+  Neand_Vindija33_16   Neanderthal     |  785 128  0.163 |   8065.7   291.2 |   +0.106   0.94x
+  Neand_Feldhofer1     Neanderthal     |  784 128  0.163 |   8065.7   291.2 |   +0.102   0.94x
+  Neand_Feldhofer2     Neanderthal     |  782 128  0.164 |   8065.7   291.2 |   +0.100   0.95x
+  Neand_ElSidron1253   Neanderthal     |  783 128  0.163 |   8065.7   291.2 |   +0.101   0.95x
+  Neand_Vindija33_25   Neanderthal     |  784 128  0.163 |   8065.7   291.2 |   +0.102   0.94x
+  Neand_Mezmaiskaya1   Neanderthal     |  784 129  0.165 |   8259.3   304.3 |   +0.096   0.96x
+  Neand_Altai          Neanderthal     |  780 127  0.163 |   8045.2   296.0 |   +0.104   0.94x
+  Neand_Denisova11     Neanderthal     |  783 126  0.161 |   7950.9   288.3 |   +0.097   0.95x
+  Neand_GoyetQ56_1     Neanderthal     |  788 128  0.162 |   8065.7   291.2 |   +0.102   0.95x
+  Neand_Chagyrskaya    Neanderthal     |  784 127  0.162 |   8045.2   296.0 |   +0.099   0.95x
+  Denisova_3           Denisovan       |  808 125  0.155 |   8077.1   302.4 |   +0.103   0.96x
+  Denisova_4           Denisovan       |  807 125  0.155 |   8077.1   302.4 |   +0.102   0.96x
+  Denisova_8           Denisovan       |  811 123  0.152 |   7899.6   294.2 |   +0.093   0.97x
+  Denisova_2           Denisovan       |  806 121  0.150 |   7839.1   289.6 |   +0.103   0.95x
+  Sima_Huesos_430ka    Sima_Archaic    |  766 119  0.155 |   7750.9   287.1 |   +0.094   0.95x
+  AncSap_CroMagnon1    Ancient_Sapiens |  786 126  0.160 |   8191.4   290.9 |   +0.116   0.90x
+  AncSap_DolniVest14   Ancient_Sapiens |  789 125  0.158 |   8167.9   291.1 |   +0.114   0.91x
+  AncSap_DolniVest13   Ancient_Sapiens |  792 126  0.159 |   8225.9   293.6 |   +0.115   0.91x
+  AncSap_Oberkassel    Ancient_Sapiens |  790 126  0.159 |   8197.5   291.4 |   +0.118   0.91x
+  AncSap_Loschbour     Ancient_Sapiens |  789 126  0.160 |   8197.5   291.4 |   +0.122   0.90x
+  AncSap_Boshan11      Ancient_Sapiens |  787 125  0.159 |   8191.8   293.5 |   +0.112   0.91x
+  ModSap_rCRS_H2a      Modern_Sapiens  |  789 125  0.158 |   8167.9   291.1 |   +0.117   0.91x
+  ModSap_L0_Africa     Modern_Sapiens  |  789 131  0.166 |   8627.2   307.2 |   +0.119   0.91x
+  ModSap_L1_Africa     Modern_Sapiens  |  792 127  0.160 |   8283.9   296.1 |   +0.120   0.90x
+  ModSap_L2_Africa     Modern_Sapiens  |  791 129  0.163 |   8299.3   302.3 |   +0.097   0.94x
+  ModSap_L3_EAfrica    Modern_Sapiens  |  790 129  0.163 |   8368.5   303.4 |   +0.117   0.91x
+
+  [TRACK N2A CONTRASTS (Ape-Polarized 6 Ma)]:
+    Neand vs AncSap (aDNA ctrl)  | NS_ratio          :   0.163 vs 0.159   (r=+1.000, p=1.36e-03, q=4.55e-03)
+    Neand vs AncSap (aDNA ctrl)  | cum_grantham_load : 8065.750 vs 8194.629 (r=-0.800, p=8.76e-03, q=1.75e-02)
+    Neand vs AncSap (aDNA ctrl)  | syn_mean_dSW      :   0.102 vs 0.115   (r=-1.000, p=1.36e-03, q=4.55e-03)
+    Neand vs AncSap (aDNA ctrl)  | syn_CT_over_TC    :   0.951 vs 0.907   (r=+1.000, p=1.34e-03, q=4.55e-03)
+    Neand vs ModSap              | NS_ratio          :   0.163 vs 0.163   (r=+0.120, p=7.59e-01, q=7.99e-01)
+    Neand vs ModSap              | cum_grantham_load : 8065.750 vs 8299.319 (r=-0.960, p=2.93e-03, q=6.50e-03)
+    Neand vs ModSap              | syn_mean_dSW      :   0.102 vs 0.117   (r=-0.640, p=5.72e-02, q=9.53e-02)
+    Neand vs ModSap              | syn_CT_over_TC    :   0.951 vs 0.905   (r=+1.000, p=2.62e-03, q=6.50e-03)
+    Neand vs All Sapiens         | NS_ratio          :   0.163 vs 0.160   (r=+0.600, p=2.20e-02, q=4.00e-02)
+    Neand vs All Sapiens         | cum_grantham_load : 8065.750 vs 8197.482 (r=-0.873, p=7.07e-04, q=4.55e-03)
+    Neand vs All Sapiens         | syn_mean_dSW      :   0.102 vs 0.117   (r=-0.836, p=1.35e-03, q=4.55e-03)
+    Neand vs All Sapiens         | syn_CT_over_TC    :   0.951 vs 0.905   (r=+1.000, p=1.19e-04, q=2.38e-03)
+    AncSap vs ModSap (aDNA)      | NS_ratio          :   0.159 vs 0.163   (r=-0.633, p=9.96e-02, q=1.33e-01)
+    AncSap vs ModSap (aDNA)      | cum_grantham_load : 8194.629 vs 8299.319 (r=-0.633, p=9.88e-02, q=1.33e-01)
+    AncSap vs ModSap (aDNA)      | syn_mean_dSW      :   0.115 vs 0.117   (r=-0.200, p=6.47e-01, q=7.19e-01)
+    AncSap vs ModSap (aDNA)      | syn_CT_over_TC    :   0.907 vs 0.905   (r=+0.033, p=1.00e+00, q=1.00e+00)
+
+  [NEANDERTHAL-FIXED OXPHOS MISSENSE (Mitonuclear Candidates, n=15)]:
+    ATP6:A80T        | Neand=10/10 vs Sap=0/11  | Grantham= 58.0 | dKD=-2.50
+    ATP6:M154V       | Neand=10/10 vs Sap=0/11  | Grantham= 21.5 | dKD=+2.30
+    ATP6:S176N       | Neand=10/10 vs Sap=0/11  | Grantham= 46.2 | dKD=-2.70
+    ATP8:T14I        | Neand=10/10 vs Sap=0/11  | Grantham= 89.3 | dKD=+5.20
+    COX3:I84V        | Neand=10/10 vs Sap=0/11  | Grantham= 29.6 | dKD=-0.30
+    CYTB:F245L       | Neand=10/10 vs Sap=0/11  | Grantham= 21.8 | dKD=+1.00
+    CYTB:T309V       | Neand=10/10 vs Sap=0/11  | Grantham= 69.5 | dKD=+4.90
+    ND1:T168A        | Neand=10/10 vs Sap=0/11  | Grantham= 58.0 | dKD=+2.50
+    ND2:I346V        | Neand=10/10 vs Sap=0/11  | Grantham= 29.6 | dKD=-0.30
+    ND4L:N94S        | Neand=10/10 vs Sap=0/11  | Grantham= 46.2 | dKD=+2.70
+    ND5:M314V        | Neand=10/10 vs Sap=1/11  | Grantham= 21.5 | dKD=+2.30
+    ND5:S515T        | Neand=10/10 vs Sap=0/11  | Grantham= 57.7 | dKD=+0.10
+    ND5:T489A        | Neand=10/10 vs Sap=0/11  | Grantham= 58.0 | dKD=+2.50
+    ND6:I166V        | Neand=10/10 vs Sap=1/11  | Grantham= 29.6 | dKD=-0.30
+    ND5:T603M        | Neand=8/10  vs Sap=0/11  | Grantham= 81.0 | dKD=+2.60
+
+  [TRACK N2B — POST-SPLIT (~550 ka) BRANCH-TIP LOAD (Polarized vs Denisova+Sima+Chimp)]:
+    Neanderthal      (n=10): med Syn=194.5 | med Mis=34.0 | med N/S=0.171 | med CumGran=1783.8
+    Ancient_Sapiens  (n= 6): med Syn=204.0 | med Mis=32.5 | med N/S=0.159 | med CumGran=1872.6
+    All_H_sapiens    (n=11): med Syn=204.0 | med Mis=33.0 | med N/S=0.159 | med CumGran=1875.4
+    Post-Split N/S (Neand vs AncSap aDNA): 0.171 vs 0.159 (r=+0.400, p=2.12e-01)
+    Post-Split N/S (Neand vs All Sapiens): 0.171 vs 0.159 (r=+0.327, p=2.18e-01)
+    Post-Split Grantham (Neand vs All S) : 1783.8 vs 1875.4 (r=-0.891, p=5.46e-04)
+
+============================================================================================================================
+[TRACK N5] LATE-EUROPE EXTINCTION FUNNEL (120 ka -> 38 ka) & PAIRWISE OXPHOS DIVERSITY pi
+============================================================================================================================
+  Population / Subclade         n Pairs | Mean nt Diffs pi (/10kb) | Mean AA Diffs Min..Max AA
+  ----------------------------------------------------------------------------------------------
+  Late_Euro_Neand_38_49ka       6    15 |          5.73       5.04 |          0.00    0..0    
+  Early_East_Neand_65_120ka     4     6 |         18.17      15.98 |          5.17    3..7    
+  All_Neanderthals             10    45 |         15.40      13.55 |          4.29    0..9    
+  Denisovan                     4     6 |         36.17      31.82 |         10.00    0..15   
+  Ancient_Sapiens               6    15 |         11.53      10.15 |          2.87    0..6    
+  Modern_Sapiens                5    10 |         48.40      42.58 |         10.60    3..16   
+
+  [CHRONOLOGICAL MELTDOWN WAVE INSIDE NEANDERTHALS (Early 65-120 ka vs Late Europe 38-49 ka)]:
+    Late Europe vs Early East Post-Split N/S      : 0.174 vs 0.160 (r=+1.000, p=1.39e-02)
+    Late Europe vs Early East Post-Split Grantham : 1783.8 vs 1572.2 (r=+1.000, p=5.56e-03)
+    Spearman (Age_ka vs Post-Split N/S)           : rho = -0.697 (p = 2.50e-02)
+    Spearman (Age_ka vs Post-Split Grantham Load) : rho = -0.869 (p = 1.10e-03)
+
+============================================================================================================================
+[TRACK N3 & N6] 36-GENE NUCLEAR ATLAS: INTROGRESSION DESERTS (0%) vs ADAPTIVE GIFTS vs BRAIN SWEEPS & Y-REJECTION
+============================================================================================================================
+  TKTL1    (Brain_Humanized) |  596c | GC3=56.1% CpG=0.50 Q=3.19 W=0.84 A3=1.17 | Div= 35.2/k (21): K9E(AAG->GAG,dSW=+1), L10F(TTG->TTC,dSW=+0), R11P(CGG->CCG,dSW=+0)
+  NOVA1    (Brain_Humanized) |  507c | GC3=37.2% CpG=0.26 Q=5.52 W=0.20 A3=1.38 | Div=  2.0/k ( 1): I197V(ATA->GTA,dSW=+1)
+  ADSL     (Brain_Humanized) |  484c | GC3=47.3% CpG=0.53 Q=5.58 W=1.03 A3=1.65 | Div= 10.3/k ( 5): D70E(GAC->GAG,dSW=+0), G228E(GGA->GAA,dSW=-1), I251V(ATA->GTA,dSW=+1)
+  KIF18A   (Brain_Humanized) |  898c | GC3=22.8% CpG=0.41 Q=5.68 W=0.22 A3=4.23 | Div=  6.7/k ( 6): R67K(AGA->AAA,dSW=-1), S656T(TCT->ACT,dSW=+0), A681T(GCT->ACT,dSW=-1)
+  KNL1     (Brain_Humanized) | 2342c | GC3=28.6% CpG=0.20 Q=5.12 W=0.56 A3=3.89 | Div= 16.2/k (37): T43R(ACA->AGA,dSW=+0), R53K(AGG->AAG,dSW=-1), H116N(CAT->AAT,dSW=-1)
+  SPAG5    (Brain_Humanized) | 1193c | GC3=47.6% CpG=0.23 Q=8.55 W=1.09 A3=2.60 | Div= 15.1/k (18): K17T(AAG->ACG,dSW=+1), A21S(GCT->TCT,dSW=-1), P43S(CCC->TCC,dSW=-1)
+  GSR      (Brain_Humanized) |  522c | GC3=61.3% CpG=0.64 Q=2.11 W=0.77 A3=1.53 | Div=  9.6/k ( 5): T20A(ACG->GCG,dSW=+1), P27L(CCG->CTG,dSW=-1), R216S(AGG->AGC,dSW=+0)
+  BAZ1B    (Brain_Humanized) | 1483c | GC3=43.4% CpG=0.36 Q=3.78 W=1.08 A3=2.23 | Div=  2.0/k ( 3): L470H(CTT->CAT,dSW=+0), P973T(CCA->ACA,dSW=-1), A1430V(GCG->GTG,dSW=-1)
+  KDM5D    (Y_HY_Rejection ) | 1539c | GC3=51.9% CpG=0.31 Q=5.85 W=1.62 A3=2.60 | Div=  8.2/k (12): N6D(AAC->GAC,dSW=+1), I69V(ATC->GTC,dSW=+1), N230H(AAT->CAT,dSW=+1)
+  USP9Y    (Y_HY_Rejection ) | 2555c | GC3=25.9% CpG=0.28 Q=5.28 W=1.45 A3=3.41 | Div= 28.6/k ( 6): L10V(CTA->GTA,dSW=+0), D65E(GAT->GAG,dSW=+1), K75N(AAG->AAC,dSW=+0)
+  TMSB4Y   (Y_HY_Rejection ) |   44c | GC3=33.3% CpG=0.99 Q=6.82 W=0.00 A3=0.00 | Div=  n/a/k ( 0): no_chimp
+  UTY      (Y_HY_Rejection ) | 1347c | GC3=29.4% CpG=0.27 Q=5.64 W=1.63 A3=4.16 | Div= 19.6/k (19): A24E(GCA->GAA,dSW=-1), G31S(GGT->AGT,dSW=-1), L36V(CTT->GTT,dSW=+0)
+  FOXP2    (Neand_Desert   ) |  715c | GC3=37.4% CpG=0.25 Q=17.76 W=0.70 A3=3.92 | Div=  3.3/k ( 2): T303N(ACC->AAC,dSW=-1), N325S(AAT->AGT,dSW=+1)
+  ROBO1    (Neand_Desert   ) | 1651c | GC3=37.4% CpG=0.38 Q=5.27 W=1.21 A3=3.45 | Div=  4.5/k ( 7): F619S(TTT->TCT,dSW=+1), T972A(ACG->GCG,dSW=+1), M1117V(ATG->GTG,dSW=+1)
+  ROBO2    (Neand_Desert   ) | 1378c | GC3=39.1% CpG=0.39 Q=5.95 W=1.52 A3=2.18 | Div=  0.0/k ( 0): exact_len
+  CADPS2   (Neand_Desert   ) | 1296c | GC3=44.5% CpG=0.44 Q=5.79 W=1.23 A3=3.01 | Div=  2.4/k ( 3): S37T(AGT->ACT,dSW=+0), E72Q(GAG->CAG,dSW=+0), K743R(AAA->AGA,dSW=+1)
+  AUTS2    (Neand_Desert   ) | 1259c | GC3=64.7% CpG=0.59 Q=4.37 W=0.40 A3=1.99 | Div=  3.7/k ( 4): V289I(GTC->ATC,dSW=-1), T530Q(ACC->CAG,dSW=+0), I860V(ATC->GTC,dSW=+1)
+  CNTNAP2  (Neand_Desert   ) | 1331c | GC3=56.7% CpG=0.46 Q=4.58 W=1.88 A3=2.03 | Div=  4.5/k ( 6): V140I(GTT->ATT,dSW=-1), E168G(GAA->GGA,dSW=+1), V176I(GTT->ATT,dSW=-1)
+  POU3F2   (Neand_Desert   ) |  443c | GC3=85.9% CpG=0.81 Q=11.29 W=1.13 A3=0.23 | Div=  0.0/k ( 0): exact_len
+  DMD      (Neand_Desert   ) | 3685c | GC3=41.2% CpG=0.30 Q=8.30 W=1.95 A3=3.23 | Div=  5.4/k (19): A219D(GCT->GAT,dSW=-1), G343R(GGT->CGT,dSW=+0), D373E(GAC->GAA,dSW=-1)
+  MECP2    (Neand_Desert   ) |  486c | GC3=66.2% CpG=0.50 Q=2.88 W=0.21 A3=2.47 | Div=  0.0/k ( 0): anchor_10aa
+  AR       (Neand_Desert   ) |  920c | GC3=62.8% CpG=0.55 Q=7.72 W=0.87 A3=1.63 | Div=  4.4/k ( 4): Q57L(CAG->CTG,dSW=+0), P123L(CCG->CTG,dSW=-1), S235N(AGC->AAC,dSW=-1)
+  FMR1     (Neand_Desert   ) |  632c | GC3=30.7% CpG=0.43 Q=4.43 W=0.79 A3=2.85 | Div=  1.6/k ( 1): S145A(TCG->GCG,dSW=+1)
+  TEX11    (Neand_Desert   ) |  925c | GC3=33.2% CpG=0.22 Q=4.65 W=1.84 A3=3.46 | Div= 18.4/k (17): S65A(TCA->GCA,dSW=+1), P73L(CCT->CTT,dSW=-1), T108M(ACG->ATG,dSW=-1)
+  OAS1     (Neand_Gift     ) |  400c | GC3=64.4% CpG=0.37 Q=6.00 W=2.25 A3=1.75 | Div= 40.3/k (12): K24T(AAG->ACG,dSW=+1), K28M(AAG->ATG,dSW=+0), Q47R(CAA->CGA,dSW=+1)
+  OAS2     (Neand_Gift     ) |  719c | GC3=59.3% CpG=0.38 Q=5.56 W=2.64 A3=1.81 | Div= 11.1/k ( 8): K31Q(AAG->CAG,dSW=+1), M114L(ATG->TTG,dSW=+0), E115K(GAA->AAA,dSW=-1)
+  OAS3     (Neand_Gift     ) | 1087c | GC3=69.4% CpG=0.38 Q=6.99 W=2.39 A3=1.56 | Div=  7.4/k ( 8): C347R(TGT->CGT,dSW=+1), S373N(AGT->AAT,dSW=-1), R446H(CGT->CAT,dSW=-1)
+  TLR1     (Neand_Gift     ) |  786c | GC3=43.4% CpG=0.24 Q=4.33 W=1.53 A3=2.54 | Div= 16.5/k (13): P2T(CCT->ACT,dSW=-1), H93Q(CAC->CAG,dSW=+0), I167V(ATC->GTC,dSW=+1)
+  TLR6     (Neand_Gift     ) |  796c | GC3=41.7% CpG=0.28 Q=4.15 W=1.38 A3=2.39 | Div= 18.8/k (15): H27Q(CAC->CAG,dSW=+0), K79T(AAA->ACA,dSW=+1), P249S(CCA->TCA,dSW=-1)
+  TLR10    (Neand_Gift     ) |  811c | GC3=35.2% CpG=0.23 Q=3.58 W=1.48 A3=2.96 | Div=  7.4/k ( 6): V17A(GTA->GCA,dSW=+1), S178P(TCT->CCT,dSW=+1), I246V(ATT->GTT,dSW=+1)
+  STAT2    (Neand_Gift     ) |  851c | GC3=60.2% CpG=0.26 Q=7.87 W=1.76 A3=2.59 | Div=  4.7/k ( 4): S127L(TCG->TTG,dSW=-1), F495L(TTT->TTG,dSW=+1), I594M(ATC->ATG,dSW=+0)
+  BNC2     (Neand_Gift     ) | 1099c | GC3=52.0% CpG=0.35 Q=3.37 W=0.45 A3=2.27 | Div=  2.0/k ( 2): N749S(AAT->AGT,dSW=+1), N879D(AAT->GAC,dSW=+0)
+  POU2F3   (Neand_Gift     ) |  436c | GC3=60.7% CpG=0.31 Q=6.65 W=0.92 A3=2.98 | Div=  9.4/k ( 4): S135G(AGT->GGT,dSW=+1), V150F(GTT->TTT,dSW=-1), R152H(CGC->CAC,dSW=-1)
+  HYAL2    (Neand_Gift     ) |  473c | GC3=66.8% CpG=0.47 Q=5.07 W=4.02 A3=0.85 | Div=  4.2/k ( 2): A18S(GCA->TCA,dSW=-1), L418I(CTT->ATT,dSW=-1)
+  EPAS1    (Neand_Gift     ) |  870c | GC3=70.7% CpG=0.36 Q=4.60 W=0.69 A3=1.49 | Div=  1.1/k ( 1): T805A(ACC->GCC,dSW=+1)
+  SLC16A11 (Neand_Gift     ) |  447c | GC3=76.7% CpG=0.60 Q=1.79 W=2.24 A3=0.45 | Div= 11.2/k ( 5): R102S(CGC->AGC,dSW=-1), G103D(GGT->GAT,dSW=-1), E198D(GAA->GAC,dSW=+1)
+
+  Nuclear Class     n | Med GC3 Med CpG  Med Q  Med W Med A3  3600D% | Hum-Chimp Div (/1k aa)
+  --------------------------------------------------------------------------------------------------
+  Neand_Desert     12 |   42.8%   0.434   5.53   1.17   2.66   19.8% |            3.52 (n=12)
+  Brain_Humanized   8 |   45.4%   0.384   5.32   0.80   1.94   20.4% |             9.95 (n=8)
+  Y_HY_Rejection    4 |   31.4%   0.292   5.75   1.54   3.00    2.8% |            19.57 (n=3)
+  Neand_Gift       12 |   60.4%   0.355   4.84   1.64   2.04   31.2% |            8.41 (n=12)
+
+  [TRACK N6 EXACT MANN-WHITNEY CONTRASTS (PURGED DESERTS vs PRESERVED ADAPTIVE GIFTS, BH-FDR)]:
+    Brain_Humanized vs Neand_Gift  | W_per_100        :   0.80 vs 1.64   (r=-0.708, p=7.30e-03, q=1.02e-01)
+    Neand_Desert vs Neand_Gift     | aa_div_per_1000  :   3.52 vs 8.41   (r=-0.583, p=1.65e-02, q=1.15e-01)
+    Brain_Humanized vs Neand_Gift  | gc3_4f_pct       :  45.36 vs 60.43  (r=-0.562, p=3.87e-02, q=1.81e-01)
+    Neand_Desert vs Neand_Gift     | W_per_100        :   1.17 vs 1.64   (r=-0.431, p=7.80e-02, q=2.65e-01)
+    Neand_Desert vs Neand_Gift     | A3_stops_per_100 :   2.66 vs 2.04   (r=+0.389, p=1.14e-01, q=2.65e-01)
+    Neand_Desert vs Neand_Gift     | cpg_oe           :   0.43 vs 0.36   (r=+0.389, p=1.14e-01, q=2.65e-01)
+    Neand_Desert vs Neand_Gift     | gc3_4f_pct       :  42.84 vs 60.43  (r=-0.361, p=1.43e-01, q=2.86e-01)
+    Neand_Desert vs Neand_Gift     | Q_per_100        :   5.53 vs 4.84   (r=+0.278, p=2.66e-01, q=4.65e-01)
+  [36-GENE HUMAN-vs-CHIMP 1-NT MISSENSE H-BOND BALANCE]: Re-zip(dSW=+1)=122 vs Melt(dSW=-1)=104 (binom p=2.581e-01)
+
+============================================================================================================================
+[TRACK N4] EXACT CLOSED-FORM KIMURA-OHTA BOTTLENECK RATCHET (p = 0)
+============================================================================================================================
+  s = -1.0e-05 | u(1k)/u(15k) =  2.01e+01x | Rate K(1k)/K(15k) =  1.34e+00x | K(2k)/K(15k) =  1.32e+00x
+  s = -5.0e-05 | u(1k)/u(15k) =  8.62e+01x | Rate K(1k)/K(15k) =  5.75e+00x | K(2k)/K(15k) =  5.17e+00x
+  s = -1.0e-04 | u(1k)/u(15k) =  8.18e+02x | Rate K(1k)/K(15k) =  5.45e+01x | K(2k)/K(15k) =  4.38e+01x
+  s = -2.0e-04 | u(1k)/u(15k) =  1.33e+05x | Rate K(1k)/K(15k) =  8.85e+03x | K(2k)/K(15k) =  5.49e+03x
+  s = -5.0e-04 | u(1k)/u(15k) =  1.67e+12x | Rate K(1k)/K(15k) =  1.12e+11x | K(2k)/K(15k) =  2.66e+10x
+  s = -1.0e-03 | u(1k)/u(15k) =  2.13e+24x | Rate K(1k)/K(15k) =  1.42e+23x | K(2k)/K(15k) =  5.11e+21x
+
+============================================================================================================================
+[ALL DONE in 14.2 s] Neanderthal-Torus v1.1.0 Sealed!
+  JSON    : /Volumes/Мои документы/toric/results_neanderthal/neanderthal_torus_v1_1_0_results.json
+  Report  : /Volumes/Мои документы/toric/results_neanderthal/NEANDERTHAL_TORUS_MASTER_REPORT.md
+  Fig N1  : /Volumes/Мои документы/toric/results_neanderthal/figures/fig_N1_neanderthal_torus_audit.png
+  Fig N2  : /Volumes/Мои документы/toric/results_neanderthal/figures/fig_N2_deserts_gifts_and_funnel.png
+============================================================================================================================

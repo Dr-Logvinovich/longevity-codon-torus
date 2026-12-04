@@ -1,0 +1,32 @@
+{
+  "engine": "neanderthal_torus_probe.py",
+  "version": "1.1.0",
+  "timestamp_utc": "2026-12-03T16:04:02Z",
+  "zero_rng": true,
+  "free_parameters": 0,
+  "script_sha256": "eb1cd53d4a781bd83a06d0b3a7241803e5843ed629c85fc683b6c6ba30c50cb5",
+  "hiv_core_sha256": "d9123b945a47d09544224efdf9797bf1275739f89595f012ea84f5e0bd8d6a55",
+  "self_test": {
+    "passed": 20,
+    "total": 20,
+    "status": "PASS",
+    "theorem_N0": {
+      "nuclear": {
+        "H_AA": 4.218139062229566,
+        "I_SW": 1.8354792966721742,
+        "I_RY": 2.2611841794508702,
+        "I_KM": 1.8354792966721742
+      },
+      "mt": {
+        "H_AA": 4.265319531114783,
+        "I_SW": 1.8514097655573911,
+        "I_RY": 2.327819531114783,
+        "I_KM": 1.7653195311147831
+      }
+    }
+  },
+  "n_mtdna": 29,
+  "n_nuclear": 36,
+  "figure1_sha256": "aac47216c36ce0a1cc7cbfdd54e805da1739da316942f61278a5163c046e1262",
+  "figure2_sha256": "e779377862a4df817f0c827beb82e8905a68969d034affde88549e271fadf00e"
+}
